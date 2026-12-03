@@ -1,0 +1,31 @@
+classifier,variant,n_features,recall_mean,recall_sd,fpr_mean,balanced_accuracy_mean,parent,change_vs_parent_pts
+Random Forest,PI-10,10,88.81,0.021,0.144,94.333,PI-10,0.0
+Random Forest,PI-10 minus Init_Win_bytes_forward,9,88.903,0.039,0.282,94.311,PI-10,0.093
+Random Forest,PI-10 minus Init_Win_bytes_backward,9,88.427,0.554,0.248,94.09,PI-10,-0.383
+Random Forest,PI-10 minus Fwd Header Length,9,88.801,0.033,0.152,94.324,PI-10,-0.009
+Random Forest,PI-10 minus URG Flag Count,9,88.847,0.0,0.154,94.347,PI-10,0.037
+Random Forest,PI-10 minus min_seg_size_forward,9,88.791,0.021,0.143,94.324,PI-10,-0.019
+Random Forest,PI-10 minus Flow IAT Std,9,88.754,0.0,0.153,94.3,PI-10,-0.056
+Random Forest,PI-10 minus PSH Flag Count,9,88.773,0.026,0.144,94.314,PI-10,-0.037
+Random Forest,PI-10 minus Fwd IAT Min,9,4.984,0.125,0.164,52.41,PI-10,-83.826
+Random Forest,PI-10 minus Fwd Packet Length Max,9,88.735,0.091,0.175,94.28,PI-10,-0.075
+Random Forest,PI-10 minus Bwd Header Length,9,88.801,0.033,0.15,94.325,PI-10,-0.009
+Random Forest,PI-20,20,84.461,0.597,0.121,92.17,PI-20,0.0
+Random Forest,PI-20 minus Fwd IAT Min,19,2.128,0.269,0.114,51.007,PI-20,-82.333
+Random Forest,Full,66,32.767,29.179,0.111,66.328,Full,0.0
+Random Forest,Full minus Fwd IAT Min,65,2.044,0.237,0.11,50.967,Full,-30.723
+XGBoost,PI-10,10,88.745,0.09,0.189,94.278,PI-10,0.0
+XGBoost,PI-10 minus Init_Win_bytes_forward,9,88.81,0.061,0.268,94.271,PI-10,0.065
+XGBoost,PI-10 minus Init_Win_bytes_backward,9,84.834,5.9,0.284,92.275,PI-10,-3.91
+XGBoost,PI-10 minus Fwd Header Length,9,88.81,0.051,0.198,94.306,PI-10,0.065
+XGBoost,PI-10 minus URG Flag Count,9,88.773,0.097,0.203,94.285,PI-10,0.028
+XGBoost,PI-10 minus min_seg_size_forward,9,88.745,0.051,0.187,94.279,PI-10,0.0
+XGBoost,PI-10 minus Flow IAT Std,9,88.829,0.053,0.253,94.288,PI-10,0.084
+XGBoost,PI-10 minus PSH Flag Count,9,88.763,0.061,0.19,94.287,PI-10,0.019
+XGBoost,PI-10 minus Fwd IAT Min,9,4.097,0.101,0.263,51.917,PI-10,-84.648
+XGBoost,PI-10 minus Fwd Packet Length Max,9,88.689,0.078,0.21,94.239,PI-10,-0.056
+XGBoost,PI-10 minus Bwd Header Length,9,88.782,0.026,0.196,94.293,PI-10,0.037
+XGBoost,PI-20,20,85.114,0.348,0.139,92.488,PI-20,0.0
+XGBoost,PI-20 minus Fwd IAT Min,19,2.734,0.078,0.14,51.297,PI-20,-82.38
+XGBoost,Full,66,62.828,22.685,0.088,81.37,Full,0.0
+XGBoost,Full minus Fwd IAT Min,65,12.804,4.049,0.089,56.358,Full,-50.023

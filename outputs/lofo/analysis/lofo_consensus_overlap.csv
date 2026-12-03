@@ -1,0 +1,281 @@
+method,k,round_a,round_b,shared,jaccard
+Mutual Information,5,flooding,portscan,3,0.429
+Mutual Information,5,flooding,bot,4,0.667
+Mutual Information,5,flooding,patator,4,0.667
+Mutual Information,5,flooding,web_attack,4,0.667
+Mutual Information,5,portscan,bot,3,0.429
+Mutual Information,5,portscan,patator,3,0.429
+Mutual Information,5,portscan,web_attack,3,0.429
+Mutual Information,5,bot,patator,5,1.0
+Mutual Information,5,bot,web_attack,4,0.667
+Mutual Information,5,patator,web_attack,4,0.667
+Mutual Information,10,flooding,portscan,6,0.429
+Mutual Information,10,flooding,bot,7,0.538
+Mutual Information,10,flooding,patator,7,0.538
+Mutual Information,10,flooding,web_attack,7,0.538
+Mutual Information,10,portscan,bot,9,0.818
+Mutual Information,10,portscan,patator,9,0.818
+Mutual Information,10,portscan,web_attack,9,0.818
+Mutual Information,10,bot,patator,10,1.0
+Mutual Information,10,bot,web_attack,10,1.0
+Mutual Information,10,patator,web_attack,10,1.0
+Mutual Information,15,flooding,portscan,11,0.579
+Mutual Information,15,flooding,bot,13,0.765
+Mutual Information,15,flooding,patator,13,0.765
+Mutual Information,15,flooding,web_attack,13,0.765
+Mutual Information,15,portscan,bot,13,0.765
+Mutual Information,15,portscan,patator,13,0.765
+Mutual Information,15,portscan,web_attack,13,0.765
+Mutual Information,15,bot,patator,15,1.0
+Mutual Information,15,bot,web_attack,15,1.0
+Mutual Information,15,patator,web_attack,15,1.0
+Mutual Information,20,flooding,portscan,15,0.6
+Mutual Information,20,flooding,bot,18,0.818
+Mutual Information,20,flooding,patator,18,0.818
+Mutual Information,20,flooding,web_attack,19,0.905
+Mutual Information,20,portscan,bot,17,0.739
+Mutual Information,20,portscan,patator,16,0.667
+Mutual Information,20,portscan,web_attack,16,0.667
+Mutual Information,20,bot,patator,19,0.905
+Mutual Information,20,bot,web_attack,19,0.905
+Mutual Information,20,patator,web_attack,19,0.905
+Mutual Information,30,flooding,portscan,23,0.622
+Mutual Information,30,flooding,bot,27,0.818
+Mutual Information,30,flooding,patator,27,0.818
+Mutual Information,30,flooding,web_attack,27,0.818
+Mutual Information,30,portscan,bot,26,0.765
+Mutual Information,30,portscan,patator,26,0.765
+Mutual Information,30,portscan,web_attack,26,0.765
+Mutual Information,30,bot,patator,30,1.0
+Mutual Information,30,bot,web_attack,30,1.0
+Mutual Information,30,patator,web_attack,30,1.0
+Mutual Information,40,flooding,portscan,32,0.667
+Mutual Information,40,flooding,bot,35,0.778
+Mutual Information,40,flooding,patator,35,0.778
+Mutual Information,40,flooding,web_attack,35,0.778
+Mutual Information,40,portscan,bot,37,0.86
+Mutual Information,40,portscan,patator,37,0.86
+Mutual Information,40,portscan,web_attack,37,0.86
+Mutual Information,40,bot,patator,39,0.951
+Mutual Information,40,bot,web_attack,40,1.0
+Mutual Information,40,patator,web_attack,39,0.951
+Mutual Information,50,flooding,portscan,44,0.786
+Mutual Information,50,flooding,bot,46,0.852
+Mutual Information,50,flooding,patator,46,0.852
+Mutual Information,50,flooding,web_attack,46,0.852
+Mutual Information,50,portscan,bot,47,0.887
+Mutual Information,50,portscan,patator,47,0.887
+Mutual Information,50,portscan,web_attack,47,0.887
+Mutual Information,50,bot,patator,50,1.0
+Mutual Information,50,bot,web_attack,50,1.0
+Mutual Information,50,patator,web_attack,50,1.0
+Permutation importance,5,flooding,portscan,4,0.667
+Permutation importance,5,flooding,bot,4,0.667
+Permutation importance,5,flooding,patator,4,0.667
+Permutation importance,5,flooding,web_attack,3,0.429
+Permutation importance,5,portscan,bot,5,1.0
+Permutation importance,5,portscan,patator,5,1.0
+Permutation importance,5,portscan,web_attack,4,0.667
+Permutation importance,5,bot,patator,5,1.0
+Permutation importance,5,bot,web_attack,4,0.667
+Permutation importance,5,patator,web_attack,4,0.667
+Permutation importance,10,flooding,portscan,7,0.538
+Permutation importance,10,flooding,bot,9,0.818
+Permutation importance,10,flooding,patator,9,0.818
+Permutation importance,10,flooding,web_attack,9,0.818
+Permutation importance,10,portscan,bot,7,0.538
+Permutation importance,10,portscan,patator,7,0.538
+Permutation importance,10,portscan,web_attack,7,0.538
+Permutation importance,10,bot,patator,9,0.818
+Permutation importance,10,bot,web_attack,9,0.818
+Permutation importance,10,patator,web_attack,9,0.818
+Permutation importance,15,flooding,portscan,9,0.429
+Permutation importance,15,flooding,bot,9,0.429
+Permutation importance,15,flooding,patator,11,0.579
+Permutation importance,15,flooding,web_attack,11,0.579
+Permutation importance,15,portscan,bot,9,0.429
+Permutation importance,15,portscan,patator,9,0.429
+Permutation importance,15,portscan,web_attack,9,0.429
+Permutation importance,15,bot,patator,12,0.667
+Permutation importance,15,bot,web_attack,10,0.5
+Permutation importance,15,patator,web_attack,11,0.579
+Permutation importance,20,flooding,portscan,15,0.6
+Permutation importance,20,flooding,bot,14,0.538
+Permutation importance,20,flooding,patator,14,0.538
+Permutation importance,20,flooding,web_attack,14,0.538
+Permutation importance,20,portscan,bot,13,0.481
+Permutation importance,20,portscan,patator,11,0.379
+Permutation importance,20,portscan,web_attack,13,0.481
+Permutation importance,20,bot,patator,16,0.667
+Permutation importance,20,bot,web_attack,15,0.6
+Permutation importance,20,patator,web_attack,16,0.667
+Permutation importance,30,flooding,portscan,23,0.622
+Permutation importance,30,flooding,bot,24,0.667
+Permutation importance,30,flooding,patator,24,0.667
+Permutation importance,30,flooding,web_attack,24,0.667
+Permutation importance,30,portscan,bot,21,0.538
+Permutation importance,30,portscan,patator,23,0.622
+Permutation importance,30,portscan,web_attack,24,0.667
+Permutation importance,30,bot,patator,23,0.622
+Permutation importance,30,bot,web_attack,25,0.714
+Permutation importance,30,patator,web_attack,25,0.714
+Permutation importance,40,flooding,portscan,33,0.702
+Permutation importance,40,flooding,bot,35,0.778
+Permutation importance,40,flooding,patator,34,0.739
+Permutation importance,40,flooding,web_attack,35,0.778
+Permutation importance,40,portscan,bot,32,0.667
+Permutation importance,40,portscan,patator,34,0.739
+Permutation importance,40,portscan,web_attack,33,0.702
+Permutation importance,40,bot,patator,35,0.778
+Permutation importance,40,bot,web_attack,34,0.739
+Permutation importance,40,patator,web_attack,34,0.739
+Permutation importance,50,flooding,portscan,44,0.786
+Permutation importance,50,flooding,bot,44,0.786
+Permutation importance,50,flooding,patator,45,0.818
+Permutation importance,50,flooding,web_attack,44,0.786
+Permutation importance,50,portscan,bot,44,0.786
+Permutation importance,50,portscan,patator,43,0.754
+Permutation importance,50,portscan,web_attack,46,0.852
+Permutation importance,50,bot,patator,44,0.786
+Permutation importance,50,bot,web_attack,44,0.786
+Permutation importance,50,patator,web_attack,44,0.786
+Gini importance,5,flooding,portscan,0,0.0
+Gini importance,5,flooding,bot,0,0.0
+Gini importance,5,flooding,patator,1,0.111
+Gini importance,5,flooding,web_attack,1,0.111
+Gini importance,5,portscan,bot,2,0.25
+Gini importance,5,portscan,patator,2,0.25
+Gini importance,5,portscan,web_attack,2,0.25
+Gini importance,5,bot,patator,4,0.667
+Gini importance,5,bot,web_attack,4,0.667
+Gini importance,5,patator,web_attack,5,1.0
+Gini importance,10,flooding,portscan,3,0.176
+Gini importance,10,flooding,bot,3,0.176
+Gini importance,10,flooding,patator,3,0.176
+Gini importance,10,flooding,web_attack,3,0.176
+Gini importance,10,portscan,bot,4,0.25
+Gini importance,10,portscan,patator,4,0.25
+Gini importance,10,portscan,web_attack,4,0.25
+Gini importance,10,bot,patator,10,1.0
+Gini importance,10,bot,web_attack,10,1.0
+Gini importance,10,patator,web_attack,10,1.0
+Gini importance,15,flooding,portscan,8,0.364
+Gini importance,15,flooding,bot,10,0.5
+Gini importance,15,flooding,patator,10,0.5
+Gini importance,15,flooding,web_attack,10,0.5
+Gini importance,15,portscan,bot,6,0.25
+Gini importance,15,portscan,patator,8,0.364
+Gini importance,15,portscan,web_attack,7,0.304
+Gini importance,15,bot,patator,13,0.765
+Gini importance,15,bot,web_attack,14,0.875
+Gini importance,15,patator,web_attack,14,0.875
+Gini importance,20,flooding,portscan,13,0.481
+Gini importance,20,flooding,bot,16,0.667
+Gini importance,20,flooding,patator,16,0.667
+Gini importance,20,flooding,web_attack,16,0.667
+Gini importance,20,portscan,bot,15,0.6
+Gini importance,20,portscan,patator,15,0.6
+Gini importance,20,portscan,web_attack,14,0.538
+Gini importance,20,bot,patator,19,0.905
+Gini importance,20,bot,web_attack,19,0.905
+Gini importance,20,patator,web_attack,19,0.905
+Gini importance,30,flooding,portscan,21,0.538
+Gini importance,30,flooding,bot,23,0.622
+Gini importance,30,flooding,patator,24,0.667
+Gini importance,30,flooding,web_attack,24,0.667
+Gini importance,30,portscan,bot,26,0.765
+Gini importance,30,portscan,patator,25,0.714
+Gini importance,30,portscan,web_attack,24,0.667
+Gini importance,30,bot,patator,28,0.875
+Gini importance,30,bot,web_attack,28,0.875
+Gini importance,30,patator,web_attack,27,0.818
+Gini importance,40,flooding,portscan,35,0.778
+Gini importance,40,flooding,bot,36,0.818
+Gini importance,40,flooding,patator,35,0.778
+Gini importance,40,flooding,web_attack,36,0.818
+Gini importance,40,portscan,bot,34,0.739
+Gini importance,40,portscan,patator,34,0.739
+Gini importance,40,portscan,web_attack,34,0.739
+Gini importance,40,bot,patator,39,0.951
+Gini importance,40,bot,web_attack,39,0.951
+Gini importance,40,patator,web_attack,38,0.905
+Gini importance,50,flooding,portscan,45,0.818
+Gini importance,50,flooding,bot,46,0.852
+Gini importance,50,flooding,patator,46,0.852
+Gini importance,50,flooding,web_attack,46,0.852
+Gini importance,50,portscan,bot,45,0.818
+Gini importance,50,portscan,patator,43,0.754
+Gini importance,50,portscan,web_attack,45,0.818
+Gini importance,50,bot,patator,48,0.923
+Gini importance,50,bot,web_attack,50,1.0
+Gini importance,50,patator,web_attack,48,0.923
+RFE (Random Forest),5,flooding,portscan,0,0.0
+RFE (Random Forest),5,flooding,bot,0,0.0
+RFE (Random Forest),5,flooding,patator,0,0.0
+RFE (Random Forest),5,flooding,web_attack,0,0.0
+RFE (Random Forest),5,portscan,bot,2,0.25
+RFE (Random Forest),5,portscan,patator,3,0.429
+RFE (Random Forest),5,portscan,web_attack,2,0.25
+RFE (Random Forest),5,bot,patator,4,0.667
+RFE (Random Forest),5,bot,web_attack,5,1.0
+RFE (Random Forest),5,patator,web_attack,4,0.667
+RFE (Random Forest),10,flooding,portscan,2,0.111
+RFE (Random Forest),10,flooding,bot,5,0.333
+RFE (Random Forest),10,flooding,patator,6,0.429
+RFE (Random Forest),10,flooding,web_attack,6,0.429
+RFE (Random Forest),10,portscan,bot,4,0.25
+RFE (Random Forest),10,portscan,patator,3,0.176
+RFE (Random Forest),10,portscan,web_attack,3,0.176
+RFE (Random Forest),10,bot,patator,9,0.818
+RFE (Random Forest),10,bot,web_attack,9,0.818
+RFE (Random Forest),10,patator,web_attack,10,1.0
+RFE (Random Forest),15,flooding,portscan,8,0.364
+RFE (Random Forest),15,flooding,bot,9,0.429
+RFE (Random Forest),15,flooding,patator,9,0.429
+RFE (Random Forest),15,flooding,web_attack,9,0.429
+RFE (Random Forest),15,portscan,bot,8,0.364
+RFE (Random Forest),15,portscan,patator,8,0.364
+RFE (Random Forest),15,portscan,web_attack,7,0.304
+RFE (Random Forest),15,bot,patator,15,1.0
+RFE (Random Forest),15,bot,web_attack,14,0.875
+RFE (Random Forest),15,patator,web_attack,14,0.875
+RFE (Random Forest),20,flooding,portscan,13,0.481
+RFE (Random Forest),20,flooding,bot,14,0.538
+RFE (Random Forest),20,flooding,patator,13,0.481
+RFE (Random Forest),20,flooding,web_attack,13,0.481
+RFE (Random Forest),20,portscan,bot,14,0.538
+RFE (Random Forest),20,portscan,patator,13,0.481
+RFE (Random Forest),20,portscan,web_attack,13,0.481
+RFE (Random Forest),20,bot,patator,18,0.818
+RFE (Random Forest),20,bot,web_attack,18,0.818
+RFE (Random Forest),20,patator,web_attack,19,0.905
+RFE (Random Forest),30,flooding,portscan,22,0.579
+RFE (Random Forest),30,flooding,bot,20,0.5
+RFE (Random Forest),30,flooding,patator,21,0.538
+RFE (Random Forest),30,flooding,web_attack,22,0.579
+RFE (Random Forest),30,portscan,bot,25,0.714
+RFE (Random Forest),30,portscan,patator,26,0.765
+RFE (Random Forest),30,portscan,web_attack,24,0.667
+RFE (Random Forest),30,bot,patator,27,0.818
+RFE (Random Forest),30,bot,web_attack,27,0.818
+RFE (Random Forest),30,patator,web_attack,27,0.818
+RFE (Random Forest),40,flooding,portscan,36,0.818
+RFE (Random Forest),40,flooding,bot,34,0.739
+RFE (Random Forest),40,flooding,patator,34,0.739
+RFE (Random Forest),40,flooding,web_attack,34,0.739
+RFE (Random Forest),40,portscan,bot,34,0.739
+RFE (Random Forest),40,portscan,patator,34,0.739
+RFE (Random Forest),40,portscan,web_attack,34,0.739
+RFE (Random Forest),40,bot,patator,38,0.905
+RFE (Random Forest),40,bot,web_attack,38,0.905
+RFE (Random Forest),40,patator,web_attack,40,1.0
+RFE (Random Forest),50,flooding,portscan,46,0.852
+RFE (Random Forest),50,flooding,bot,46,0.852
+RFE (Random Forest),50,flooding,patator,46,0.852
+RFE (Random Forest),50,flooding,web_attack,46,0.852
+RFE (Random Forest),50,portscan,bot,45,0.818
+RFE (Random Forest),50,portscan,patator,44,0.786
+RFE (Random Forest),50,portscan,web_attack,45,0.818
+RFE (Random Forest),50,bot,patator,48,0.923
+RFE (Random Forest),50,bot,web_attack,50,1.0
+RFE (Random Forest),50,patator,web_attack,48,0.923

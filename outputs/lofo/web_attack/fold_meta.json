@@ -1,0 +1,25 @@
+{
+  "hidden_family": "web_attack",
+  "seen_families": [
+    "flooding",
+    "portscan",
+    "bot",
+    "patator"
+  ],
+  "dev_rows": 258542,
+  "dev_counts": {
+    "benign": 129271,
+    "flooding": 60000,
+    "portscan": 60000,
+    "bot": 1638,
+    "patator": 7633
+  },
+  "benign_test_rows": 200000,
+  "hidden_rows": 2143,
+  "seen_test_rows": {
+    "flooding": 20000,
+    "portscan": 16799,
+    "bot": 310,
+    "patator": 1517
+  }
+}

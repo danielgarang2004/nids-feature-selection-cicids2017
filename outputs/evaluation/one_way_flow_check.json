@@ -1,0 +1,20 @@
+{
+  "wednesday_dev_benign_n": 333351,
+  "wednesday_dev_benign_share_zero_backward": 0.1190066926452898,
+  "wednesday_dev_attack_n": 154967,
+  "wednesday_dev_attack_share_zero_backward": 0.08606348448379332,
+  "friday_ddos_file_benign_n": 95068,
+  "friday_ddos_file_benign_share_zero_backward": 0.08768460470400134,
+  "friday_ddos_file_attack_n": 128014,
+  "friday_ddos_file_attack_share_zero_backward": 0.3634289999531301,
+  "ddos_attack_flows": 128014,
+  "recall_all": 0.6354148764978831,
+  "n_one_way_attack": 46524,
+  "recall_one_way_attack": 0.0005803456280629352,
+  "n_with_replies_attack": 81490,
+  "recall_with_replies_attack": 0.997852497238925,
+  "friday_benign_false_alarm_rate_all": 0.0008099465645643118,
+  "friday_benign_one_way_n": 8336,
+  "friday_benign_false_alarm_rate_one_way": 0.00923704414587332,
+  "friday_benign_false_alarm_rate_with_replies": 0.0
+}

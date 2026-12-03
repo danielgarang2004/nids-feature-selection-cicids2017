@@ -1,0 +1,5 @@
+dataset,measure,above in both,below in both,unclear or disagree
+friday_ddos,balanced_accuracy,3,2,23
+friday_ddos,recall,3,2,23
+wednesday_outer_test,balanced_accuracy,9,2,17
+wednesday_outer_test,recall,9,1,18

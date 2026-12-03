@@ -1,0 +1,11 @@
+{
+  "wed_test_attack_flows": 38742,
+  "wed_test_one_way_attack_n": 3203,
+  "wed_test_recall_one_way_attack": 0.9797065251326881,
+  "wed_test_recall_with_replies_attack": 0.9997186189819635,
+  "wed_test_false_alarm_one_way_benign": 0.0059,
+  "fri_recall_all": 0.6267673848172856,
+  "fri_recall_one_way_attack": 0.0006018399105837848,
+  "fri_recall_with_replies_attack": 0.9842557369002332,
+  "fri_one_way_attack_median_proba": 0.02
+}

@@ -1,0 +1,11 @@
+,friday_attack_one_way,friday_attack_with_replies,friday_benign_one_way,wednesday_attack_one_way,wednesday_benign_one_way
+Total Fwd Packets,5.0,3.0,2.0,5.0,2.0
+Total Backward Packets,0.0,5.0,0.0,0.0,0.0
+Flow Duration,6050861.0,1029084.5,191.0,9014.0,88.0
+Total Length of Fwd Packets,30.0,26.0,12.0,0.0,12.0
+Fwd Packet Length Mean,6.0,8.666666667,6.0,0.0,6.0
+Flow IAT Mean,1740780.5,144247.41965,161.0,2605.125,79.0
+Fwd IAT Min,3.0,49.0,76.0,260.5,18.0
+Init_Win_bytes_forward,256.0,8192.0,317.0,274.0,319.0
+Init_Win_bytes_backward,-1.0,229.0,-1.0,-1.0,-1.0
+n_flows,46524.0,81490.0,8336.0,16540.0,49671.0

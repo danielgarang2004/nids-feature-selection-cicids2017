@@ -1,0 +1,17 @@
+source_file,family,after_missing_removed,final_rows
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,benign,97686,95064
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,flooding,128025,128011
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,benign,127292,121554
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,portscan,158804,90130
+Friday-WorkingHours-Morning.pcap_ISCX.csv,benign,188955,178139
+Friday-WorkingHours-Morning.pcap_ISCX.csv,bot,1956,1948
+Monday-WorkingHours.pcap_ISCX.csv,benign,529481,502462
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,benign,288359,245215
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,infiltration,36,36
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,benign,168051,154428
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,web_attack,2180,2143
+Tuesday-WorkingHours.pcap_ISCX.csv,benign,431813,400805
+Tuesday-WorkingHours.pcap_ISCX.csv,patator,13832,9150
+Wednesday-workingHours.pcap_ISCX.csv,benign,439683,396693
+Wednesday-workingHours.pcap_ISCX.csv,flooding,251712,193615
+Wednesday-workingHours.pcap_ISCX.csv,heartbleed,11,11

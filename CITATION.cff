@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or the saved results, please cite the thesis."
+title: "Investigating Feature Selection for Machine Learning-Based Network Intrusion Detection: Stability and Detection under Changed Conditions on CICIDS2017"
+type: software
+authors:
+  - family-names: "Garang"
+    given-names: "Daniel Garang Nyok"
+date-released: 2026-12-08
+license: MIT
+keywords:
+  - network intrusion detection
+  - feature selection
+  - feature selection stability
+  - CICIDS2017
+  - machine learning

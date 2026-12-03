@@ -1,0 +1,10 @@
+{
+  "mutual_information": {
+    "feature_jaccard": 0.9904761904761905,
+    "cluster_jaccard": 0.9875
+  },
+  "permutation_importance": {
+    "feature_jaccard": 0.4183314726144063,
+    "cluster_jaccard": 0.4885139872918742
+  }
+}

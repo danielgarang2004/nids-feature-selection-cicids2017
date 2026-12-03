@@ -1,0 +1,5 @@
+classifier,has_feature,mean,min,max,count
+Random Forest,False,4.6,0.0,75.6,50
+Random Forest,True,52.0,27.7,88.0,20
+XGBoost,False,3.2,0.0,20.8,50
+XGBoost,True,77.4,48.1,88.6,20

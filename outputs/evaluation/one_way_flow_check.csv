@@ -1,0 +1,5 @@
+group,n_flows,share_zero_backward_packets
+wednesday_dev_benign,333351,0.1190066926452898
+wednesday_dev_attack,154967,0.08606348448379332
+friday_ddos_file_benign,95068,0.08768460470400134
+friday_ddos_file_attack,128014,0.3634289999531301

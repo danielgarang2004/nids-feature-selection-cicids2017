@@ -1,0 +1,29 @@
+{
+  "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+  "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+  "original_rows": 445909,
+  "original_columns": 79,
+  "duplicate_columns_removed": [
+    "Fwd Header Length.1"
+  ],
+  "infinite_values": 327,
+  "invalid_rows_removed": 264,
+  "conflicting_label_rows_removed": 0,
+  "exact_duplicate_rows_removed": 24019,
+  "final_rows": 421626,
+  "final_features": 66,
+  "benign_rows": 412476,
+  "malicious_rows": 9150,
+  "constant_columns": [
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "CWE Flag Count",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ]
+}

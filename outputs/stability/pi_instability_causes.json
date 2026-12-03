@@ -1,0 +1,9 @@
+{
+  "n_seeds": 10,
+  "n_clusters": 34,
+  "mean_PI_rank1": 0.0327784,
+  "mean_PI_rank5": 0.0004965000000000001,
+  "mean_PI_rank10": 0.0001804,
+  "mean_PI_rank20": 6.34e-05,
+  "mean_n_features_PI_above_0.001": 2.6
+}

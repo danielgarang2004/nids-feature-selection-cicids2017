@@ -1,0 +1,561 @@
+dataset,measure,k,comparison,A,B,gap_Random Forest,sd_Random Forest,gap_XGBoost,sd_XGBoost,verdict
+wednesday_outer_test,recall,5,method vs method,Mutual Information,Permutation importance,-1.993,0.013,-1.254,0.001,B better
+wednesday_outer_test,recall,5,method vs method,Mutual Information,Gini importance,5.806,0.013,6.608,0.002,A better
+wednesday_outer_test,recall,5,method vs method,Mutual Information,RFE (Random Forest),5.809,0.013,6.628,0.004,A better
+wednesday_outer_test,recall,5,method vs method,Permutation importance,Gini importance,7.799,0.002,7.862,0.002,A better
+wednesday_outer_test,recall,5,method vs method,Permutation importance,RFE (Random Forest),7.802,0.003,7.882,0.004,A better
+wednesday_outer_test,recall,5,method vs method,Gini importance,RFE (Random Forest),0.003,0.003,0.02,0.004,A better
+wednesday_outer_test,recall,5,method vs full 66,Mutual Information,Full-feature baseline (66),-1.912,0.013,-1.336,0.002,B better
+wednesday_outer_test,recall,5,method vs full 66,Permutation importance,Full-feature baseline (66),0.081,0.01,-0.081,0.002,mixed (classifiers disagree)
+wednesday_outer_test,recall,5,method vs full 66,Gini importance,Full-feature baseline (66),-7.718,0.01,-7.943,0.002,B better
+wednesday_outer_test,recall,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-7.721,0.01,-7.963,0.004,B better
+wednesday_outer_test,recall,10,method vs method,Mutual Information,Permutation importance,-0.039,0.007,0.049,0.005,mixed (classifiers disagree)
+wednesday_outer_test,recall,10,method vs method,Mutual Information,Gini importance,7.556,0.01,7.648,0.006,A better
+wednesday_outer_test,recall,10,method vs method,Mutual Information,RFE (Random Forest),0.815,0.007,0.511,0.005,A better
+wednesday_outer_test,recall,10,method vs method,Permutation importance,Gini importance,7.595,0.01,7.599,0.006,A better
+wednesday_outer_test,recall,10,method vs method,Permutation importance,RFE (Random Forest),0.854,0.002,0.462,0.004,A better
+wednesday_outer_test,recall,10,method vs method,Gini importance,RFE (Random Forest),-6.741,0.01,-7.137,0.006,B better
+wednesday_outer_test,recall,10,method vs full 66,Mutual Information,Full-feature baseline (66),0.034,0.01,-0.034,0.005,mixed (classifiers disagree)
+wednesday_outer_test,recall,10,method vs full 66,Permutation importance,Full-feature baseline (66),0.073,0.01,-0.083,0.002,mixed (classifiers disagree)
+wednesday_outer_test,recall,10,method vs full 66,Gini importance,Full-feature baseline (66),-7.523,0.01,-7.682,0.006,B better
+wednesday_outer_test,recall,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.782,0.01,-0.545,0.004,B better
+wednesday_outer_test,recall,15,method vs method,Mutual Information,Permutation importance,-0.021,0.004,0.005,0.003,mixed (classifiers disagree)
+wednesday_outer_test,recall,15,method vs method,Mutual Information,Gini importance,0.526,0.004,0.401,0.02,A better
+wednesday_outer_test,recall,15,method vs method,Mutual Information,RFE (Random Forest),0.502,0.004,0.412,0.013,A better
+wednesday_outer_test,recall,15,method vs method,Permutation importance,Gini importance,0.547,0.004,0.396,0.02,A better
+wednesday_outer_test,recall,15,method vs method,Permutation importance,RFE (Random Forest),0.523,0.004,0.407,0.013,A better
+wednesday_outer_test,recall,15,method vs method,Gini importance,RFE (Random Forest),-0.024,0.004,0.011,0.02,mixed (only one classifier passes)
+wednesday_outer_test,recall,15,method vs full 66,Mutual Information,Full-feature baseline (66),0.121,0.01,0.001,0.003,mixed (only one classifier passes)
+wednesday_outer_test,recall,15,method vs full 66,Permutation importance,Full-feature baseline (66),0.141,0.01,-0.005,0.002,mixed (classifiers disagree)
+wednesday_outer_test,recall,15,method vs full 66,Gini importance,Full-feature baseline (66),-0.405,0.01,-0.401,0.02,B better
+wednesday_outer_test,recall,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.381,0.01,-0.411,0.013,B better
+wednesday_outer_test,recall,20,method vs method,Mutual Information,Permutation importance,-0.097,0.009,-0.002,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,20,method vs method,Mutual Information,Gini importance,-0.019,0.009,0.011,0.003,mixed (classifiers disagree)
+wednesday_outer_test,recall,20,method vs method,Mutual Information,RFE (Random Forest),-0.053,0.009,-0.002,0.004,mixed (only one classifier passes)
+wednesday_outer_test,recall,20,method vs method,Permutation importance,Gini importance,0.078,0.006,0.013,0.003,A better
+wednesday_outer_test,recall,20,method vs method,Permutation importance,RFE (Random Forest),0.044,0.005,-0.0,0.004,mixed (only one classifier passes)
+wednesday_outer_test,recall,20,method vs method,Gini importance,RFE (Random Forest),-0.034,0.006,-0.013,0.004,B better
+wednesday_outer_test,recall,20,method vs full 66,Mutual Information,Full-feature baseline (66),0.047,0.01,-0.004,0.002,mixed (classifiers disagree)
+wednesday_outer_test,recall,20,method vs full 66,Permutation importance,Full-feature baseline (66),0.144,0.01,-0.002,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,20,method vs full 66,Gini importance,Full-feature baseline (66),0.066,0.01,-0.014,0.003,mixed (classifiers disagree)
+wednesday_outer_test,recall,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.1,0.01,-0.002,0.004,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs method,Mutual Information,Permutation importance,-0.15,0.01,-0.002,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs method,Mutual Information,Gini importance,-0.011,0.011,-0.004,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs method,Mutual Information,RFE (Random Forest),-0.029,0.011,-0.002,0.003,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs method,Permutation importance,Gini importance,0.139,0.011,-0.002,0.001,mixed (classifiers disagree)
+wednesday_outer_test,recall,30,method vs method,Permutation importance,RFE (Random Forest),0.121,0.011,-0.0,0.003,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs method,Gini importance,RFE (Random Forest),-0.018,0.011,0.002,0.003,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs full 66,Mutual Information,Full-feature baseline (66),-0.006,0.01,-0.004,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs full 66,Permutation importance,Full-feature baseline (66),0.144,0.01,-0.002,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,30,method vs full 66,Gini importance,Full-feature baseline (66),0.005,0.011,-0.0,0.002,no clear difference
+wednesday_outer_test,recall,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.023,0.011,-0.002,0.003,mixed (only one classifier passes)
+wednesday_outer_test,recall,40,method vs method,Mutual Information,Permutation importance,-0.103,0.006,0.003,0.003,mixed (only one classifier passes)
+wednesday_outer_test,recall,40,method vs method,Mutual Information,Gini importance,0.015,0.016,0.001,0.003,no clear difference
+wednesday_outer_test,recall,40,method vs method,Mutual Information,RFE (Random Forest),0.006,0.019,0.003,0.005,no clear difference
+wednesday_outer_test,recall,40,method vs method,Permutation importance,Gini importance,0.118,0.016,-0.002,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,40,method vs method,Permutation importance,RFE (Random Forest),0.109,0.019,-0.001,0.005,mixed (only one classifier passes)
+wednesday_outer_test,recall,40,method vs method,Gini importance,RFE (Random Forest),-0.009,0.019,0.002,0.005,no clear difference
+wednesday_outer_test,recall,40,method vs full 66,Mutual Information,Full-feature baseline (66),0.01,0.01,0.0,0.003,no clear difference
+wednesday_outer_test,recall,40,method vs full 66,Permutation importance,Full-feature baseline (66),0.113,0.01,-0.003,0.002,mixed (classifiers disagree)
+wednesday_outer_test,recall,40,method vs full 66,Gini importance,Full-feature baseline (66),-0.006,0.016,-0.001,0.002,no clear difference
+wednesday_outer_test,recall,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.004,0.019,-0.003,0.005,no clear difference
+wednesday_outer_test,recall,50,method vs method,Mutual Information,Permutation importance,-0.155,0.011,0.008,0.029,mixed (only one classifier passes)
+wednesday_outer_test,recall,50,method vs method,Mutual Information,Gini importance,-0.01,0.011,0.001,0.003,no clear difference
+wednesday_outer_test,recall,50,method vs method,Mutual Information,RFE (Random Forest),0.003,0.011,-0.001,0.003,no clear difference
+wednesday_outer_test,recall,50,method vs method,Permutation importance,Gini importance,0.145,0.008,-0.007,0.029,mixed (only one classifier passes)
+wednesday_outer_test,recall,50,method vs method,Permutation importance,RFE (Random Forest),0.157,0.005,-0.009,0.029,mixed (only one classifier passes)
+wednesday_outer_test,recall,50,method vs method,Gini importance,RFE (Random Forest),0.012,0.008,-0.002,0.003,mixed (only one classifier passes)
+wednesday_outer_test,recall,50,method vs full 66,Mutual Information,Full-feature baseline (66),0.004,0.011,-0.001,0.003,no clear difference
+wednesday_outer_test,recall,50,method vs full 66,Permutation importance,Full-feature baseline (66),0.158,0.01,-0.008,0.029,mixed (only one classifier passes)
+wednesday_outer_test,recall,50,method vs full 66,Gini importance,Full-feature baseline (66),0.013,0.01,-0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,recall,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.001,0.01,0.001,0.003,no clear difference
+wednesday_outer_test,fpr,5,method vs method,Mutual Information,Permutation importance,-1.253,0.009,-2.556,0.004,B better
+wednesday_outer_test,fpr,5,method vs method,Mutual Information,Gini importance,0.176,0.009,-1.121,0.002,mixed (classifiers disagree)
+wednesday_outer_test,fpr,5,method vs method,Mutual Information,RFE (Random Forest),0.179,0.009,-1.067,0.002,mixed (classifiers disagree)
+wednesday_outer_test,fpr,5,method vs method,Permutation importance,Gini importance,1.429,0.001,1.436,0.004,A better
+wednesday_outer_test,fpr,5,method vs method,Permutation importance,RFE (Random Forest),1.432,0.001,1.489,0.004,A better
+wednesday_outer_test,fpr,5,method vs method,Gini importance,RFE (Random Forest),0.004,0.001,0.054,0.002,A better
+wednesday_outer_test,fpr,5,method vs full 66,Mutual Information,Full-feature baseline (66),-1.277,0.009,-2.691,0.001,B better
+wednesday_outer_test,fpr,5,method vs full 66,Permutation importance,Full-feature baseline (66),-0.024,0.003,-0.135,0.004,B better
+wednesday_outer_test,fpr,5,method vs full 66,Gini importance,Full-feature baseline (66),-1.453,0.003,-1.571,0.002,B better
+wednesday_outer_test,fpr,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-1.457,0.003,-1.624,0.002,B better
+wednesday_outer_test,fpr,10,method vs method,Mutual Information,Permutation importance,-0.025,0.003,-0.012,0.002,B better
+wednesday_outer_test,fpr,10,method vs method,Mutual Information,Gini importance,0.06,0.01,0.025,0.005,A better
+wednesday_outer_test,fpr,10,method vs method,Mutual Information,RFE (Random Forest),0.449,0.006,0.664,0.008,A better
+wednesday_outer_test,fpr,10,method vs method,Permutation importance,Gini importance,0.085,0.01,0.037,0.005,A better
+wednesday_outer_test,fpr,10,method vs method,Permutation importance,RFE (Random Forest),0.475,0.006,0.676,0.008,A better
+wednesday_outer_test,fpr,10,method vs method,Gini importance,RFE (Random Forest),0.389,0.01,0.639,0.008,A better
+wednesday_outer_test,fpr,10,method vs full 66,Mutual Information,Full-feature baseline (66),-0.043,0.003,-0.123,0.002,B better
+wednesday_outer_test,fpr,10,method vs full 66,Permutation importance,Full-feature baseline (66),-0.018,0.003,-0.111,0.002,B better
+wednesday_outer_test,fpr,10,method vs full 66,Gini importance,Full-feature baseline (66),-0.103,0.01,-0.149,0.005,B better
+wednesday_outer_test,fpr,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.492,0.006,-0.787,0.008,B better
+wednesday_outer_test,fpr,15,method vs method,Mutual Information,Permutation importance,-0.008,0.004,-0.014,0.002,B better
+wednesday_outer_test,fpr,15,method vs method,Mutual Information,Gini importance,0.175,0.004,0.31,0.008,A better
+wednesday_outer_test,fpr,15,method vs method,Mutual Information,RFE (Random Forest),0.161,0.005,0.228,0.008,A better
+wednesday_outer_test,fpr,15,method vs method,Permutation importance,Gini importance,0.183,0.003,0.324,0.008,A better
+wednesday_outer_test,fpr,15,method vs method,Permutation importance,RFE (Random Forest),0.169,0.005,0.241,0.008,A better
+wednesday_outer_test,fpr,15,method vs method,Gini importance,RFE (Random Forest),-0.014,0.005,-0.082,0.008,B better
+wednesday_outer_test,fpr,15,method vs full 66,Mutual Information,Full-feature baseline (66),0.026,0.004,-0.019,0.002,mixed (classifiers disagree)
+wednesday_outer_test,fpr,15,method vs full 66,Permutation importance,Full-feature baseline (66),0.034,0.003,-0.006,0.001,mixed (classifiers disagree)
+wednesday_outer_test,fpr,15,method vs full 66,Gini importance,Full-feature baseline (66),-0.15,0.003,-0.329,0.008,B better
+wednesday_outer_test,fpr,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.135,0.005,-0.247,0.008,B better
+wednesday_outer_test,fpr,20,method vs method,Mutual Information,Permutation importance,-0.022,0.004,-0.003,0.001,B better
+wednesday_outer_test,fpr,20,method vs method,Mutual Information,Gini importance,0.004,0.005,0.008,0.004,mixed (only one classifier passes)
+wednesday_outer_test,fpr,20,method vs method,Mutual Information,RFE (Random Forest),-0.006,0.004,0.002,0.001,mixed (classifiers disagree)
+wednesday_outer_test,fpr,20,method vs method,Permutation importance,Gini importance,0.026,0.005,0.011,0.004,A better
+wednesday_outer_test,fpr,20,method vs method,Permutation importance,RFE (Random Forest),0.017,0.004,0.005,0.001,A better
+wednesday_outer_test,fpr,20,method vs method,Gini importance,RFE (Random Forest),-0.009,0.005,-0.006,0.004,B better
+wednesday_outer_test,fpr,20,method vs full 66,Mutual Information,Full-feature baseline (66),0.012,0.004,-0.008,0.001,mixed (classifiers disagree)
+wednesday_outer_test,fpr,20,method vs full 66,Permutation importance,Full-feature baseline (66),0.034,0.003,-0.005,0.001,mixed (classifiers disagree)
+wednesday_outer_test,fpr,20,method vs full 66,Gini importance,Full-feature baseline (66),0.008,0.005,-0.016,0.004,mixed (classifiers disagree)
+wednesday_outer_test,fpr,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.017,0.004,-0.01,0.001,mixed (classifiers disagree)
+wednesday_outer_test,fpr,30,method vs method,Mutual Information,Permutation importance,-0.036,0.003,-0.002,0.004,mixed (only one classifier passes)
+wednesday_outer_test,fpr,30,method vs method,Mutual Information,Gini importance,-0.005,0.003,-0.003,0.004,mixed (only one classifier passes)
+wednesday_outer_test,fpr,30,method vs method,Mutual Information,RFE (Random Forest),-0.005,0.004,-0.004,0.004,B better
+wednesday_outer_test,fpr,30,method vs method,Permutation importance,Gini importance,0.031,0.003,-0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,30,method vs method,Permutation importance,RFE (Random Forest),0.031,0.004,-0.002,0.004,mixed (only one classifier passes)
+wednesday_outer_test,fpr,30,method vs method,Gini importance,RFE (Random Forest),-0.0,0.004,-0.0,0.004,no clear difference
+wednesday_outer_test,fpr,30,method vs full 66,Mutual Information,Full-feature baseline (66),-0.002,0.003,-0.013,0.004,mixed (only one classifier passes)
+wednesday_outer_test,fpr,30,method vs full 66,Permutation importance,Full-feature baseline (66),0.034,0.003,-0.011,0.001,mixed (classifiers disagree)
+wednesday_outer_test,fpr,30,method vs full 66,Gini importance,Full-feature baseline (66),0.003,0.003,-0.01,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.003,0.004,-0.009,0.004,mixed (only one classifier passes)
+wednesday_outer_test,fpr,40,method vs method,Mutual Information,Permutation importance,-0.037,0.001,-0.002,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,40,method vs method,Mutual Information,Gini importance,0.004,0.003,-0.002,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,40,method vs method,Mutual Information,RFE (Random Forest),0.004,0.002,-0.003,0.002,mixed (classifiers disagree)
+wednesday_outer_test,fpr,40,method vs method,Permutation importance,Gini importance,0.042,0.003,-0.0,0.001,mixed (only one classifier passes)
+wednesday_outer_test,fpr,40,method vs method,Permutation importance,RFE (Random Forest),0.041,0.002,-0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,40,method vs method,Gini importance,RFE (Random Forest),-0.0,0.003,-0.001,0.002,no clear difference
+wednesday_outer_test,fpr,40,method vs full 66,Mutual Information,Full-feature baseline (66),-0.0,0.003,-0.007,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,40,method vs full 66,Permutation importance,Full-feature baseline (66),0.037,0.003,-0.006,0.001,mixed (classifiers disagree)
+wednesday_outer_test,fpr,40,method vs full 66,Gini importance,Full-feature baseline (66),-0.004,0.003,-0.006,0.001,B better
+wednesday_outer_test,fpr,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.004,0.003,-0.005,0.002,B better
+wednesday_outer_test,fpr,50,method vs method,Mutual Information,Permutation importance,-0.004,0.003,0.08,0.027,mixed (classifiers disagree)
+wednesday_outer_test,fpr,50,method vs method,Mutual Information,Gini importance,-0.001,0.003,-0.006,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,50,method vs method,Mutual Information,RFE (Random Forest),-0.002,0.005,-0.006,0.003,mixed (only one classifier passes)
+wednesday_outer_test,fpr,50,method vs method,Permutation importance,Gini importance,0.003,0.003,-0.087,0.027,mixed (classifiers disagree)
+wednesday_outer_test,fpr,50,method vs method,Permutation importance,RFE (Random Forest),0.001,0.005,-0.086,0.027,mixed (only one classifier passes)
+wednesday_outer_test,fpr,50,method vs method,Gini importance,RFE (Random Forest),-0.001,0.005,0.0,0.003,no clear difference
+wednesday_outer_test,fpr,50,method vs full 66,Mutual Information,Full-feature baseline (66),-0.002,0.003,-0.008,0.002,mixed (only one classifier passes)
+wednesday_outer_test,fpr,50,method vs full 66,Permutation importance,Full-feature baseline (66),0.002,0.003,-0.088,0.027,mixed (only one classifier passes)
+wednesday_outer_test,fpr,50,method vs full 66,Gini importance,Full-feature baseline (66),-0.001,0.003,-0.001,0.001,no clear difference
+wednesday_outer_test,fpr,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.0,0.005,-0.002,0.003,no clear difference
+wednesday_outer_test,balanced_accuracy,5,method vs method,Mutual Information,Permutation importance,-1.623,0.005,-1.905,0.002,B better
+wednesday_outer_test,balanced_accuracy,5,method vs method,Mutual Information,Gini importance,2.991,0.005,2.744,0.001,A better
+wednesday_outer_test,balanced_accuracy,5,method vs method,Mutual Information,RFE (Random Forest),2.994,0.005,2.78,0.001,A better
+wednesday_outer_test,balanced_accuracy,5,method vs method,Permutation importance,Gini importance,4.614,0.002,4.649,0.002,A better
+wednesday_outer_test,balanced_accuracy,5,method vs method,Permutation importance,RFE (Random Forest),4.617,0.001,4.686,0.002,A better
+wednesday_outer_test,balanced_accuracy,5,method vs method,Gini importance,RFE (Random Forest),0.003,0.002,0.037,0.001,A better
+wednesday_outer_test,balanced_accuracy,5,method vs full 66,Mutual Information,Full-feature baseline (66),-1.595,0.006,-2.013,0.001,B better
+wednesday_outer_test,balanced_accuracy,5,method vs full 66,Permutation importance,Full-feature baseline (66),0.028,0.006,-0.108,0.002,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,5,method vs full 66,Gini importance,Full-feature baseline (66),-4.585,0.006,-4.757,0.001,B better
+wednesday_outer_test,balanced_accuracy,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-4.589,0.006,-4.794,0.001,B better
+wednesday_outer_test,balanced_accuracy,10,method vs method,Mutual Information,Permutation importance,-0.032,0.003,0.018,0.002,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,10,method vs method,Mutual Information,Gini importance,3.808,0.004,3.837,0.002,A better
+wednesday_outer_test,balanced_accuracy,10,method vs method,Mutual Information,RFE (Random Forest),0.632,0.003,0.588,0.004,A better
+wednesday_outer_test,balanced_accuracy,10,method vs method,Permutation importance,Gini importance,3.84,0.004,3.818,0.002,A better
+wednesday_outer_test,balanced_accuracy,10,method vs method,Permutation importance,RFE (Random Forest),0.665,0.002,0.569,0.004,A better
+wednesday_outer_test,balanced_accuracy,10,method vs method,Gini importance,RFE (Random Forest),-3.176,0.004,-3.249,0.004,B better
+wednesday_outer_test,balanced_accuracy,10,method vs full 66,Mutual Information,Full-feature baseline (66),-0.005,0.006,-0.078,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,10,method vs full 66,Permutation importance,Full-feature baseline (66),0.028,0.006,-0.097,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,10,method vs full 66,Gini importance,Full-feature baseline (66),-3.813,0.006,-3.915,0.002,B better
+wednesday_outer_test,balanced_accuracy,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.637,0.006,-0.666,0.004,B better
+wednesday_outer_test,balanced_accuracy,15,method vs method,Mutual Information,Permutation importance,-0.014,0.002,-0.004,0.002,B better
+wednesday_outer_test,balanced_accuracy,15,method vs method,Mutual Information,Gini importance,0.351,0.002,0.355,0.008,A better
+wednesday_outer_test,balanced_accuracy,15,method vs method,Mutual Information,RFE (Random Forest),0.332,0.003,0.32,0.007,A better
+wednesday_outer_test,balanced_accuracy,15,method vs method,Permutation importance,Gini importance,0.365,0.002,0.36,0.008,A better
+wednesday_outer_test,balanced_accuracy,15,method vs method,Permutation importance,RFE (Random Forest),0.346,0.003,0.324,0.007,A better
+wednesday_outer_test,balanced_accuracy,15,method vs method,Gini importance,RFE (Random Forest),-0.019,0.003,-0.036,0.008,B better
+wednesday_outer_test,balanced_accuracy,15,method vs full 66,Mutual Information,Full-feature baseline (66),0.073,0.006,-0.009,0.002,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,15,method vs full 66,Permutation importance,Full-feature baseline (66),0.088,0.006,-0.005,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,15,method vs full 66,Gini importance,Full-feature baseline (66),-0.277,0.006,-0.365,0.008,B better
+wednesday_outer_test,balanced_accuracy,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.258,0.006,-0.329,0.007,B better
+wednesday_outer_test,balanced_accuracy,20,method vs method,Mutual Information,Permutation importance,-0.06,0.006,-0.002,0.001,B better
+wednesday_outer_test,balanced_accuracy,20,method vs method,Mutual Information,Gini importance,-0.007,0.006,0.01,0.002,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,20,method vs method,Mutual Information,RFE (Random Forest),-0.029,0.006,0.0,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,20,method vs method,Permutation importance,Gini importance,0.052,0.005,0.012,0.002,A better
+wednesday_outer_test,balanced_accuracy,20,method vs method,Permutation importance,RFE (Random Forest),0.03,0.004,0.002,0.002,A better
+wednesday_outer_test,balanced_accuracy,20,method vs method,Gini importance,RFE (Random Forest),-0.022,0.005,-0.01,0.002,B better
+wednesday_outer_test,balanced_accuracy,20,method vs full 66,Mutual Information,Full-feature baseline (66),0.029,0.006,-0.006,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,20,method vs full 66,Permutation importance,Full-feature baseline (66),0.089,0.006,-0.003,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,20,method vs full 66,Gini importance,Full-feature baseline (66),0.037,0.006,-0.015,0.002,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.058,0.006,-0.006,0.002,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,30,method vs method,Mutual Information,Permutation importance,-0.093,0.005,-0.002,0.002,B better
+wednesday_outer_test,balanced_accuracy,30,method vs method,Mutual Information,Gini importance,-0.008,0.006,-0.003,0.002,B better
+wednesday_outer_test,balanced_accuracy,30,method vs method,Mutual Information,RFE (Random Forest),-0.017,0.005,-0.003,0.003,B better
+wednesday_outer_test,balanced_accuracy,30,method vs method,Permutation importance,Gini importance,0.085,0.006,-0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,30,method vs method,Permutation importance,RFE (Random Forest),0.076,0.005,-0.001,0.003,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,30,method vs method,Gini importance,RFE (Random Forest),-0.009,0.006,0.001,0.003,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,30,method vs full 66,Mutual Information,Full-feature baseline (66),-0.004,0.006,-0.008,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,30,method vs full 66,Permutation importance,Full-feature baseline (66),0.089,0.006,-0.006,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,30,method vs full 66,Gini importance,Full-feature baseline (66),0.004,0.006,-0.005,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.013,0.006,-0.005,0.003,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,40,method vs method,Mutual Information,Permutation importance,-0.07,0.003,0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,40,method vs method,Mutual Information,Gini importance,0.01,0.009,-0.0,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,40,method vs method,Mutual Information,RFE (Random Forest),0.005,0.01,-0.0,0.002,no clear difference
+wednesday_outer_test,balanced_accuracy,40,method vs method,Permutation importance,Gini importance,0.08,0.009,-0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,40,method vs method,Permutation importance,RFE (Random Forest),0.075,0.01,-0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,40,method vs method,Gini importance,RFE (Random Forest),-0.005,0.01,0.0,0.002,no clear difference
+wednesday_outer_test,balanced_accuracy,40,method vs full 66,Mutual Information,Full-feature baseline (66),0.005,0.006,-0.004,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,40,method vs full 66,Permutation importance,Full-feature baseline (66),0.075,0.006,-0.004,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,40,method vs full 66,Gini importance,Full-feature baseline (66),-0.005,0.009,-0.003,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.0,0.01,-0.004,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,50,method vs method,Mutual Information,Permutation importance,-0.079,0.006,0.044,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,50,method vs method,Mutual Information,Gini importance,-0.005,0.006,-0.003,0.001,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,50,method vs method,Mutual Information,RFE (Random Forest),0.0,0.006,-0.004,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,50,method vs method,Permutation importance,Gini importance,0.074,0.004,-0.047,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,50,method vs method,Permutation importance,RFE (Random Forest),0.079,0.003,-0.047,0.002,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,50,method vs method,Gini importance,RFE (Random Forest),0.005,0.004,-0.001,0.002,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,50,method vs full 66,Mutual Information,Full-feature baseline (66),0.001,0.006,-0.004,0.001,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,50,method vs full 66,Permutation importance,Full-feature baseline (66),0.08,0.006,-0.048,0.001,mixed (classifiers disagree)
+wednesday_outer_test,balanced_accuracy,50,method vs full 66,Gini importance,Full-feature baseline (66),0.006,0.006,-0.001,0.001,mixed (only one classifier passes)
+wednesday_outer_test,balanced_accuracy,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.001,0.006,-0.001,0.002,no clear difference
+wednesday_outer_test,roc_auc,5,method vs method,Mutual Information,Permutation importance,-0.319,0.006,-0.15,0.001,B better
+wednesday_outer_test,roc_auc,5,method vs method,Mutual Information,Gini importance,0.435,0.006,0.619,0.001,A better
+wednesday_outer_test,roc_auc,5,method vs method,Mutual Information,RFE (Random Forest),0.439,0.006,0.627,0.001,A better
+wednesday_outer_test,roc_auc,5,method vs method,Permutation importance,Gini importance,0.754,0.003,0.769,0.0,A better
+wednesday_outer_test,roc_auc,5,method vs method,Permutation importance,RFE (Random Forest),0.758,0.001,0.777,0.0,A better
+wednesday_outer_test,roc_auc,5,method vs method,Gini importance,RFE (Random Forest),0.004,0.003,0.008,0.0,A better
+wednesday_outer_test,roc_auc,5,method vs full 66,Mutual Information,Full-feature baseline (66),-0.316,0.006,-0.153,0.001,B better
+wednesday_outer_test,roc_auc,5,method vs full 66,Permutation importance,Full-feature baseline (66),0.003,0.002,-0.003,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,5,method vs full 66,Gini importance,Full-feature baseline (66),-0.751,0.003,-0.772,0.0,B better
+wednesday_outer_test,roc_auc,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.754,0.002,-0.78,0.0,B better
+wednesday_outer_test,roc_auc,10,method vs method,Mutual Information,Permutation importance,-0.011,0.001,0.0,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,10,method vs method,Mutual Information,Gini importance,0.381,0.001,0.394,0.001,A better
+wednesday_outer_test,roc_auc,10,method vs method,Mutual Information,RFE (Random Forest),0.087,0.005,0.021,0.001,A better
+wednesday_outer_test,roc_auc,10,method vs method,Permutation importance,Gini importance,0.393,0.001,0.393,0.001,A better
+wednesday_outer_test,roc_auc,10,method vs method,Permutation importance,RFE (Random Forest),0.098,0.005,0.02,0.001,A better
+wednesday_outer_test,roc_auc,10,method vs method,Gini importance,RFE (Random Forest),-0.294,0.005,-0.373,0.001,B better
+wednesday_outer_test,roc_auc,10,method vs full 66,Mutual Information,Full-feature baseline (66),-0.007,0.002,-0.002,0.0,B better
+wednesday_outer_test,roc_auc,10,method vs full 66,Permutation importance,Full-feature baseline (66),0.004,0.002,-0.003,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,10,method vs full 66,Gini importance,Full-feature baseline (66),-0.388,0.002,-0.396,0.001,B better
+wednesday_outer_test,roc_auc,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.094,0.005,-0.023,0.001,B better
+wednesday_outer_test,roc_auc,15,method vs method,Mutual Information,Permutation importance,0.001,0.002,-0.0,0.0,no clear difference
+wednesday_outer_test,roc_auc,15,method vs method,Mutual Information,Gini importance,0.069,0.003,0.007,0.0,A better
+wednesday_outer_test,roc_auc,15,method vs method,Mutual Information,RFE (Random Forest),0.067,0.003,0.005,0.0,A better
+wednesday_outer_test,roc_auc,15,method vs method,Permutation importance,Gini importance,0.068,0.003,0.007,0.0,A better
+wednesday_outer_test,roc_auc,15,method vs method,Permutation importance,RFE (Random Forest),0.066,0.003,0.005,0.0,A better
+wednesday_outer_test,roc_auc,15,method vs method,Gini importance,RFE (Random Forest),-0.002,0.003,-0.002,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,15,method vs full 66,Mutual Information,Full-feature baseline (66),0.004,0.002,-0.001,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,15,method vs full 66,Permutation importance,Full-feature baseline (66),0.003,0.002,-0.001,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,15,method vs full 66,Gini importance,Full-feature baseline (66),-0.065,0.003,-0.008,0.0,B better
+wednesday_outer_test,roc_auc,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.063,0.003,-0.006,0.0,B better
+wednesday_outer_test,roc_auc,20,method vs method,Mutual Information,Permutation importance,-0.007,0.001,-0.0,0.0,B better
+wednesday_outer_test,roc_auc,20,method vs method,Mutual Information,Gini importance,0.001,0.001,0.001,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,20,method vs method,Mutual Information,RFE (Random Forest),-0.001,0.001,-0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,20,method vs method,Permutation importance,Gini importance,0.009,0.001,0.001,0.0,A better
+wednesday_outer_test,roc_auc,20,method vs method,Permutation importance,RFE (Random Forest),0.006,0.001,0.0,0.0,A better
+wednesday_outer_test,roc_auc,20,method vs method,Gini importance,RFE (Random Forest),-0.002,0.001,-0.001,0.0,B better
+wednesday_outer_test,roc_auc,20,method vs full 66,Mutual Information,Full-feature baseline (66),-0.003,0.002,-0.001,0.0,B better
+wednesday_outer_test,roc_auc,20,method vs full 66,Permutation importance,Full-feature baseline (66),0.005,0.002,-0.0,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,20,method vs full 66,Gini importance,Full-feature baseline (66),-0.004,0.002,-0.001,0.0,B better
+wednesday_outer_test,roc_auc,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.001,0.002,-0.001,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,30,method vs method,Mutual Information,Permutation importance,-0.005,0.002,-0.0,0.0,B better
+wednesday_outer_test,roc_auc,30,method vs method,Mutual Information,Gini importance,0.002,0.001,-0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,30,method vs method,Mutual Information,RFE (Random Forest),0.002,0.001,-0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,30,method vs method,Permutation importance,Gini importance,0.007,0.002,0.0,0.0,A better
+wednesday_outer_test,roc_auc,30,method vs method,Permutation importance,RFE (Random Forest),0.007,0.002,0.0,0.0,A better
+wednesday_outer_test,roc_auc,30,method vs method,Gini importance,RFE (Random Forest),0.0,0.001,-0.0,0.0,no clear difference
+wednesday_outer_test,roc_auc,30,method vs full 66,Mutual Information,Full-feature baseline (66),-0.001,0.002,-0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,30,method vs full 66,Permutation importance,Full-feature baseline (66),0.004,0.002,-0.0,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,30,method vs full 66,Gini importance,Full-feature baseline (66),-0.003,0.002,-0.0,0.0,B better
+wednesday_outer_test,roc_auc,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.003,0.002,-0.0,0.0,B better
+wednesday_outer_test,roc_auc,40,method vs method,Mutual Information,Permutation importance,0.004,0.002,0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,40,method vs method,Mutual Information,Gini importance,0.002,0.001,0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,40,method vs method,Mutual Information,RFE (Random Forest),0.002,0.001,0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,40,method vs method,Permutation importance,Gini importance,-0.002,0.002,0.0,0.0,no clear difference
+wednesday_outer_test,roc_auc,40,method vs method,Permutation importance,RFE (Random Forest),-0.003,0.002,0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,40,method vs method,Gini importance,RFE (Random Forest),-0.001,0.001,0.0,0.0,no clear difference
+wednesday_outer_test,roc_auc,40,method vs full 66,Mutual Information,Full-feature baseline (66),-0.0,0.002,-0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,40,method vs full 66,Permutation importance,Full-feature baseline (66),-0.004,0.002,-0.0,0.0,B better
+wednesday_outer_test,roc_auc,40,method vs full 66,Gini importance,Full-feature baseline (66),-0.003,0.002,-0.0,0.0,B better
+wednesday_outer_test,roc_auc,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.002,0.002,-0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,50,method vs method,Mutual Information,Permutation importance,-0.003,0.002,0.0,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,50,method vs method,Mutual Information,Gini importance,0.002,0.002,-0.0,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,50,method vs method,Mutual Information,RFE (Random Forest),0.001,0.002,-0.0,0.0,no clear difference
+wednesday_outer_test,roc_auc,50,method vs method,Permutation importance,Gini importance,0.004,0.002,-0.0,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,50,method vs method,Permutation importance,RFE (Random Forest),0.003,0.002,-0.0,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,50,method vs method,Gini importance,RFE (Random Forest),-0.001,0.001,0.0,0.0,no clear difference
+wednesday_outer_test,roc_auc,50,method vs full 66,Mutual Information,Full-feature baseline (66),-0.001,0.002,-0.0,0.0,mixed (only one classifier passes)
+wednesday_outer_test,roc_auc,50,method vs full 66,Permutation importance,Full-feature baseline (66),0.002,0.002,-0.001,0.0,mixed (classifiers disagree)
+wednesday_outer_test,roc_auc,50,method vs full 66,Gini importance,Full-feature baseline (66),-0.002,0.002,-0.0,0.0,B better
+wednesday_outer_test,roc_auc,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.001,0.002,-0.0,0.0,mixed (only one classifier passes)
+friday_ddos,recall,5,method vs method,Mutual Information,Permutation importance,69.638,0.015,73.893,0.0,A better
+friday_ddos,recall,5,method vs method,Mutual Information,Gini importance,6.569,0.094,10.851,0.036,A better
+friday_ddos,recall,5,method vs method,Mutual Information,RFE (Random Forest),6.489,0.015,10.337,0.0,A better
+friday_ddos,recall,5,method vs method,Permutation importance,Gini importance,-63.069,0.094,-63.042,0.036,B better
+friday_ddos,recall,5,method vs method,Permutation importance,RFE (Random Forest),-63.149,0.001,-63.556,0.0,B better
+friday_ddos,recall,5,method vs method,Gini importance,RFE (Random Forest),-0.08,0.094,-0.514,0.036,mixed (only one classifier passes)
+friday_ddos,recall,5,method vs full 66,Mutual Information,Full-feature baseline (66),21.217,18.519,73.848,0.049,A better
+friday_ddos,recall,5,method vs full 66,Permutation importance,Full-feature baseline (66),-48.421,18.519,-0.046,0.049,mixed (only one classifier passes)
+friday_ddos,recall,5,method vs full 66,Gini importance,Full-feature baseline (66),14.648,18.519,62.997,0.049,mixed (only one classifier passes)
+friday_ddos,recall,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),14.727,18.519,63.511,0.049,mixed (only one classifier passes)
+friday_ddos,recall,10,method vs method,Mutual Information,Permutation importance,22.15,30.288,32.217,31.078,mixed (only one classifier passes)
+friday_ddos,recall,10,method vs method,Mutual Information,Gini importance,0.245,0.151,-0.357,0.237,mixed (classifiers disagree)
+friday_ddos,recall,10,method vs method,Mutual Information,RFE (Random Forest),0.41,0.024,-0.225,0.237,mixed (only one classifier passes)
+friday_ddos,recall,10,method vs method,Permutation importance,Gini importance,-21.905,30.288,-32.574,31.078,mixed (only one classifier passes)
+friday_ddos,recall,10,method vs method,Permutation importance,RFE (Random Forest),-21.74,30.288,-32.442,31.078,mixed (only one classifier passes)
+friday_ddos,recall,10,method vs method,Gini importance,RFE (Random Forest),0.165,0.151,0.132,0.055,A better
+friday_ddos,recall,10,method vs full 66,Mutual Information,Full-feature baseline (66),15.171,18.519,63.158,0.237,mixed (only one classifier passes)
+friday_ddos,recall,10,method vs full 66,Permutation importance,Full-feature baseline (66),-6.979,30.288,30.94,31.078,no clear difference
+friday_ddos,recall,10,method vs full 66,Gini importance,Full-feature baseline (66),14.926,18.519,63.514,0.049,mixed (only one classifier passes)
+friday_ddos,recall,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),14.761,18.519,63.383,0.055,mixed (only one classifier passes)
+friday_ddos,recall,15,method vs method,Mutual Information,Permutation importance,9.734,20.011,62.475,1.527,mixed (only one classifier passes)
+friday_ddos,recall,15,method vs method,Mutual Information,Gini importance,0.014,0.011,-0.426,0.279,mixed (classifiers disagree)
+friday_ddos,recall,15,method vs method,Mutual Information,RFE (Random Forest),0.124,0.13,9.844,12.358,no clear difference
+friday_ddos,recall,15,method vs method,Permutation importance,Gini importance,-9.72,20.011,-62.902,1.527,mixed (only one classifier passes)
+friday_ddos,recall,15,method vs method,Permutation importance,RFE (Random Forest),-9.611,20.011,-52.632,12.358,mixed (only one classifier passes)
+friday_ddos,recall,15,method vs method,Gini importance,RFE (Random Forest),0.11,0.13,10.27,12.358,no clear difference
+friday_ddos,recall,15,method vs full 66,Mutual Information,Full-feature baseline (66),15.136,18.519,63.132,0.279,mixed (only one classifier passes)
+friday_ddos,recall,15,method vs full 66,Permutation importance,Full-feature baseline (66),5.402,20.011,0.657,1.527,no clear difference
+friday_ddos,recall,15,method vs full 66,Gini importance,Full-feature baseline (66),15.123,18.519,63.559,0.049,mixed (only one classifier passes)
+friday_ddos,recall,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),15.013,18.519,53.289,12.358,mixed (only one classifier passes)
+friday_ddos,recall,20,method vs method,Mutual Information,Permutation importance,25.699,27.673,16.295,13.859,mixed (only one classifier passes)
+friday_ddos,recall,20,method vs method,Mutual Information,Gini importance,-0.015,0.058,-47.129,13.859,mixed (only one classifier passes)
+friday_ddos,recall,20,method vs method,Mutual Information,RFE (Random Forest),0.08,0.113,1.828,21.303,no clear difference
+friday_ddos,recall,20,method vs method,Permutation importance,Gini importance,-25.714,27.673,-63.424,0.058,mixed (only one classifier passes)
+friday_ddos,recall,20,method vs method,Permutation importance,RFE (Random Forest),-25.619,27.673,-14.468,21.303,no clear difference
+friday_ddos,recall,20,method vs method,Gini importance,RFE (Random Forest),0.095,0.113,48.956,21.303,mixed (only one classifier passes)
+friday_ddos,recall,20,method vs full 66,Mutual Information,Full-feature baseline (66),15.071,18.519,16.266,13.859,mixed (only one classifier passes)
+friday_ddos,recall,20,method vs full 66,Permutation importance,Full-feature baseline (66),-10.628,27.673,-0.029,0.049,no clear difference
+friday_ddos,recall,20,method vs full 66,Gini importance,Full-feature baseline (66),15.086,18.519,63.395,0.058,mixed (only one classifier passes)
+friday_ddos,recall,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),14.992,18.519,14.438,21.303,no clear difference
+friday_ddos,recall,30,method vs method,Mutual Information,Permutation importance,20.676,22.987,-1.81,4.064,no clear difference
+friday_ddos,recall,30,method vs method,Mutual Information,Gini importance,-0.102,0.09,-14.85,24.03,mixed (only one classifier passes)
+friday_ddos,recall,30,method vs method,Mutual Information,RFE (Random Forest),-0.087,0.09,-16.93,17.074,no clear difference
+friday_ddos,recall,30,method vs method,Permutation importance,Gini importance,-20.778,22.987,-13.04,24.03,no clear difference
+friday_ddos,recall,30,method vs method,Permutation importance,RFE (Random Forest),-20.763,22.987,-15.12,17.074,no clear difference
+friday_ddos,recall,30,method vs method,Gini importance,RFE (Random Forest),0.015,0.077,-2.08,24.03,no clear difference
+friday_ddos,recall,30,method vs full 66,Mutual Information,Full-feature baseline (66),14.98,18.519,-0.023,0.049,no clear difference
+friday_ddos,recall,30,method vs full 66,Permutation importance,Full-feature baseline (66),-5.696,22.987,1.787,4.064,no clear difference
+friday_ddos,recall,30,method vs full 66,Gini importance,Full-feature baseline (66),15.082,18.519,14.827,24.03,no clear difference
+friday_ddos,recall,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),15.067,18.519,16.907,17.074,no clear difference
+friday_ddos,recall,40,method vs method,Mutual Information,Permutation importance,8.98,25.977,-0.001,0.002,no clear difference
+friday_ddos,recall,40,method vs method,Mutual Information,Gini importance,-7.436,25.977,-0.051,0.079,no clear difference
+friday_ddos,recall,40,method vs method,Mutual Information,RFE (Random Forest),0.125,26.405,-0.032,0.043,no clear difference
+friday_ddos,recall,40,method vs method,Permutation importance,Gini importance,-16.416,19.098,-0.05,0.079,no clear difference
+friday_ddos,recall,40,method vs method,Permutation importance,RFE (Random Forest),-8.855,26.405,-0.031,0.043,no clear difference
+friday_ddos,recall,40,method vs method,Gini importance,RFE (Random Forest),7.561,26.405,0.019,0.079,no clear difference
+friday_ddos,recall,40,method vs full 66,Mutual Information,Full-feature baseline (66),-7.602,25.977,-0.031,0.049,no clear difference
+friday_ddos,recall,40,method vs full 66,Permutation importance,Full-feature baseline (66),-16.582,18.724,-0.031,0.049,no clear difference
+friday_ddos,recall,40,method vs full 66,Gini importance,Full-feature baseline (66),-0.166,19.098,0.02,0.079,no clear difference
+friday_ddos,recall,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-7.727,26.405,0.0,0.049,no clear difference
+friday_ddos,recall,50,method vs method,Mutual Information,Permutation importance,-14.815,23.019,-0.001,0.0,mixed (only one classifier passes)
+friday_ddos,recall,50,method vs method,Mutual Information,Gini importance,-5.268,23.019,-0.002,0.004,no clear difference
+friday_ddos,recall,50,method vs method,Mutual Information,RFE (Random Forest),-7.424,23.019,-0.002,0.002,no clear difference
+friday_ddos,recall,50,method vs method,Permutation importance,Gini importance,9.547,19.562,-0.002,0.004,no clear difference
+friday_ddos,recall,50,method vs method,Permutation importance,RFE (Random Forest),7.391,22.055,-0.001,0.002,no clear difference
+friday_ddos,recall,50,method vs method,Gini importance,RFE (Random Forest),-2.156,22.055,0.001,0.004,no clear difference
+friday_ddos,recall,50,method vs full 66,Mutual Information,Full-feature baseline (66),-9.179,23.019,-0.031,0.049,no clear difference
+friday_ddos,recall,50,method vs full 66,Permutation importance,Full-feature baseline (66),5.636,18.519,-0.031,0.049,no clear difference
+friday_ddos,recall,50,method vs full 66,Gini importance,Full-feature baseline (66),-3.911,19.562,-0.029,0.049,no clear difference
+friday_ddos,recall,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-1.755,22.055,-0.03,0.049,no clear difference
+friday_ddos,fpr,5,method vs method,Mutual Information,Permutation importance,1.355,0.798,1.229,0.007,A better
+friday_ddos,fpr,5,method vs method,Mutual Information,Gini importance,-0.308,0.014,-1.272,0.002,B better
+friday_ddos,fpr,5,method vs method,Mutual Information,RFE (Random Forest),-0.306,0.014,-1.239,0.012,B better
+friday_ddos,fpr,5,method vs method,Permutation importance,Gini importance,-1.663,0.798,-2.501,0.007,B better
+friday_ddos,fpr,5,method vs method,Permutation importance,RFE (Random Forest),-1.661,0.798,-2.468,0.012,B better
+friday_ddos,fpr,5,method vs method,Gini importance,RFE (Random Forest),0.002,0.001,0.033,0.012,A better
+friday_ddos,fpr,5,method vs full 66,Mutual Information,Full-feature baseline (66),-1.121,0.014,-2.19,0.015,B better
+friday_ddos,fpr,5,method vs full 66,Permutation importance,Full-feature baseline (66),-2.476,0.798,-3.419,0.015,B better
+friday_ddos,fpr,5,method vs full 66,Gini importance,Full-feature baseline (66),-0.813,0.01,-0.918,0.015,B better
+friday_ddos,fpr,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.815,0.01,-0.951,0.015,B better
+friday_ddos,fpr,10,method vs method,Mutual Information,Permutation importance,-0.049,0.003,2.368,1.475,mixed (classifiers disagree)
+friday_ddos,fpr,10,method vs method,Mutual Information,Gini importance,0.032,0.003,0.028,0.019,A better
+friday_ddos,fpr,10,method vs method,Mutual Information,RFE (Random Forest),0.677,0.006,0.973,0.004,A better
+friday_ddos,fpr,10,method vs method,Permutation importance,Gini importance,0.08,0.003,-2.339,1.475,mixed (classifiers disagree)
+friday_ddos,fpr,10,method vs method,Permutation importance,RFE (Random Forest),0.726,0.006,-1.395,1.475,mixed (only one classifier passes)
+friday_ddos,fpr,10,method vs method,Gini importance,RFE (Random Forest),0.645,0.006,0.945,0.019,A better
+friday_ddos,fpr,10,method vs full 66,Mutual Information,Full-feature baseline (66),-0.037,0.01,-0.086,0.015,B better
+friday_ddos,fpr,10,method vs full 66,Permutation importance,Full-feature baseline (66),0.012,0.01,-2.453,1.475,mixed (classifiers disagree)
+friday_ddos,fpr,10,method vs full 66,Gini importance,Full-feature baseline (66),-0.068,0.01,-0.114,0.019,B better
+friday_ddos,fpr,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.714,0.01,-1.059,0.015,B better
+friday_ddos,fpr,15,method vs method,Mutual Information,Permutation importance,-0.016,0.011,-0.379,0.846,mixed (only one classifier passes)
+friday_ddos,fpr,15,method vs method,Mutual Information,Gini importance,0.303,0.015,0.183,0.846,mixed (only one classifier passes)
+friday_ddos,fpr,15,method vs method,Mutual Information,RFE (Random Forest),0.236,0.008,0.051,0.846,mixed (only one classifier passes)
+friday_ddos,fpr,15,method vs method,Permutation importance,Gini importance,0.319,0.015,0.562,0.025,A better
+friday_ddos,fpr,15,method vs method,Permutation importance,RFE (Random Forest),0.253,0.011,0.43,0.043,A better
+friday_ddos,fpr,15,method vs method,Gini importance,RFE (Random Forest),-0.066,0.015,-0.132,0.043,B better
+friday_ddos,fpr,15,method vs full 66,Mutual Information,Full-feature baseline (66),0.011,0.01,-0.375,0.846,mixed (only one classifier passes)
+friday_ddos,fpr,15,method vs full 66,Permutation importance,Full-feature baseline (66),0.027,0.011,0.004,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,15,method vs full 66,Gini importance,Full-feature baseline (66),-0.292,0.015,-0.558,0.025,B better
+friday_ddos,fpr,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.226,0.01,-0.426,0.043,B better
+friday_ddos,fpr,20,method vs method,Mutual Information,Permutation importance,-0.05,0.008,-0.003,0.002,B better
+friday_ddos,fpr,20,method vs method,Mutual Information,Gini importance,0.011,0.005,0.055,0.1,mixed (only one classifier passes)
+friday_ddos,fpr,20,method vs method,Mutual Information,RFE (Random Forest),-0.042,0.009,-0.002,0.002,mixed (only one classifier passes)
+friday_ddos,fpr,20,method vs method,Permutation importance,Gini importance,0.061,0.008,0.058,0.1,mixed (only one classifier passes)
+friday_ddos,fpr,20,method vs method,Permutation importance,RFE (Random Forest),0.008,0.009,0.001,0.002,no clear difference
+friday_ddos,fpr,20,method vs method,Gini importance,RFE (Random Forest),-0.053,0.009,-0.057,0.1,mixed (only one classifier passes)
+friday_ddos,fpr,20,method vs full 66,Mutual Information,Full-feature baseline (66),-0.021,0.01,0.002,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,20,method vs full 66,Permutation importance,Full-feature baseline (66),0.028,0.01,0.005,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,20,method vs full 66,Gini importance,Full-feature baseline (66),-0.032,0.01,-0.053,0.1,mixed (only one classifier passes)
+friday_ddos,fpr,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),0.02,0.01,0.004,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs method,Mutual Information,Permutation importance,-0.07,0.006,-0.001,0.002,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs method,Mutual Information,Gini importance,-0.024,0.006,-0.001,0.002,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs method,Mutual Information,RFE (Random Forest),-0.036,0.014,-0.0,0.002,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs method,Permutation importance,Gini importance,0.046,0.004,0.0,0.001,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs method,Permutation importance,RFE (Random Forest),0.035,0.014,0.001,0.001,A better
+friday_ddos,fpr,30,method vs method,Gini importance,RFE (Random Forest),-0.011,0.014,0.001,0.001,no clear difference
+friday_ddos,fpr,30,method vs full 66,Mutual Information,Full-feature baseline (66),-0.038,0.01,0.004,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs full 66,Permutation importance,Full-feature baseline (66),0.033,0.01,0.005,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs full 66,Gini importance,Full-feature baseline (66),-0.013,0.01,0.005,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.002,0.014,0.004,0.015,no clear difference
+friday_ddos,fpr,40,method vs method,Mutual Information,Permutation importance,-0.048,0.001,-0.002,0.002,B better
+friday_ddos,fpr,40,method vs method,Mutual Information,Gini importance,0.002,0.006,-0.001,0.002,no clear difference
+friday_ddos,fpr,40,method vs method,Mutual Information,RFE (Random Forest),-0.001,0.002,-0.0,0.002,no clear difference
+friday_ddos,fpr,40,method vs method,Permutation importance,Gini importance,0.05,0.006,0.001,0.001,A better
+friday_ddos,fpr,40,method vs method,Permutation importance,RFE (Random Forest),0.047,0.002,0.002,0.001,A better
+friday_ddos,fpr,40,method vs method,Gini importance,RFE (Random Forest),-0.003,0.006,0.001,0.001,no clear difference
+friday_ddos,fpr,40,method vs full 66,Mutual Information,Full-feature baseline (66),-0.016,0.01,0.004,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,40,method vs full 66,Permutation importance,Full-feature baseline (66),0.033,0.01,0.007,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,40,method vs full 66,Gini importance,Full-feature baseline (66),-0.018,0.01,0.005,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.015,0.01,0.005,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,50,method vs method,Mutual Information,Permutation importance,-0.04,0.002,0.028,0.011,mixed (classifiers disagree)
+friday_ddos,fpr,50,method vs method,Mutual Information,Gini importance,-0.004,0.002,-0.001,0.002,mixed (only one classifier passes)
+friday_ddos,fpr,50,method vs method,Mutual Information,RFE (Random Forest),-0.001,0.002,-0.001,0.002,no clear difference
+friday_ddos,fpr,50,method vs method,Permutation importance,Gini importance,0.036,0.002,-0.029,0.011,mixed (classifiers disagree)
+friday_ddos,fpr,50,method vs method,Permutation importance,RFE (Random Forest),0.039,0.002,-0.029,0.011,mixed (classifiers disagree)
+friday_ddos,fpr,50,method vs method,Gini importance,RFE (Random Forest),0.003,0.002,-0.001,0.001,mixed (only one classifier passes)
+friday_ddos,fpr,50,method vs full 66,Mutual Information,Full-feature baseline (66),-0.018,0.01,0.005,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,50,method vs full 66,Permutation importance,Full-feature baseline (66),0.022,0.01,-0.023,0.015,mixed (classifiers disagree)
+friday_ddos,fpr,50,method vs full 66,Gini importance,Full-feature baseline (66),-0.014,0.01,0.006,0.015,mixed (only one classifier passes)
+friday_ddos,fpr,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.017,0.01,0.007,0.015,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,5,method vs method,Mutual Information,Permutation importance,35.496,0.399,37.561,0.004,A better
+friday_ddos,balanced_accuracy,5,method vs method,Mutual Information,Gini importance,3.13,0.047,4.789,0.018,A better
+friday_ddos,balanced_accuracy,5,method vs method,Mutual Information,RFE (Random Forest),3.092,0.011,4.549,0.006,A better
+friday_ddos,balanced_accuracy,5,method vs method,Permutation importance,Gini importance,-32.366,0.399,-32.772,0.018,B better
+friday_ddos,balanced_accuracy,5,method vs method,Permutation importance,RFE (Random Forest),-32.405,0.399,-33.012,0.006,B better
+friday_ddos,balanced_accuracy,5,method vs method,Gini importance,RFE (Random Forest),-0.039,0.047,-0.241,0.018,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,5,method vs full 66,Mutual Information,Full-feature baseline (66),10.048,9.26,35.829,0.028,A better
+friday_ddos,balanced_accuracy,5,method vs full 66,Permutation importance,Full-feature baseline (66),-25.449,9.26,-1.733,0.028,B better
+friday_ddos,balanced_accuracy,5,method vs full 66,Gini importance,Full-feature baseline (66),6.917,9.26,31.039,0.028,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),6.956,9.26,31.28,0.028,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,10,method vs method,Mutual Information,Permutation importance,11.051,15.144,17.292,15.793,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,10,method vs method,Mutual Information,Gini importance,0.138,0.076,-0.164,0.119,mixed (classifiers disagree)
+friday_ddos,balanced_accuracy,10,method vs method,Mutual Information,RFE (Random Forest),0.544,0.011,0.374,0.119,A better
+friday_ddos,balanced_accuracy,10,method vs method,Permutation importance,Gini importance,-10.912,15.144,-17.457,15.793,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,10,method vs method,Permutation importance,RFE (Random Forest),-10.507,15.144,-16.918,15.793,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,10,method vs method,Gini importance,RFE (Random Forest),0.405,0.076,0.538,0.027,A better
+friday_ddos,balanced_accuracy,10,method vs full 66,Mutual Information,Full-feature baseline (66),7.567,9.26,31.536,0.119,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,10,method vs full 66,Permutation importance,Full-feature baseline (66),-3.483,15.144,14.244,15.793,no clear difference
+friday_ddos,balanced_accuracy,10,method vs full 66,Gini importance,Full-feature baseline (66),7.429,9.26,31.7,0.028,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),7.024,9.26,31.162,0.028,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs method,Mutual Information,Permutation importance,4.859,10.004,31.048,0.764,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs method,Mutual Information,Gini importance,0.158,0.008,-0.122,0.474,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs method,Mutual Information,RFE (Random Forest),0.18,0.063,4.947,6.168,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs method,Permutation importance,Gini importance,-4.701,10.004,-31.17,0.764,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs method,Permutation importance,RFE (Random Forest),-4.679,10.004,-26.101,6.168,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs method,Gini importance,RFE (Random Forest),0.022,0.063,5.069,6.168,no clear difference
+friday_ddos,balanced_accuracy,15,method vs full 66,Mutual Information,Full-feature baseline (66),7.574,9.26,31.379,0.474,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs full 66,Permutation importance,Full-feature baseline (66),2.715,10.004,0.331,0.764,no clear difference
+friday_ddos,balanced_accuracy,15,method vs full 66,Gini importance,Full-feature baseline (66),7.415,9.26,31.5,0.028,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),7.394,9.26,26.431,6.168,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,20,method vs method,Mutual Information,Permutation importance,12.825,13.835,8.146,6.929,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,20,method vs method,Mutual Information,Gini importance,-0.002,0.027,-23.537,6.929,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,20,method vs method,Mutual Information,RFE (Random Forest),0.019,0.055,0.913,10.652,no clear difference
+friday_ddos,balanced_accuracy,20,method vs method,Permutation importance,Gini importance,-12.827,13.835,-31.683,0.034,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,20,method vs method,Permutation importance,RFE (Random Forest),-12.806,13.835,-7.233,10.652,no clear difference
+friday_ddos,balanced_accuracy,20,method vs method,Gini importance,RFE (Random Forest),0.021,0.055,24.45,10.652,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,20,method vs full 66,Mutual Information,Full-feature baseline (66),7.525,9.26,8.134,6.929,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,20,method vs full 66,Permutation importance,Full-feature baseline (66),-5.3,13.835,-0.012,0.028,no clear difference
+friday_ddos,balanced_accuracy,20,method vs full 66,Gini importance,Full-feature baseline (66),7.527,9.26,31.671,0.034,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),7.506,9.26,7.221,10.652,no clear difference
+friday_ddos,balanced_accuracy,30,method vs method,Mutual Information,Permutation importance,10.303,11.493,-0.906,2.032,no clear difference
+friday_ddos,balanced_accuracy,30,method vs method,Mutual Information,Gini importance,-0.063,0.045,-7.426,12.015,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,30,method vs method,Mutual Information,RFE (Random Forest),-0.061,0.045,-8.465,8.537,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,30,method vs method,Permutation importance,Gini importance,-10.366,11.493,-6.52,12.015,no clear difference
+friday_ddos,balanced_accuracy,30,method vs method,Permutation importance,RFE (Random Forest),-10.364,11.493,-7.559,8.537,no clear difference
+friday_ddos,balanced_accuracy,30,method vs method,Gini importance,RFE (Random Forest),0.002,0.033,-1.039,12.015,no clear difference
+friday_ddos,balanced_accuracy,30,method vs full 66,Mutual Information,Full-feature baseline (66),7.471,9.26,-0.01,0.028,no clear difference
+friday_ddos,balanced_accuracy,30,method vs full 66,Permutation importance,Full-feature baseline (66),-2.832,11.493,0.896,2.032,no clear difference
+friday_ddos,balanced_accuracy,30,method vs full 66,Gini importance,Full-feature baseline (66),7.534,9.26,7.416,12.015,no clear difference
+friday_ddos,balanced_accuracy,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),7.533,9.26,8.455,8.537,no clear difference
+friday_ddos,balanced_accuracy,40,method vs method,Mutual Information,Permutation importance,4.466,12.988,-0.001,0.001,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,40,method vs method,Mutual Information,Gini importance,-3.717,12.988,-0.026,0.04,no clear difference
+friday_ddos,balanced_accuracy,40,method vs method,Mutual Information,RFE (Random Forest),0.062,13.202,-0.016,0.021,no clear difference
+friday_ddos,balanced_accuracy,40,method vs method,Permutation importance,Gini importance,-8.183,9.551,-0.025,0.04,no clear difference
+friday_ddos,balanced_accuracy,40,method vs method,Permutation importance,RFE (Random Forest),-4.404,13.202,-0.015,0.021,no clear difference
+friday_ddos,balanced_accuracy,40,method vs method,Gini importance,RFE (Random Forest),3.779,13.202,0.01,0.04,no clear difference
+friday_ddos,balanced_accuracy,40,method vs full 66,Mutual Information,Full-feature baseline (66),-3.809,12.988,-0.013,0.028,no clear difference
+friday_ddos,balanced_accuracy,40,method vs full 66,Permutation importance,Full-feature baseline (66),-8.275,9.362,-0.012,0.028,no clear difference
+friday_ddos,balanced_accuracy,40,method vs full 66,Gini importance,Full-feature baseline (66),-0.092,9.551,0.013,0.04,no clear difference
+friday_ddos,balanced_accuracy,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-3.871,13.202,0.003,0.028,no clear difference
+friday_ddos,balanced_accuracy,50,method vs method,Mutual Information,Permutation importance,-7.428,11.509,0.014,0.006,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,50,method vs method,Mutual Information,Gini importance,-2.636,11.509,-0.002,0.003,no clear difference
+friday_ddos,balanced_accuracy,50,method vs method,Mutual Information,RFE (Random Forest),-3.712,11.509,-0.002,0.001,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,50,method vs method,Permutation importance,Gini importance,4.792,9.78,-0.015,0.006,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,50,method vs method,Permutation importance,RFE (Random Forest),3.715,11.027,-0.015,0.006,mixed (only one classifier passes)
+friday_ddos,balanced_accuracy,50,method vs method,Gini importance,RFE (Random Forest),-1.076,11.027,0.0,0.003,no clear difference
+friday_ddos,balanced_accuracy,50,method vs full 66,Mutual Information,Full-feature baseline (66),-4.598,11.509,-0.013,0.028,no clear difference
+friday_ddos,balanced_accuracy,50,method vs full 66,Permutation importance,Full-feature baseline (66),2.829,9.26,-0.027,0.028,no clear difference
+friday_ddos,balanced_accuracy,50,method vs full 66,Gini importance,Full-feature baseline (66),-1.962,9.78,-0.011,0.028,no clear difference
+friday_ddos,balanced_accuracy,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.886,11.027,-0.011,0.028,no clear difference
+friday_ddos,roc_auc,5,method vs method,Mutual Information,Permutation importance,26.84,7.519,46.267,8.837,A better
+friday_ddos,roc_auc,5,method vs method,Mutual Information,Gini importance,-11.914,0.46,0.674,0.015,mixed (classifiers disagree)
+friday_ddos,roc_auc,5,method vs method,Mutual Information,RFE (Random Forest),-11.924,0.46,0.652,0.015,mixed (classifiers disagree)
+friday_ddos,roc_auc,5,method vs method,Permutation importance,Gini importance,-38.754,7.519,-45.593,8.837,B better
+friday_ddos,roc_auc,5,method vs method,Permutation importance,RFE (Random Forest),-38.763,7.519,-45.615,8.837,B better
+friday_ddos,roc_auc,5,method vs method,Gini importance,RFE (Random Forest),-0.009,0.006,-0.022,0.014,B better
+friday_ddos,roc_auc,5,method vs full 66,Mutual Information,Full-feature baseline (66),-2.616,1.993,8.372,3.432,mixed (classifiers disagree)
+friday_ddos,roc_auc,5,method vs full 66,Permutation importance,Full-feature baseline (66),-29.456,7.519,-37.895,8.837,B better
+friday_ddos,roc_auc,5,method vs full 66,Gini importance,Full-feature baseline (66),9.298,1.993,7.698,3.432,A better
+friday_ddos,roc_auc,5,method vs full 66,RFE (Random Forest),Full-feature baseline (66),9.307,1.993,7.719,3.432,A better
+friday_ddos,roc_auc,10,method vs method,Mutual Information,Permutation importance,12.652,0.715,4.208,2.106,A better
+friday_ddos,roc_auc,10,method vs method,Mutual Information,Gini importance,2.641,0.715,-4.118,1.819,mixed (classifiers disagree)
+friday_ddos,roc_auc,10,method vs method,Mutual Information,RFE (Random Forest),9.434,0.926,-2.712,1.819,mixed (classifiers disagree)
+friday_ddos,roc_auc,10,method vs method,Permutation importance,Gini importance,-10.011,0.423,-8.327,2.106,B better
+friday_ddos,roc_auc,10,method vs method,Permutation importance,RFE (Random Forest),-3.217,0.926,-6.92,2.106,B better
+friday_ddos,roc_auc,10,method vs method,Gini importance,RFE (Random Forest),6.794,0.926,1.406,0.389,A better
+friday_ddos,roc_auc,10,method vs full 66,Mutual Information,Full-feature baseline (66),2.907,1.993,3.736,3.432,A better
+friday_ddos,roc_auc,10,method vs full 66,Permutation importance,Full-feature baseline (66),-9.745,1.993,-0.473,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,10,method vs full 66,Gini importance,Full-feature baseline (66),0.266,1.993,7.854,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,10,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-6.528,1.993,6.448,3.432,mixed (classifiers disagree)
+friday_ddos,roc_auc,15,method vs method,Mutual Information,Permutation importance,2.757,1.327,-3.585,3.314,mixed (classifiers disagree)
+friday_ddos,roc_auc,15,method vs method,Mutual Information,Gini importance,-0.966,1.327,-8.386,2.495,mixed (only one classifier passes)
+friday_ddos,roc_auc,15,method vs method,Mutual Information,RFE (Random Forest),0.82,1.327,-8.606,2.495,mixed (only one classifier passes)
+friday_ddos,roc_auc,15,method vs method,Permutation importance,Gini importance,-3.723,0.729,-4.801,3.314,B better
+friday_ddos,roc_auc,15,method vs method,Permutation importance,RFE (Random Forest),-1.937,0.965,-5.021,3.314,B better
+friday_ddos,roc_auc,15,method vs method,Gini importance,RFE (Random Forest),1.787,0.965,-0.221,0.461,mixed (only one classifier passes)
+friday_ddos,roc_auc,15,method vs full 66,Mutual Information,Full-feature baseline (66),-6.472,1.993,-0.361,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,15,method vs full 66,Permutation importance,Full-feature baseline (66),-9.229,1.993,3.224,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,15,method vs full 66,Gini importance,Full-feature baseline (66),-5.506,1.993,8.024,3.432,mixed (classifiers disagree)
+friday_ddos,roc_auc,15,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-7.292,1.993,8.245,3.432,mixed (classifiers disagree)
+friday_ddos,roc_auc,20,method vs method,Mutual Information,Permutation importance,3.164,2.636,-1.091,2.389,mixed (only one classifier passes)
+friday_ddos,roc_auc,20,method vs method,Mutual Information,Gini importance,-2.736,2.636,-2.647,2.106,B better
+friday_ddos,roc_auc,20,method vs method,Mutual Information,RFE (Random Forest),-0.72,2.636,-0.614,2.106,no clear difference
+friday_ddos,roc_auc,20,method vs method,Permutation importance,Gini importance,-5.9,2.414,-1.556,2.389,mixed (only one classifier passes)
+friday_ddos,roc_auc,20,method vs method,Permutation importance,RFE (Random Forest),-3.884,1.739,0.477,2.389,mixed (only one classifier passes)
+friday_ddos,roc_auc,20,method vs method,Gini importance,RFE (Random Forest),2.015,2.414,2.033,1.311,mixed (only one classifier passes)
+friday_ddos,roc_auc,20,method vs full 66,Mutual Information,Full-feature baseline (66),-5.229,2.636,1.628,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,20,method vs full 66,Permutation importance,Full-feature baseline (66),-8.392,1.993,2.719,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,20,method vs full 66,Gini importance,Full-feature baseline (66),-2.493,2.414,4.276,3.432,mixed (classifiers disagree)
+friday_ddos,roc_auc,20,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-4.508,1.993,2.242,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs method,Mutual Information,Permutation importance,1.794,3.945,-5.671,4.121,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs method,Mutual Information,Gini importance,-3.149,3.945,-4.411,2.942,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs method,Mutual Information,RFE (Random Forest),-1.512,3.945,-5.088,2.942,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs method,Permutation importance,Gini importance,-4.942,1.967,1.26,4.121,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs method,Permutation importance,RFE (Random Forest),-3.306,2.183,0.583,4.121,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs method,Gini importance,RFE (Random Forest),1.637,2.183,-0.677,1.398,no clear difference
+friday_ddos,roc_auc,30,method vs full 66,Mutual Information,Full-feature baseline (66),-5.886,3.945,-3.702,3.432,B better
+friday_ddos,roc_auc,30,method vs full 66,Permutation importance,Full-feature baseline (66),-7.68,1.993,1.968,4.121,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs full 66,Gini importance,Full-feature baseline (66),-2.737,1.993,0.708,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,30,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-4.374,2.183,1.385,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,40,method vs method,Mutual Information,Permutation importance,2.741,3.31,1.198,2.789,no clear difference
+friday_ddos,roc_auc,40,method vs method,Mutual Information,Gini importance,-0.683,4.768,-3.12,2.14,mixed (only one classifier passes)
+friday_ddos,roc_auc,40,method vs method,Mutual Information,RFE (Random Forest),-1.794,1.588,0.837,5.217,mixed (only one classifier passes)
+friday_ddos,roc_auc,40,method vs method,Permutation importance,Gini importance,-3.423,4.768,-4.318,2.789,mixed (only one classifier passes)
+friday_ddos,roc_auc,40,method vs method,Permutation importance,RFE (Random Forest),-4.535,3.31,-0.362,5.217,mixed (only one classifier passes)
+friday_ddos,roc_auc,40,method vs method,Gini importance,RFE (Random Forest),-1.111,4.768,3.957,5.217,no clear difference
+friday_ddos,roc_auc,40,method vs full 66,Mutual Information,Full-feature baseline (66),-2.192,1.993,0.169,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,40,method vs full 66,Permutation importance,Full-feature baseline (66),-4.932,3.31,-1.029,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,40,method vs full 66,Gini importance,Full-feature baseline (66),-1.509,4.768,3.289,3.432,no clear difference
+friday_ddos,roc_auc,40,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-0.398,1.993,-0.668,5.217,no clear difference
+friday_ddos,roc_auc,50,method vs method,Mutual Information,Permutation importance,-0.218,4.432,1.296,3.086,no clear difference
+friday_ddos,roc_auc,50,method vs method,Mutual Information,Gini importance,-3.744,4.305,-1.907,2.427,no clear difference
+friday_ddos,roc_auc,50,method vs method,Mutual Information,RFE (Random Forest),-0.087,4.082,3.291,2.427,mixed (only one classifier passes)
+friday_ddos,roc_auc,50,method vs method,Permutation importance,Gini importance,-3.526,4.432,-3.204,3.086,mixed (only one classifier passes)
+friday_ddos,roc_auc,50,method vs method,Permutation importance,RFE (Random Forest),0.131,4.432,1.995,3.086,no clear difference
+friday_ddos,roc_auc,50,method vs method,Gini importance,RFE (Random Forest),3.657,4.305,5.198,2.309,mixed (only one classifier passes)
+friday_ddos,roc_auc,50,method vs full 66,Mutual Information,Full-feature baseline (66),-3.874,2.542,-0.404,3.432,mixed (only one classifier passes)
+friday_ddos,roc_auc,50,method vs full 66,Permutation importance,Full-feature baseline (66),-3.656,4.432,-1.7,3.432,no clear difference
+friday_ddos,roc_auc,50,method vs full 66,Gini importance,Full-feature baseline (66),-0.13,4.305,1.504,3.432,no clear difference
+friday_ddos,roc_auc,50,method vs full 66,RFE (Random Forest),Full-feature baseline (66),-3.787,4.082,-3.695,3.432,mixed (only one classifier passes)

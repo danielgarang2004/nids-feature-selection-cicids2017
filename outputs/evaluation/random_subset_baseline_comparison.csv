@@ -1,0 +1,15 @@
+dataset,metric,k,random_min,random_mean,random_max,Mutual Information_mean,Mutual Information_percentile,Permutation importance_mean,Permutation importance_percentile
+wednesday_outer_test,balanced_accuracy,5,92.838,97.695,99.441,98.276,50.0,99.899,100.0
+wednesday_outer_test,balanced_accuracy,10,98.993,99.455,99.615,99.866,100.0,99.898,100.0
+wednesday_outer_test,balanced_accuracy,15,99.253,99.62,99.941,99.944,100.0,99.958,100.0
+wednesday_outer_test,balanced_accuracy,20,99.591,99.741,99.951,99.9,70.0,99.96,100.0
+wednesday_outer_test,balanced_accuracy,30,99.63,99.744,99.95,99.867,70.0,99.96,100.0
+wednesday_outer_test,balanced_accuracy,40,99.627,99.798,99.91,99.876,40.0,99.946,100.0
+wednesday_outer_test,balanced_accuracy,50,99.655,99.853,99.929,99.872,30.0,99.951,100.0
+friday_ddos,recall,5,0.035,31.043,69.632,69.645,100.0,0.007,0.0
+friday_ddos,recall,10,0.034,35.251,66.14,63.599,80.0,41.449,40.0
+friday_ddos,recall,15,0.025,27.157,63.277,63.565,100.0,53.831,90.0
+friday_ddos,recall,20,0.017,25.809,63.195,63.5,100.0,37.801,70.0
+friday_ddos,recall,30,34.615,51.586,63.513,63.409,80.0,42.733,20.0
+friday_ddos,recall,40,6.783,36.887,63.36,40.826,50.0,31.846,40.0
+friday_ddos,recall,50,14.77,40.097,63.467,39.25,50.0,54.065,90.0

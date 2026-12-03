@@ -1,0 +1,43 @@
+k,method_a,method_b,shared,jaccard
+5,Mutual Information,Permutation importance,0,0.0
+5,Mutual Information,Gini importance,2,0.25
+5,Mutual Information,RFE (Random Forest),2,0.25
+5,Permutation importance,Gini importance,0,0.0
+5,Permutation importance,RFE (Random Forest),0,0.0
+5,Gini importance,RFE (Random Forest),4,0.667
+10,Mutual Information,Permutation importance,4,0.25
+10,Mutual Information,Gini importance,6,0.429
+10,Mutual Information,RFE (Random Forest),5,0.333
+10,Permutation importance,Gini importance,5,0.333
+10,Permutation importance,RFE (Random Forest),5,0.333
+10,Gini importance,RFE (Random Forest),9,0.818
+15,Mutual Information,Permutation importance,9,0.429
+15,Mutual Information,Gini importance,12,0.667
+15,Mutual Information,RFE (Random Forest),13,0.765
+15,Permutation importance,Gini importance,9,0.429
+15,Permutation importance,RFE (Random Forest),8,0.364
+15,Gini importance,RFE (Random Forest),13,0.765
+20,Mutual Information,Permutation importance,13,0.481
+20,Mutual Information,Gini importance,18,0.818
+20,Mutual Information,RFE (Random Forest),17,0.739
+20,Permutation importance,Gini importance,12,0.429
+20,Permutation importance,RFE (Random Forest),14,0.538
+20,Gini importance,RFE (Random Forest),17,0.739
+30,Mutual Information,Permutation importance,20,0.5
+30,Mutual Information,Gini importance,26,0.765
+30,Mutual Information,RFE (Random Forest),25,0.714
+30,Permutation importance,Gini importance,19,0.463
+30,Permutation importance,RFE (Random Forest),19,0.463
+30,Gini importance,RFE (Random Forest),28,0.875
+40,Mutual Information,Permutation importance,28,0.538
+40,Mutual Information,Gini importance,30,0.6
+40,Mutual Information,RFE (Random Forest),30,0.6
+40,Permutation importance,Gini importance,24,0.429
+40,Permutation importance,RFE (Random Forest),25,0.455
+40,Gini importance,RFE (Random Forest),39,0.951
+50,Mutual Information,Permutation importance,36,0.562
+50,Mutual Information,Gini importance,43,0.754
+50,Mutual Information,RFE (Random Forest),44,0.786
+50,Permutation importance,Gini importance,34,0.515
+50,Permutation importance,RFE (Random Forest),34,0.515
+50,Gini importance,RFE (Random Forest),49,0.961

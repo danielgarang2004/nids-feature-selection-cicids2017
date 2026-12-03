@@ -1,0 +1,11 @@
+# Libraries imported by scripts/.  Versions used for the thesis results
+# (Python 3.14.3, macOS arm64):
+numpy==2.4.2
+pandas==3.0.0
+scikit-learn==1.8.0
+xgboost==3.4.1
+scipy==1.17.0
+pyarrow==25.0.1
+matplotlib==3.10.8
+jupyter
+# The seven thesis figures were drawn with matplotlib==3.11.2 (see FIGURES.md); the analysis scripts do not depend on it.

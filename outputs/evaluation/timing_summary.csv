@@ -1,0 +1,17 @@
+classifier,k,fit_seconds,predict_seconds,fit_ratio_to_full,predict_ratio_to_full
+Random Forest,5,8.36,0.14,0.27,0.82
+Random Forest,10,10.83,0.13,0.35,0.76
+Random Forest,15,12.98,0.14,0.42,0.82
+Random Forest,20,18.52,0.14,0.6,0.82
+Random Forest,30,24.52,0.15,0.8,0.88
+Random Forest,40,27.24,0.16,0.88,0.94
+Random Forest,50,31.81,0.16,1.03,0.94
+Random Forest,66,30.84,0.17,1.0,1.0
+XGBoost,5,1.01,0.06,0.2,0.75
+XGBoost,10,1.29,0.06,0.25,0.75
+XGBoost,15,1.63,0.07,0.32,0.88
+XGBoost,20,2.0,0.07,0.39,0.88
+XGBoost,30,2.74,0.07,0.54,0.88
+XGBoost,40,3.51,0.08,0.69,1.0
+XGBoost,50,4.29,0.08,0.84,1.0
+XGBoost,66,5.1,0.08,1.0,1.0

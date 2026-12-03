@@ -1,0 +1,11 @@
+hidden_family,measure,classifiers disagree,no clear difference,one is better,only one classifier passes
+bot,balanced_accuracy,10,3,51,6
+bot,recall,0,70,0,0
+flooding,balanced_accuracy,5,27,17,21
+flooding,recall,3,28,17,22
+patator,balanced_accuracy,2,11,31,26
+patator,recall,3,17,16,34
+portscan,balanced_accuracy,6,20,25,19
+portscan,recall,6,34,11,19
+web_attack,balanced_accuracy,2,7,51,10
+web_attack,recall,2,7,50,11

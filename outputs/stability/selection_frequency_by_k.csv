@@ -1,0 +1,681 @@
+method,k,feature,selection_count,average_rank
+Mutual Information,5,Bwd Packet Length Mean,20,1.35
+Mutual Information,5,Avg Bwd Segment Size,20,1.65
+Mutual Information,5,Total Length of Bwd Packets,20,3.9
+Mutual Information,5,Subflow Bwd Bytes,20,3.95
+Mutual Information,5,Fwd IAT Max,20,4.15
+Mutual Information,10,Bwd Packet Length Mean,20,1.35
+Mutual Information,10,Avg Bwd Segment Size,20,1.65
+Mutual Information,10,Total Length of Bwd Packets,20,3.9
+Mutual Information,10,Subflow Bwd Bytes,20,3.95
+Mutual Information,10,Fwd IAT Max,20,4.15
+Mutual Information,10,Init_Win_bytes_backward,20,6.0
+Mutual Information,10,Init_Win_bytes_forward,20,7.0
+Mutual Information,10,Bwd Packet Length Max,20,8.9
+Mutual Information,10,Packet Length Std,20,8.95
+Mutual Information,10,Packet Length Variance,20,9.15
+Mutual Information,15,Bwd Packet Length Mean,20,1.35
+Mutual Information,15,Avg Bwd Segment Size,20,1.65
+Mutual Information,15,Total Length of Bwd Packets,20,3.9
+Mutual Information,15,Subflow Bwd Bytes,20,3.95
+Mutual Information,15,Fwd IAT Max,20,4.15
+Mutual Information,15,Init_Win_bytes_backward,20,6.0
+Mutual Information,15,Init_Win_bytes_forward,20,7.0
+Mutual Information,15,Bwd Packet Length Max,20,8.9
+Mutual Information,15,Packet Length Std,20,8.95
+Mutual Information,15,Packet Length Variance,20,9.15
+Mutual Information,15,Average Packet Size,20,11.45
+Mutual Information,15,Packet Length Mean,20,11.55
+Mutual Information,15,Fwd IAT Mean,20,13.6
+Mutual Information,15,Max Packet Length,20,13.75
+Mutual Information,15,Fwd IAT Total,20,14.65
+Mutual Information,20,Bwd Packet Length Mean,20,1.35
+Mutual Information,20,Avg Bwd Segment Size,20,1.65
+Mutual Information,20,Total Length of Bwd Packets,20,3.9
+Mutual Information,20,Subflow Bwd Bytes,20,3.95
+Mutual Information,20,Fwd IAT Max,20,4.15
+Mutual Information,20,Init_Win_bytes_backward,20,6.0
+Mutual Information,20,Init_Win_bytes_forward,20,7.0
+Mutual Information,20,Bwd Packet Length Max,20,8.9
+Mutual Information,20,Packet Length Std,20,8.95
+Mutual Information,20,Packet Length Variance,20,9.15
+Mutual Information,20,Average Packet Size,20,11.45
+Mutual Information,20,Packet Length Mean,20,11.55
+Mutual Information,20,Fwd IAT Mean,20,13.6
+Mutual Information,20,Max Packet Length,20,13.75
+Mutual Information,20,Fwd IAT Total,20,14.65
+Mutual Information,20,Flow IAT Max,20,16.0
+Mutual Information,20,Bwd Packet Length Std,20,17.0
+Mutual Information,20,Flow Duration,20,18.0
+Mutual Information,20,Fwd IAT Std,20,19.05
+Mutual Information,20,Flow IAT Mean,19,20.05
+Mutual Information,30,Bwd Packet Length Mean,20,1.35
+Mutual Information,30,Avg Bwd Segment Size,20,1.65
+Mutual Information,30,Total Length of Bwd Packets,20,3.9
+Mutual Information,30,Subflow Bwd Bytes,20,3.95
+Mutual Information,30,Fwd IAT Max,20,4.15
+Mutual Information,30,Init_Win_bytes_backward,20,6.0
+Mutual Information,30,Init_Win_bytes_forward,20,7.0
+Mutual Information,30,Bwd Packet Length Max,20,8.9
+Mutual Information,30,Packet Length Std,20,8.95
+Mutual Information,30,Packet Length Variance,20,9.15
+Mutual Information,30,Average Packet Size,20,11.45
+Mutual Information,30,Packet Length Mean,20,11.55
+Mutual Information,30,Fwd IAT Mean,20,13.6
+Mutual Information,30,Max Packet Length,20,13.75
+Mutual Information,30,Fwd IAT Total,20,14.65
+Mutual Information,30,Flow IAT Max,20,16.0
+Mutual Information,30,Bwd Packet Length Std,20,17.0
+Mutual Information,30,Flow Duration,20,18.0
+Mutual Information,30,Fwd IAT Std,20,19.05
+Mutual Information,30,Flow IAT Mean,20,20.05
+Mutual Information,30,Flow Packets/s,20,21.3
+Mutual Information,30,Fwd Packet Length Max,20,21.6
+Mutual Information,30,Fwd Packets/s,20,23.0
+Mutual Information,30,Flow IAT Std,20,24.0
+Mutual Information,30,Bwd Header Length,20,25.3
+Mutual Information,30,Bwd Packets/s,20,25.7
+Mutual Information,30,Total Length of Fwd Packets,20,27.4
+Mutual Information,30,Subflow Fwd Bytes,20,27.6
+Mutual Information,30,Bwd IAT Max,20,29.35
+Mutual Information,30,Flow Bytes/s,20,29.65
+Mutual Information,40,Bwd Packet Length Mean,20,1.35
+Mutual Information,40,Avg Bwd Segment Size,20,1.65
+Mutual Information,40,Total Length of Bwd Packets,20,3.9
+Mutual Information,40,Subflow Bwd Bytes,20,3.95
+Mutual Information,40,Fwd IAT Max,20,4.15
+Mutual Information,40,Init_Win_bytes_backward,20,6.0
+Mutual Information,40,Init_Win_bytes_forward,20,7.0
+Mutual Information,40,Bwd Packet Length Max,20,8.9
+Mutual Information,40,Packet Length Std,20,8.95
+Mutual Information,40,Packet Length Variance,20,9.15
+Mutual Information,40,Average Packet Size,20,11.45
+Mutual Information,40,Packet Length Mean,20,11.55
+Mutual Information,40,Fwd IAT Mean,20,13.6
+Mutual Information,40,Max Packet Length,20,13.75
+Mutual Information,40,Fwd IAT Total,20,14.65
+Mutual Information,40,Flow IAT Max,20,16.0
+Mutual Information,40,Bwd Packet Length Std,20,17.0
+Mutual Information,40,Flow Duration,20,18.0
+Mutual Information,40,Fwd IAT Std,20,19.05
+Mutual Information,40,Flow IAT Mean,20,20.05
+Mutual Information,40,Flow Packets/s,20,21.3
+Mutual Information,40,Fwd Packet Length Max,20,21.6
+Mutual Information,40,Fwd Packets/s,20,23.0
+Mutual Information,40,Flow IAT Std,20,24.0
+Mutual Information,40,Bwd Header Length,20,25.3
+Mutual Information,40,Bwd Packets/s,20,25.7
+Mutual Information,40,Total Length of Fwd Packets,20,27.4
+Mutual Information,40,Subflow Fwd Bytes,20,27.6
+Mutual Information,40,Bwd IAT Max,20,29.35
+Mutual Information,40,Flow Bytes/s,20,29.65
+Mutual Information,40,Fwd Packet Length Std,20,31.0
+Mutual Information,40,Active Max,20,32.5
+Mutual Information,40,Active Mean,20,33.3
+Mutual Information,40,Fwd Header Length,20,34.15
+Mutual Information,40,Idle Max,20,34.4
+Mutual Information,40,Active Min,20,36.1
+Mutual Information,40,Bwd IAT Total,20,36.65
+Mutual Information,40,Idle Min,20,37.9
+Mutual Information,40,Idle Mean,20,39.0
+Mutual Information,40,Bwd IAT Mean,20,40.0
+Mutual Information,50,Bwd Packet Length Mean,20,1.35
+Mutual Information,50,Avg Bwd Segment Size,20,1.65
+Mutual Information,50,Total Length of Bwd Packets,20,3.9
+Mutual Information,50,Subflow Bwd Bytes,20,3.95
+Mutual Information,50,Fwd IAT Max,20,4.15
+Mutual Information,50,Init_Win_bytes_backward,20,6.0
+Mutual Information,50,Init_Win_bytes_forward,20,7.0
+Mutual Information,50,Bwd Packet Length Max,20,8.9
+Mutual Information,50,Packet Length Std,20,8.95
+Mutual Information,50,Packet Length Variance,20,9.15
+Mutual Information,50,Average Packet Size,20,11.45
+Mutual Information,50,Packet Length Mean,20,11.55
+Mutual Information,50,Fwd IAT Mean,20,13.6
+Mutual Information,50,Max Packet Length,20,13.75
+Mutual Information,50,Fwd IAT Total,20,14.65
+Mutual Information,50,Flow IAT Max,20,16.0
+Mutual Information,50,Bwd Packet Length Std,20,17.0
+Mutual Information,50,Flow Duration,20,18.0
+Mutual Information,50,Fwd IAT Std,20,19.05
+Mutual Information,50,Flow IAT Mean,20,20.05
+Mutual Information,50,Flow Packets/s,20,21.3
+Mutual Information,50,Fwd Packet Length Max,20,21.6
+Mutual Information,50,Fwd Packets/s,20,23.0
+Mutual Information,50,Flow IAT Std,20,24.0
+Mutual Information,50,Bwd Header Length,20,25.3
+Mutual Information,50,Bwd Packets/s,20,25.7
+Mutual Information,50,Total Length of Fwd Packets,20,27.4
+Mutual Information,50,Subflow Fwd Bytes,20,27.6
+Mutual Information,50,Bwd IAT Max,20,29.35
+Mutual Information,50,Flow Bytes/s,20,29.65
+Mutual Information,50,Fwd Packet Length Std,20,31.0
+Mutual Information,50,Active Max,20,32.5
+Mutual Information,50,Active Mean,20,33.3
+Mutual Information,50,Fwd Header Length,20,34.15
+Mutual Information,50,Idle Max,20,34.4
+Mutual Information,50,Active Min,20,36.1
+Mutual Information,50,Bwd IAT Total,20,36.65
+Mutual Information,50,Idle Min,20,37.9
+Mutual Information,50,Idle Mean,20,39.0
+Mutual Information,50,Bwd IAT Mean,20,40.0
+Mutual Information,50,Total Backward Packets,20,41.8
+Mutual Information,50,Subflow Bwd Packets,20,41.85
+Mutual Information,50,Bwd IAT Std,20,42.35
+Mutual Information,50,Fwd Packet Length Mean,20,44.45
+Mutual Information,50,Avg Fwd Segment Size,20,44.55
+Mutual Information,50,Bwd IAT Min,20,46.25
+Mutual Information,50,Subflow Fwd Packets,20,47.2
+Mutual Information,50,Total Fwd Packets,20,47.55
+Mutual Information,50,Min Packet Length,20,49.0
+Mutual Information,50,Bwd Packet Length Min,20,50.0
+Permutation importance,5,Init_Win_bytes_forward,20,1.25
+Permutation importance,5,Init_Win_bytes_backward,20,1.85
+Permutation importance,5,URG Flag Count,17,4.8
+Permutation importance,5,Fwd Header Length,13,8.45
+Permutation importance,5,Packet Length Mean,12,7.95
+Permutation importance,10,Init_Win_bytes_forward,20,1.25
+Permutation importance,10,Init_Win_bytes_backward,20,1.85
+Permutation importance,10,URG Flag Count,20,4.8
+Permutation importance,10,Packet Length Mean,18,7.95
+Permutation importance,10,Fwd Header Length,17,8.45
+Permutation importance,10,Average Packet Size,13,12.8
+Permutation importance,10,Avg Bwd Segment Size,12,14.5
+Permutation importance,10,Bwd Packet Length Mean,9,14.85
+Permutation importance,10,Bwd Packet Length Std,9,15.1
+Permutation importance,10,Min Packet Length,5,18.6
+Permutation importance,15,Init_Win_bytes_forward,20,1.25
+Permutation importance,15,Init_Win_bytes_backward,20,1.85
+Permutation importance,15,URG Flag Count,20,4.8
+Permutation importance,15,Packet Length Mean,18,7.95
+Permutation importance,15,Fwd Header Length,17,8.45
+Permutation importance,15,Average Packet Size,16,12.8
+Permutation importance,15,Avg Bwd Segment Size,14,14.5
+Permutation importance,15,Bwd Packet Length Mean,14,14.85
+Permutation importance,15,Bwd Packet Length Std,12,15.1
+Permutation importance,15,Min Packet Length,10,18.6
+Permutation importance,15,Fwd Packet Length Max,8,22.4
+Permutation importance,15,Packet Length Variance,8,23.1
+Permutation importance,15,Total Length of Bwd Packets,8,23.55
+Permutation importance,15,Flow IAT Mean,8,32.9
+Permutation importance,15,Packet Length Std,7,22.15
+Permutation importance,20,Init_Win_bytes_forward,20,1.25
+Permutation importance,20,Init_Win_bytes_backward,20,1.85
+Permutation importance,20,URG Flag Count,20,4.8
+Permutation importance,20,Fwd Header Length,19,8.45
+Permutation importance,20,Packet Length Mean,18,7.95
+Permutation importance,20,Average Packet Size,17,12.8
+Permutation importance,20,Avg Bwd Segment Size,17,14.5
+Permutation importance,20,Bwd Packet Length Mean,17,14.85
+Permutation importance,20,Bwd Packet Length Std,15,15.1
+Permutation importance,20,Min Packet Length,13,18.6
+Permutation importance,20,Fwd Packet Length Max,13,22.4
+Permutation importance,20,Packet Length Std,12,22.15
+Permutation importance,20,Packet Length Variance,12,23.1
+Permutation importance,20,Total Length of Bwd Packets,12,23.55
+Permutation importance,20,Subflow Fwd Bytes,10,27.8
+Permutation importance,20,FIN Flag Count,9,23.85
+Permutation importance,20,Max Packet Length,9,24.95
+Permutation importance,20,Subflow Bwd Bytes,9,25.55
+Permutation importance,20,Flow IAT Mean,9,32.9
+Permutation importance,20,Avg Fwd Segment Size,8,27.55
+Permutation importance,30,Init_Win_bytes_forward,20,1.25
+Permutation importance,30,Init_Win_bytes_backward,20,1.85
+Permutation importance,30,URG Flag Count,20,4.8
+Permutation importance,30,Packet Length Mean,19,7.95
+Permutation importance,30,Fwd Header Length,19,8.45
+Permutation importance,30,Bwd Packet Length Mean,19,14.85
+Permutation importance,30,Avg Bwd Segment Size,18,14.5
+Permutation importance,30,Bwd Packet Length Std,18,15.1
+Permutation importance,30,Average Packet Size,17,12.8
+Permutation importance,30,Min Packet Length,17,18.6
+Permutation importance,30,Packet Length Std,16,22.15
+Permutation importance,30,Fwd Packet Length Max,15,22.4
+Permutation importance,30,Packet Length Variance,15,23.1
+Permutation importance,30,Total Length of Bwd Packets,15,23.55
+Permutation importance,30,Bwd Packet Length Max,15,25.45
+Permutation importance,30,Max Packet Length,14,24.95
+Permutation importance,30,Subflow Bwd Bytes,14,25.55
+Permutation importance,30,Bwd Packets/s,14,28.2
+Permutation importance,30,PSH Flag Count,13,27.3
+Permutation importance,30,Avg Fwd Segment Size,13,27.55
+Permutation importance,30,Subflow Fwd Bytes,13,27.8
+Permutation importance,30,Fwd Packet Length Std,13,28.9
+Permutation importance,30,FIN Flag Count,12,23.85
+Permutation importance,30,Fwd Packet Length Mean,12,29.3
+Permutation importance,30,min_seg_size_forward,12,33.1
+Permutation importance,30,Bwd IAT Max,11,33.05
+Permutation importance,30,Total Length of Fwd Packets,10,32.35
+Permutation importance,30,Flow Bytes/s,10,32.9
+Permutation importance,30,Flow IAT Mean,10,32.9
+Permutation importance,30,Bwd Packet Length Min,10,34.5
+Permutation importance,40,Init_Win_bytes_forward,20,1.25
+Permutation importance,40,Init_Win_bytes_backward,20,1.85
+Permutation importance,40,URG Flag Count,20,4.8
+Permutation importance,40,Min Packet Length,20,18.6
+Permutation importance,40,Packet Length Mean,19,7.95
+Permutation importance,40,Fwd Header Length,19,8.45
+Permutation importance,40,Average Packet Size,19,12.8
+Permutation importance,40,Bwd Packet Length Mean,19,14.85
+Permutation importance,40,Bwd Packet Length Std,19,15.1
+Permutation importance,40,Avg Bwd Segment Size,18,14.5
+Permutation importance,40,Packet Length Std,18,22.15
+Permutation importance,40,Fwd Packet Length Max,17,22.4
+Permutation importance,40,FIN Flag Count,17,23.85
+Permutation importance,40,Bwd Packet Length Max,17,25.45
+Permutation importance,40,Subflow Bwd Bytes,17,25.55
+Permutation importance,40,Avg Fwd Segment Size,17,27.55
+Permutation importance,40,Packet Length Variance,16,23.1
+Permutation importance,40,Total Length of Bwd Packets,16,23.55
+Permutation importance,40,Max Packet Length,16,24.95
+Permutation importance,40,PSH Flag Count,16,27.3
+Permutation importance,40,Bwd Packets/s,16,28.2
+Permutation importance,40,Active Max,16,32.7
+Permutation importance,40,Bwd IAT Max,16,33.05
+Permutation importance,40,Active Mean,16,33.6
+Permutation importance,40,Subflow Fwd Bytes,15,27.8
+Permutation importance,40,Fwd Packet Length Std,15,28.9
+Permutation importance,40,Bwd IAT Total,15,35.4
+Permutation importance,40,Flow Bytes/s,14,32.9
+Permutation importance,40,Fwd Packet Length Mean,13,29.3
+Permutation importance,40,Total Length of Fwd Packets,13,32.35
+Permutation importance,40,min_seg_size_forward,13,33.1
+Permutation importance,40,Idle Mean,13,35.0
+Permutation importance,40,Active Std,13,35.95
+Permutation importance,40,Bwd IAT Std,13,36.75
+Permutation importance,40,Bwd Packet Length Min,12,34.5
+Permutation importance,40,Bwd Header Length,12,37.05
+Permutation importance,40,Active Min,12,37.1
+Permutation importance,40,Flow IAT Mean,11,32.9
+Permutation importance,40,Down/Up Ratio,11,34.7
+Permutation importance,40,ACK Flag Count,11,36.4
+Permutation importance,50,Init_Win_bytes_forward,20,1.25
+Permutation importance,50,Init_Win_bytes_backward,20,1.85
+Permutation importance,50,URG Flag Count,20,4.8
+Permutation importance,50,Packet Length Mean,20,7.95
+Permutation importance,50,Avg Bwd Segment Size,20,14.5
+Permutation importance,50,Min Packet Length,20,18.6
+Permutation importance,50,Active Std,20,35.95
+Permutation importance,50,Fwd Header Length,19,8.45
+Permutation importance,50,Average Packet Size,19,12.8
+Permutation importance,50,Bwd Packet Length Mean,19,14.85
+Permutation importance,50,Bwd Packet Length Std,19,15.1
+Permutation importance,50,Packet Length Variance,19,23.1
+Permutation importance,50,Total Length of Bwd Packets,19,23.55
+Permutation importance,50,Max Packet Length,19,24.95
+Permutation importance,50,Bwd Packet Length Max,19,25.45
+Permutation importance,50,Avg Fwd Segment Size,19,27.55
+Permutation importance,50,Bwd Packets/s,19,28.2
+Permutation importance,50,Active Max,19,32.7
+Permutation importance,50,Bwd IAT Total,19,35.4
+Permutation importance,50,Bwd IAT Mean,19,36.7
+Permutation importance,50,Bwd IAT Std,19,36.75
+Permutation importance,50,Active Min,19,37.1
+Permutation importance,50,Fwd Packet Length Min,19,37.15
+Permutation importance,50,Bwd IAT Min,19,38.2
+Permutation importance,50,Packet Length Std,18,22.15
+Permutation importance,50,Fwd Packet Length Max,18,22.4
+Permutation importance,50,FIN Flag Count,18,23.85
+Permutation importance,50,Subflow Bwd Bytes,18,25.55
+Permutation importance,50,Fwd Packet Length Std,18,28.9
+Permutation importance,50,Active Mean,18,33.6
+Permutation importance,50,Bwd Packet Length Min,18,34.5
+Permutation importance,50,Down/Up Ratio,18,34.7
+Permutation importance,50,ECE Flag Count,18,39.95
+Permutation importance,50,Fwd PSH Flags,18,40.25
+Permutation importance,50,Idle Std,18,41.35
+Permutation importance,50,Subflow Fwd Bytes,17,27.8
+Permutation importance,50,min_seg_size_forward,17,33.1
+Permutation importance,50,Idle Mean,17,35.0
+Permutation importance,50,PSH Flag Count,16,27.3
+Permutation importance,50,Fwd Packet Length Mean,16,29.3
+Permutation importance,50,Flow Bytes/s,16,32.9
+Permutation importance,50,Bwd IAT Max,16,33.05
+Permutation importance,50,ACK Flag Count,16,36.4
+Permutation importance,50,Idle Min,16,41.7
+Permutation importance,50,Total Length of Fwd Packets,15,32.35
+Permutation importance,50,Idle Max,15,38.75
+Permutation importance,50,RST Flag Count,15,43.75
+Permutation importance,50,Bwd Header Length,14,37.05
+Permutation importance,50,act_data_pkt_fwd,14,39.85
+Permutation importance,50,SYN Flag Count,14,43.85
+Gini importance,5,Bwd Packet Length Std,19,2.2
+Gini importance,5,Bwd Packet Length Mean,17,3.65
+Gini importance,5,Avg Bwd Segment Size,15,3.8
+Gini importance,5,Packet Length Variance,10,6.8
+Gini importance,5,Bwd Packet Length Max,8,6.7
+Gini importance,10,Bwd Packet Length Std,20,2.2
+Gini importance,10,Avg Bwd Segment Size,20,3.8
+Gini importance,10,Bwd Packet Length Mean,19,3.65
+Gini importance,10,Bwd Packet Length Max,17,6.7
+Gini importance,10,Packet Length Mean,16,7.1
+Gini importance,10,Packet Length Variance,15,6.8
+Gini importance,10,Packet Length Std,15,8.05
+Gini importance,10,Max Packet Length,15,8.25
+Gini importance,10,Average Packet Size,14,7.7
+Gini importance,10,Subflow Bwd Bytes,11,10.15
+Gini importance,15,Bwd Packet Length Std,20,2.2
+Gini importance,15,Bwd Packet Length Mean,20,3.65
+Gini importance,15,Avg Bwd Segment Size,20,3.8
+Gini importance,15,Bwd Packet Length Max,20,6.7
+Gini importance,15,Packet Length Mean,20,7.1
+Gini importance,15,Average Packet Size,20,7.7
+Gini importance,15,Packet Length Variance,19,6.8
+Gini importance,15,Packet Length Std,19,8.05
+Gini importance,15,Max Packet Length,19,8.25
+Gini importance,15,Subflow Bwd Bytes,19,10.15
+Gini importance,15,Total Length of Bwd Packets,16,12.65
+Gini importance,15,Flow Packets/s,15,14.85
+Gini importance,15,Fwd IAT Max,12,14.9
+Gini importance,15,Flow IAT Mean,12,15.55
+Gini importance,15,Fwd IAT Mean,11,14.9
+Gini importance,20,Bwd Packet Length Std,20,2.2
+Gini importance,20,Bwd Packet Length Mean,20,3.65
+Gini importance,20,Avg Bwd Segment Size,20,3.8
+Gini importance,20,Bwd Packet Length Max,20,6.7
+Gini importance,20,Packet Length Variance,20,6.8
+Gini importance,20,Packet Length Mean,20,7.1
+Gini importance,20,Average Packet Size,20,7.7
+Gini importance,20,Packet Length Std,20,8.05
+Gini importance,20,Max Packet Length,19,8.25
+Gini importance,20,Subflow Bwd Bytes,19,10.15
+Gini importance,20,Total Length of Bwd Packets,18,12.65
+Gini importance,20,Fwd IAT Mean,17,14.9
+Gini importance,20,Flow Packets/s,16,14.85
+Gini importance,20,Flow IAT Mean,16,15.55
+Gini importance,20,Fwd IAT Max,15,14.9
+Gini importance,20,Fwd IAT Total,14,18.35
+Gini importance,20,Flow IAT Max,14,20.0
+Gini importance,20,Init_Win_bytes_forward,13,19.7
+Gini importance,20,Idle Max,12,25.5
+Gini importance,20,Fwd IAT Std,11,26.8
+Gini importance,30,Bwd Packet Length Std,20,2.2
+Gini importance,30,Bwd Packet Length Mean,20,3.65
+Gini importance,30,Avg Bwd Segment Size,20,3.8
+Gini importance,30,Bwd Packet Length Max,20,6.7
+Gini importance,30,Packet Length Variance,20,6.8
+Gini importance,30,Packet Length Mean,20,7.1
+Gini importance,30,Average Packet Size,20,7.7
+Gini importance,30,Packet Length Std,20,8.05
+Gini importance,30,Subflow Bwd Bytes,20,10.15
+Gini importance,30,Flow Packets/s,20,14.85
+Gini importance,30,Fwd IAT Max,20,14.9
+Gini importance,30,Fwd IAT Mean,20,14.9
+Gini importance,30,Flow IAT Mean,20,15.55
+Gini importance,30,Fwd IAT Total,20,18.35
+Gini importance,30,Init_Win_bytes_forward,20,19.7
+Gini importance,30,Init_Win_bytes_backward,20,20.35
+Gini importance,30,Max Packet Length,19,8.25
+Gini importance,30,Total Length of Bwd Packets,19,12.65
+Gini importance,30,Fwd Header Length,19,23.4
+Gini importance,30,Flow IAT Std,18,21.6
+Gini importance,30,Bwd Packets/s,18,23.1
+Gini importance,30,Flow IAT Max,16,20.0
+Gini importance,30,Min Packet Length,16,26.35
+Gini importance,30,Flow Duration,16,26.6
+Gini importance,30,Idle Max,15,25.5
+Gini importance,30,Fwd Packets/s,14,23.55
+Gini importance,30,Fwd IAT Std,13,26.8
+Gini importance,30,Total Length of Fwd Packets,11,30.4
+Gini importance,30,Subflow Fwd Packets,11,30.6
+Gini importance,30,Subflow Fwd Bytes,8,31.45
+Gini importance,40,Bwd Packet Length Std,20,2.2
+Gini importance,40,Bwd Packet Length Mean,20,3.65
+Gini importance,40,Avg Bwd Segment Size,20,3.8
+Gini importance,40,Bwd Packet Length Max,20,6.7
+Gini importance,40,Packet Length Variance,20,6.8
+Gini importance,40,Packet Length Mean,20,7.1
+Gini importance,40,Average Packet Size,20,7.7
+Gini importance,40,Packet Length Std,20,8.05
+Gini importance,40,Max Packet Length,20,8.25
+Gini importance,40,Subflow Bwd Bytes,20,10.15
+Gini importance,40,Flow Packets/s,20,14.85
+Gini importance,40,Fwd IAT Max,20,14.9
+Gini importance,40,Fwd IAT Mean,20,14.9
+Gini importance,40,Flow IAT Mean,20,15.55
+Gini importance,40,Fwd IAT Total,20,18.35
+Gini importance,40,Init_Win_bytes_forward,20,19.7
+Gini importance,40,Flow IAT Max,20,20.0
+Gini importance,40,Init_Win_bytes_backward,20,20.35
+Gini importance,40,Flow IAT Std,20,21.6
+Gini importance,40,Bwd Packets/s,20,23.1
+Gini importance,40,Fwd Header Length,20,23.4
+Gini importance,40,Fwd Packets/s,20,23.55
+Gini importance,40,Min Packet Length,20,26.35
+Gini importance,40,Flow Duration,20,26.6
+Gini importance,40,Total Length of Fwd Packets,20,30.4
+Gini importance,40,Total Length of Bwd Packets,19,12.65
+Gini importance,40,Subflow Fwd Packets,19,30.6
+Gini importance,40,Subflow Fwd Bytes,18,31.45
+Gini importance,40,Total Fwd Packets,18,32.65
+Gini importance,40,Subflow Bwd Packets,18,32.9
+Gini importance,40,Total Backward Packets,18,34.4
+Gini importance,40,Fwd IAT Min,18,34.7
+Gini importance,40,Fwd Packet Length Max,17,33.2
+Gini importance,40,Bwd Header Length,17,35.7
+Gini importance,40,Flow IAT Min,17,38.0
+Gini importance,40,FIN Flag Count,16,35.35
+Gini importance,40,Idle Max,15,25.5
+Gini importance,40,Avg Fwd Segment Size,15,35.25
+Gini importance,40,Fwd IAT Std,14,26.8
+Gini importance,40,Fwd Packet Length Mean,12,36.2
+Gini importance,50,Bwd Packet Length Std,20,2.2
+Gini importance,50,Bwd Packet Length Mean,20,3.65
+Gini importance,50,Avg Bwd Segment Size,20,3.8
+Gini importance,50,Bwd Packet Length Max,20,6.7
+Gini importance,50,Packet Length Variance,20,6.8
+Gini importance,50,Packet Length Mean,20,7.1
+Gini importance,50,Average Packet Size,20,7.7
+Gini importance,50,Packet Length Std,20,8.05
+Gini importance,50,Max Packet Length,20,8.25
+Gini importance,50,Subflow Bwd Bytes,20,10.15
+Gini importance,50,Total Length of Bwd Packets,20,12.65
+Gini importance,50,Flow Packets/s,20,14.85
+Gini importance,50,Fwd IAT Max,20,14.9
+Gini importance,50,Fwd IAT Mean,20,14.9
+Gini importance,50,Flow IAT Mean,20,15.55
+Gini importance,50,Fwd IAT Total,20,18.35
+Gini importance,50,Init_Win_bytes_forward,20,19.7
+Gini importance,50,Flow IAT Max,20,20.0
+Gini importance,50,Init_Win_bytes_backward,20,20.35
+Gini importance,50,Flow IAT Std,20,21.6
+Gini importance,50,Bwd Packets/s,20,23.1
+Gini importance,50,Fwd Header Length,20,23.4
+Gini importance,50,Fwd Packets/s,20,23.55
+Gini importance,50,Min Packet Length,20,26.35
+Gini importance,50,Flow Duration,20,26.6
+Gini importance,50,Fwd IAT Std,20,26.8
+Gini importance,50,Total Length of Fwd Packets,20,30.4
+Gini importance,50,Subflow Fwd Packets,20,30.6
+Gini importance,50,Subflow Fwd Bytes,20,31.45
+Gini importance,50,Total Fwd Packets,20,32.65
+Gini importance,50,Subflow Bwd Packets,20,32.9
+Gini importance,50,Fwd Packet Length Max,20,33.2
+Gini importance,50,Fwd IAT Min,20,34.7
+Gini importance,50,Avg Fwd Segment Size,20,35.25
+Gini importance,50,FIN Flag Count,20,35.35
+Gini importance,50,Bwd Header Length,20,35.7
+Gini importance,50,Fwd Packet Length Mean,20,36.2
+Gini importance,50,Flow IAT Min,20,38.0
+Gini importance,50,Fwd Packet Length Std,20,39.05
+Gini importance,50,Total Backward Packets,19,34.4
+Gini importance,50,Flow Bytes/s,18,44.1
+Gini importance,50,Idle Max,17,25.5
+Gini importance,50,Idle Mean,16,35.2
+Gini importance,50,Fwd Packet Length Min,16,46.9
+Gini importance,50,Bwd IAT Std,15,46.75
+Gini importance,50,URG Flag Count,14,47.25
+Gini importance,50,act_data_pkt_fwd,13,46.7
+Gini importance,50,Bwd Packet Length Min,13,46.9
+Gini importance,50,Bwd IAT Mean,12,49.2
+Gini importance,50,min_seg_size_forward,11,51.1
+RFE (Random Forest),5,Bwd Packet Length Std,20,1.0
+RFE (Random Forest),5,Bwd Packet Length Mean,20,2.35
+RFE (Random Forest),5,Avg Bwd Segment Size,20,2.7
+RFE (Random Forest),5,Packet Length Std,11,6.65
+RFE (Random Forest),5,Packet Length Variance,10,6.4
+RFE (Random Forest),10,Bwd Packet Length Std,20,1.0
+RFE (Random Forest),10,Bwd Packet Length Mean,20,2.35
+RFE (Random Forest),10,Avg Bwd Segment Size,20,2.7
+RFE (Random Forest),10,Packet Length Variance,19,6.4
+RFE (Random Forest),10,Average Packet Size,19,6.7
+RFE (Random Forest),10,Packet Length Mean,19,8.05
+RFE (Random Forest),10,Bwd Packet Length Max,19,9.1
+RFE (Random Forest),10,Packet Length Std,18,6.65
+RFE (Random Forest),10,Fwd IAT Mean,11,9.5
+RFE (Random Forest),10,Max Packet Length,9,15.05
+RFE (Random Forest),15,Bwd Packet Length Std,20,1.0
+RFE (Random Forest),15,Bwd Packet Length Mean,20,2.35
+RFE (Random Forest),15,Avg Bwd Segment Size,20,2.7
+RFE (Random Forest),15,Average Packet Size,20,6.7
+RFE (Random Forest),15,Packet Length Mean,20,8.05
+RFE (Random Forest),15,Bwd Packet Length Max,20,9.1
+RFE (Random Forest),15,Packet Length Variance,19,6.4
+RFE (Random Forest),15,Packet Length Std,19,6.65
+RFE (Random Forest),15,Init_Win_bytes_backward,18,12.25
+RFE (Random Forest),15,Fwd IAT Mean,17,9.5
+RFE (Random Forest),15,Max Packet Length,17,15.05
+RFE (Random Forest),15,Fwd IAT Max,16,10.9
+RFE (Random Forest),15,Flow Packets/s,14,12.45
+RFE (Random Forest),15,Fwd IAT Total,13,13.8
+RFE (Random Forest),15,Subflow Bwd Bytes,13,14.65
+RFE (Random Forest),20,Bwd Packet Length Std,20,1.0
+RFE (Random Forest),20,Bwd Packet Length Mean,20,2.35
+RFE (Random Forest),20,Avg Bwd Segment Size,20,2.7
+RFE (Random Forest),20,Packet Length Variance,20,6.4
+RFE (Random Forest),20,Packet Length Std,20,6.65
+RFE (Random Forest),20,Average Packet Size,20,6.7
+RFE (Random Forest),20,Packet Length Mean,20,8.05
+RFE (Random Forest),20,Bwd Packet Length Max,20,9.1
+RFE (Random Forest),20,Fwd IAT Max,20,10.9
+RFE (Random Forest),20,Init_Win_bytes_backward,20,12.25
+RFE (Random Forest),20,Subflow Bwd Bytes,20,14.65
+RFE (Random Forest),20,Init_Win_bytes_forward,20,15.2
+RFE (Random Forest),20,Fwd IAT Mean,19,9.5
+RFE (Random Forest),20,Fwd IAT Total,19,13.8
+RFE (Random Forest),20,Total Length of Bwd Packets,18,16.15
+RFE (Random Forest),20,Fwd Header Length,18,17.05
+RFE (Random Forest),20,Flow Packets/s,17,12.45
+RFE (Random Forest),20,Max Packet Length,17,15.05
+RFE (Random Forest),20,Flow IAT Mean,16,16.3
+RFE (Random Forest),20,Flow IAT Std,9,20.55
+RFE (Random Forest),30,Bwd Packet Length Std,20,1.0
+RFE (Random Forest),30,Bwd Packet Length Mean,20,2.35
+RFE (Random Forest),30,Avg Bwd Segment Size,20,2.7
+RFE (Random Forest),30,Packet Length Variance,20,6.4
+RFE (Random Forest),30,Packet Length Std,20,6.65
+RFE (Random Forest),30,Average Packet Size,20,6.7
+RFE (Random Forest),30,Packet Length Mean,20,8.05
+RFE (Random Forest),30,Bwd Packet Length Max,20,9.1
+RFE (Random Forest),30,Fwd IAT Mean,20,9.5
+RFE (Random Forest),30,Fwd IAT Max,20,10.9
+RFE (Random Forest),30,Init_Win_bytes_backward,20,12.25
+RFE (Random Forest),30,Flow Packets/s,20,12.45
+RFE (Random Forest),30,Fwd IAT Total,20,13.8
+RFE (Random Forest),30,Subflow Bwd Bytes,20,14.65
+RFE (Random Forest),30,Init_Win_bytes_forward,20,15.2
+RFE (Random Forest),30,Total Length of Bwd Packets,20,16.15
+RFE (Random Forest),30,Flow IAT Mean,20,16.3
+RFE (Random Forest),30,Fwd Header Length,20,17.05
+RFE (Random Forest),30,Flow IAT Std,20,20.55
+RFE (Random Forest),30,Flow Duration,20,21.1
+RFE (Random Forest),30,Bwd Packets/s,20,21.45
+RFE (Random Forest),30,Max Packet Length,18,15.05
+RFE (Random Forest),30,Flow IAT Max,16,25.45
+RFE (Random Forest),30,Fwd Packets/s,16,26.5
+RFE (Random Forest),30,Subflow Fwd Packets,15,28.4
+RFE (Random Forest),30,Min Packet Length,14,27.2
+RFE (Random Forest),30,Total Fwd Packets,13,27.4
+RFE (Random Forest),30,Total Length of Fwd Packets,13,29.05
+RFE (Random Forest),30,Subflow Fwd Bytes,13,30.2
+RFE (Random Forest),30,Subflow Bwd Packets,11,30.3
+RFE (Random Forest),40,Bwd Packet Length Std,20,1.0
+RFE (Random Forest),40,Bwd Packet Length Mean,20,2.35
+RFE (Random Forest),40,Avg Bwd Segment Size,20,2.7
+RFE (Random Forest),40,Packet Length Variance,20,6.4
+RFE (Random Forest),40,Packet Length Std,20,6.65
+RFE (Random Forest),40,Average Packet Size,20,6.7
+RFE (Random Forest),40,Packet Length Mean,20,8.05
+RFE (Random Forest),40,Bwd Packet Length Max,20,9.1
+RFE (Random Forest),40,Fwd IAT Mean,20,9.5
+RFE (Random Forest),40,Fwd IAT Max,20,10.9
+RFE (Random Forest),40,Init_Win_bytes_backward,20,12.25
+RFE (Random Forest),40,Flow Packets/s,20,12.45
+RFE (Random Forest),40,Fwd IAT Total,20,13.8
+RFE (Random Forest),40,Subflow Bwd Bytes,20,14.65
+RFE (Random Forest),40,Init_Win_bytes_forward,20,15.2
+RFE (Random Forest),40,Total Length of Bwd Packets,20,16.15
+RFE (Random Forest),40,Flow IAT Mean,20,16.3
+RFE (Random Forest),40,Fwd Header Length,20,17.05
+RFE (Random Forest),40,Flow IAT Std,20,20.55
+RFE (Random Forest),40,Flow Duration,20,21.1
+RFE (Random Forest),40,Bwd Packets/s,20,21.45
+RFE (Random Forest),40,Flow IAT Max,20,25.45
+RFE (Random Forest),40,Fwd Packets/s,20,26.5
+RFE (Random Forest),40,Min Packet Length,20,27.2
+RFE (Random Forest),40,Total Fwd Packets,20,27.4
+RFE (Random Forest),40,Total Length of Fwd Packets,20,29.05
+RFE (Random Forest),40,Fwd IAT Min,20,30.35
+RFE (Random Forest),40,Subflow Fwd Packets,19,28.4
+RFE (Random Forest),40,Subflow Bwd Packets,19,30.3
+RFE (Random Forest),40,Fwd Packet Length Max,19,32.05
+RFE (Random Forest),40,Flow IAT Min,19,33.9
+RFE (Random Forest),40,Max Packet Length,18,15.05
+RFE (Random Forest),40,Subflow Fwd Bytes,18,30.2
+RFE (Random Forest),40,Total Backward Packets,18,31.85
+RFE (Random Forest),40,Bwd Header Length,18,34.95
+RFE (Random Forest),40,Avg Fwd Segment Size,17,34.45
+RFE (Random Forest),40,Fwd Packet Length Mean,16,35.5
+RFE (Random Forest),40,FIN Flag Count,16,37.0
+RFE (Random Forest),40,Fwd Packet Length Std,15,38.75
+RFE (Random Forest),40,Fwd IAT Std,14,38.5
+RFE (Random Forest),50,Bwd Packet Length Std,20,1.0
+RFE (Random Forest),50,Bwd Packet Length Mean,20,2.35
+RFE (Random Forest),50,Avg Bwd Segment Size,20,2.7
+RFE (Random Forest),50,Packet Length Variance,20,6.4
+RFE (Random Forest),50,Packet Length Std,20,6.65
+RFE (Random Forest),50,Average Packet Size,20,6.7
+RFE (Random Forest),50,Packet Length Mean,20,8.05
+RFE (Random Forest),50,Bwd Packet Length Max,20,9.1
+RFE (Random Forest),50,Fwd IAT Mean,20,9.5
+RFE (Random Forest),50,Fwd IAT Max,20,10.9
+RFE (Random Forest),50,Init_Win_bytes_backward,20,12.25
+RFE (Random Forest),50,Flow Packets/s,20,12.45
+RFE (Random Forest),50,Fwd IAT Total,20,13.8
+RFE (Random Forest),50,Subflow Bwd Bytes,20,14.65
+RFE (Random Forest),50,Max Packet Length,20,15.05
+RFE (Random Forest),50,Init_Win_bytes_forward,20,15.2
+RFE (Random Forest),50,Total Length of Bwd Packets,20,16.15
+RFE (Random Forest),50,Flow IAT Mean,20,16.3
+RFE (Random Forest),50,Fwd Header Length,20,17.05
+RFE (Random Forest),50,Flow IAT Std,20,20.55
+RFE (Random Forest),50,Flow Duration,20,21.1
+RFE (Random Forest),50,Bwd Packets/s,20,21.45
+RFE (Random Forest),50,Flow IAT Max,20,25.45
+RFE (Random Forest),50,Fwd Packets/s,20,26.5
+RFE (Random Forest),50,Min Packet Length,20,27.2
+RFE (Random Forest),50,Total Fwd Packets,20,27.4
+RFE (Random Forest),50,Subflow Fwd Packets,20,28.4
+RFE (Random Forest),50,Total Length of Fwd Packets,20,29.05
+RFE (Random Forest),50,Subflow Fwd Bytes,20,30.2
+RFE (Random Forest),50,Fwd IAT Min,20,30.35
+RFE (Random Forest),50,Total Backward Packets,20,31.85
+RFE (Random Forest),50,Fwd Packet Length Max,20,32.05
+RFE (Random Forest),50,Flow IAT Min,20,33.9
+RFE (Random Forest),50,Avg Fwd Segment Size,20,34.45
+RFE (Random Forest),50,Bwd Header Length,20,34.95
+RFE (Random Forest),50,Fwd Packet Length Mean,20,35.5
+RFE (Random Forest),50,Fwd IAT Std,20,38.5
+RFE (Random Forest),50,Subflow Bwd Packets,19,30.3
+RFE (Random Forest),50,FIN Flag Count,19,37.0
+RFE (Random Forest),50,Fwd Packet Length Std,19,38.75
+RFE (Random Forest),50,Fwd Packet Length Min,18,45.25
+RFE (Random Forest),50,act_data_pkt_fwd,17,47.35
+RFE (Random Forest),50,Flow Bytes/s,16,43.45
+RFE (Random Forest),50,Idle Max,16,44.55
+RFE (Random Forest),50,Bwd IAT Max,15,47.4
+RFE (Random Forest),50,Bwd IAT Mean,15,47.6
+RFE (Random Forest),50,Idle Mean,14,45.9
+RFE (Random Forest),50,Bwd IAT Std,14,47.9
+RFE (Random Forest),50,URG Flag Count,13,47.85
+RFE (Random Forest),50,Bwd Packet Length Min,12,49.2

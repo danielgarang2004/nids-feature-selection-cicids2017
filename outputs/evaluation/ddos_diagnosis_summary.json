@@ -1,0 +1,15 @@
+{
+  "ddos_attack_flows": 128014,
+  "caught": 81342,
+  "missed": 46672,
+  "recall": 0.6354148764978831,
+  "share_missed_with_exact_wed_benign_duplicate": 0.0,
+  "share_caught_with_exact_wed_benign_duplicate": 0.0,
+  "missed_attack_prob_quantiles": {
+    "0.1": 0.0,
+    "0.5": 0.0,
+    "0.9": 0.02
+  },
+  "missed_with_zero_backward_packets": 0.9962504285224546,
+  "caught_with_zero_backward_packets": 0.00033193184332816993
+}

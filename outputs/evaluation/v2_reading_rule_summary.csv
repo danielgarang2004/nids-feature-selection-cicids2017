@@ -1,0 +1,17 @@
+dataset,measure,comparison,A better,B better,mixed (classifiers disagree),mixed (only one classifier passes),no clear difference
+friday_ddos,balanced_accuracy,method vs full 66,1,1,0,10,16
+friday_ddos,balanced_accuracy,method vs method,5,2,1,20,14
+friday_ddos,fpr,method vs full 66,0,9,2,16,1
+friday_ddos,fpr,method vs method,10,7,5,14,6
+friday_ddos,recall,method vs full 66,1,0,0,11,16
+friday_ddos,recall,method vs method,4,2,2,14,20
+friday_ddos,roc_auc,method vs full 66,3,2,5,14,4
+friday_ddos,roc_auc,method vs method,3,8,5,19,7
+wednesday_outer_test,balanced_accuracy,method vs full 66,0,7,12,8,1
+wednesday_outer_test,balanced_accuracy,method vs method,15,9,5,11,2
+wednesday_outer_test,fpr,method vs full 66,0,12,8,6,2
+wednesday_outer_test,fpr,method vs method,14,7,6,12,3
+wednesday_outer_test,recall,method vs full 66,0,7,7,8,6
+wednesday_outer_test,recall,method vs method,14,3,4,16,5
+wednesday_outer_test,roc_auc,method vs full 66,0,15,7,6,0
+wednesday_outer_test,roc_auc,method vs method,17,5,5,9,6

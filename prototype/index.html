@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIDS Research Prototype</title>
+<style>
+  :root{
+    --bg:#F5F1E8; --card:#FFFFFF; --ink:#12203F; --text:#26324D; --muted:#5B6478; --line:#E3DDD0; --line2:#CFC8B6;
+    --navy:#12203F; --yellow:#FFC22E; --yellowsoft:#FFF3BF; --blue:#2447D6; --orange:#F08C00; --graph:#4A5568;
+    --good:#2B8A3E; --bad:#C92A2A; --soft:#EFEADB;
+  }
+  *{box-sizing:border-box}
+  html{color-scheme:light}
+  body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);font-size:16px;line-height:1.5;background:var(--bg);min-height:100vh}
+  header{padding:22px 32px;background:var(--navy);border-bottom:5px solid var(--yellow)}
+  .hero{display:flex;align-items:center;gap:18px;max-width:1240px;margin:0 auto}
+  .hero svg{flex:none}
+  header h1{margin:0;font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:26px;font-weight:700;letter-spacing:.1px;color:#fff;line-height:1.15}
+  header p{margin:5px 0 0;color:#B9C5E4;font-size:14px}
+  .status{margin-left:auto;font-size:11.5px;font-weight:800;letter-spacing:.8px;color:var(--yellow);border:1.5px solid var(--yellow);border-radius:999px;padding:7px 14px;white-space:nowrap}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--yellow);margin-right:8px}
+  .banner{background:var(--yellowsoft);border-bottom:1px solid #EBD98A;color:#5C4400;padding:9px 32px;font-size:14px;text-align:center}
+  nav{display:flex;gap:4px;padding:0 32px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;justify-content:center;flex-wrap:wrap}
+  nav button{border:0;background:none;padding:16px 18px;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:4px solid transparent;font-weight:700}
+  nav button:hover{color:var(--ink)}
+  nav button.on{color:var(--ink);border-bottom-color:var(--yellow)}
+  main{max-width:1240px;margin:0 auto;padding:28px 32px 60px}
+  section.tab{display:none}
+  section.tab.on{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .grid{display:grid;gap:18px}
+  .two{grid-template-columns:1fr 1fr}
+  @media(max-width:900px){.two{grid-template-columns:1fr}.hero{flex-wrap:wrap}.status{margin-left:0}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 8px 24px rgba(18,32,63,.06)}
+  .card h2{margin:0 0 12px;font-family:Georgia,"Iowan Old Style",serif;font-size:21px;color:var(--ink);line-height:1.25}
+  .step{display:inline-block;background:var(--navy);color:var(--yellow);border-radius:50%;width:28px;height:28px;text-align:center;font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;font-weight:800;line-height:28px;margin-right:10px}
+  label{display:block;font-size:12px;color:var(--muted);margin:12px 0 5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+  select,input[type=file]{font-size:15px;padding:10px 12px;border:1.5px solid var(--line2);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+  select:focus,input:focus{outline:3px solid rgba(255,194,46,.6)}
+  input[type=file]::file-selector-button{background:var(--soft);color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:6px 12px;margin-right:10px;cursor:pointer;font-weight:700}
+  button.act{font-size:16px;padding:13px 16px;border:2px solid var(--navy);border-radius:12px;width:100%;background:var(--yellow);color:var(--navy);font-weight:800;cursor:pointer;margin-top:14px;box-shadow:3px 3px 0 var(--navy);transition:transform .1s,box-shadow .1s}
+  button.act:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--navy)}
+  button.act:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--navy)}
+  button.alt{background:#fff;color:var(--navy)}
+  .note{font-size:13px;color:var(--muted);margin-top:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chip{background:var(--soft);border:1px solid var(--line2);color:var(--ink);border-radius:999px;padding:3px 11px;font-size:12.5px}
+  .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:6px}
+  .m{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#FBF9F3}
+  .m b{display:block;font-family:Georgia,serif;font-size:30px;color:var(--ink);font-weight:700;line-height:1.15}
+  .m span{font-size:12.5px;color:var(--muted)}
+  .m.bad b{color:var(--bad)} .m.good b{color:var(--good)}
+  .m.gauge{display:flex;align-items:center;gap:14px;grid-column:span 1}
+  .ring{position:relative;width:96px;height:96px;flex:none}
+  .ring svg{transform:rotate(-90deg)}
+  .ring div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:var(--ink)}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  th{background:var(--soft);color:var(--ink);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+  tr:hover td{background:#FBF6E6}
+  tr.sel td{background:var(--yellowsoft)}
+  .cm{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;max-width:440px;font-size:14px}
+  .cm div{padding:14px;text-align:center;border-radius:10px}
+  .cm .h{color:var(--muted);font-size:12.5px;padding:6px}
+  .cm .ok{background:#E6F4EA;border:1px solid #9AD3A6;color:#1B5E2B}
+  .cm .no{background:#FDECEC;border:1px solid #F0A8A8;color:#8E1B1B}
+  .cm b{font-size:22px;color:var(--ink)}
+  .atk{color:var(--bad);font-weight:800}.ben{color:var(--good);font-weight:600}
+  .bar{height:8px;background:#E8E2D2;border-radius:4px;overflow:hidden;min-width:80px}
+  .bar i{display:block;height:100%;background:var(--blue)}
+  #status{font-size:14px;color:var(--muted);margin-top:10px;min-height:20px}
+  .legend span{display:inline-flex;align-items:center;margin-right:16px;font-size:13px;color:var(--muted)}
+  .legend i{display:inline-block;width:14px;height:4px;margin-right:6px;border-radius:2px}
+  footer{color:var(--muted);font-size:13px;margin-top:30px;text-align:center}
+  .hide{display:none}
+  .pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800}
+  .pill.c{background:#FDECEC;color:#8E1B1B;border:1px solid #F0A8A8}
+  .pill.m{background:#FFF3BF;color:#7A5200;border:1px solid #EBD98A}
+  .pill.f{background:#E7ECFD;color:#1C3A9E;border:1px solid #AEBCF1}
+  .pill.n{background:#EFEADB;color:#5B6478}
+  #lfeed table td,#lfeed table th{padding:6px 10px}
+  .live{display:inline-block;margin-left:10px;font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:1px;color:var(--bad);border:1.5px solid var(--bad);border-radius:999px;padding:2px 10px;vertical-align:middle}
+  .live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--bad);margin-right:6px;animation:pulse2 1s infinite}
+  @keyframes pulse2{0%{opacity:1}50%{opacity:.25}100%{opacity:1}}
+  select option{background:#fff;color:var(--ink)}
+  .tools{display:flex;gap:8px;margin-left:12px}
+  .tool{font-size:13px;font-weight:700;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+  .tool:hover{background:rgba(255,255,255,.14)}
+  .tool.on{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+  /* ---- demo tab: large type for a room ---- */
+  .dset{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:800px){.dset{grid-template-columns:1fr}}
+  .dsteps{display:flex;gap:10px;margin:22px 0 6px;flex-wrap:wrap}
+  .dstep{flex:1;min-width:140px;border-top:6px solid var(--line);padding-top:8px;font-size:17px;font-weight:700;color:#9AA1B2}
+  .dstep.done{border-top-color:var(--navy);color:var(--text)}
+  .dstep.on{border-top-color:var(--yellow);color:var(--ink)}
+  .dstage{min-height:430px;padding:28px 32px;border:2.5px solid var(--navy);box-shadow:8px 8px 0 var(--navy);border-radius:16px}
+  .dstage h2{font-size:42px;margin:0;color:var(--ink);line-height:1.12}
+  .dsub{font-size:22px;color:var(--muted);margin:8px 0 22px}
+  .brow{display:grid;grid-template-columns:300px 1fr 120px;gap:20px;align-items:center;margin:18px 0}
+  @media(max-width:900px){.brow{grid-template-columns:1fr;gap:6px}}
+  .blab{font-size:24px;font-weight:800;color:var(--ink);line-height:1.2}
+  .blab small{display:block;font-size:16px;font-weight:600;color:var(--muted);margin-top:3px}
+  .btrack{position:relative;height:50px;background:#EDE8DC;border-radius:10px;overflow:hidden;border:1.5px solid var(--navy)}
+  .bfill{position:absolute;inset:0 auto 0 0;width:0;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+  .bfill.s{background:var(--blue)}
+  .bfill.r{background:var(--orange)}
+  .bfill.a{background:var(--graph)}
+  .bnum{font-family:Georgia,serif;font-size:46px;font-weight:700;text-align:right;line-height:1}
+  .bnum.s{color:var(--blue)}.bnum.r{color:var(--orange)}.bnum.a{color:var(--graph)}
+  .bsub{font-size:17px;color:var(--muted);margin-top:6px}
+  .dmsg{font-size:26px;font-weight:700;color:var(--ink);margin-top:24px;padding:16px 20px;border-left:8px solid var(--navy);background:var(--yellowsoft);border-radius:0 10px 10px 0;line-height:1.35}
+  .dnav{display:flex;gap:14px;margin-top:26px;align-items:center}
+  .dnav button{font-size:22px;padding:15px 28px;border-radius:12px;border:2.5px solid var(--navy);font-weight:800;cursor:pointer;transition:transform .1s,box-shadow .1s}
+  .dnav .next{background:var(--yellow);color:var(--navy);min-width:200px;box-shadow:5px 5px 0 var(--navy)}
+  .dnav .next:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--navy)}
+  .dnav .next:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--navy)}
+  .dnav .back{background:#fff;color:var(--navy)}
+  .dnav .hint{color:var(--muted);font-size:16px;margin-left:auto}
+  .bigq{font-family:Georgia,serif;font-size:36px;font-weight:700;color:var(--ink);line-height:1.2;margin:6px 0 20px}
+  .intro{padding-left:24px}
+  .intro li{font-size:24px;margin:12px 0;color:var(--text)}
+  .ptable td,.ptable th{font-size:15px}
+  .ptable td.h{font-weight:800;color:var(--ink)}
+  .dnote{margin-top:14px;font-size:20px;color:var(--ink);background:#E7ECFD;border:2px solid var(--blue);border-radius:10px;padding:12px 18px;line-height:1.35}
+  .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.8px;border-radius:999px;padding:3px 11px;margin-right:8px;vertical-align:middle}
+  .tag.live{background:#E6F4EA;color:#1B5E2B;border:1.5px solid #2B8A3E}
+  .tag.saved{background:#E7ECFD;color:#1C3A9E;border:1.5px solid #2447D6}
+  .fchips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}
+  .fchip{font-size:19px;padding:8px 18px;border:2px solid var(--navy);border-radius:999px;background:#fff;font-weight:700;cursor:pointer;color:var(--ink)}
+  .fchip.on{background:var(--navy);color:var(--yellow)}
+  .ptable td.c0{color:#A0A6B5}
+</style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <svg width="56" height="56" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#FFC22E"/><path d="M12 4.5 6.5 6.6v4.6c0 3.4 2.3 6.4 5.5 7.5 3.2-1.1 5.5-4.1 5.5-7.5V6.6L12 4.5z" fill="#12203F"/><path d="M9.2 12l2 2 3.6-3.8" stroke="#FFC22E" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h1>Network Intrusion Detection – Research Prototype</h1>
+    <p>Feature selection for machine-learning-based intrusion detection on CICIDS2017 · Daniel Garang Nyok Garang · Kyungdong University Global</p></div>
+    <div class="status"><span class="dot"></span>OFFLINE · RUNS IN THIS BROWSER</div>
+    <div class="tools"><button class="tool" id="bigbtn" title="Make everything larger for a room">Big screen</button><button class="tool" id="fsbtn" title="Full screen">Full screen</button></div>
+  </div>
+</header>
+<div class="banner"><b>Research prototype.</b> The detectors were trained on Wednesday traffic only. This tool demonstrates the thesis pipeline and its limits. It is not a deployable intrusion detection system.</div>
+<nav id="tabs">
+  <button data-t="demo" class="on">1 · Demo</button>
+  <button data-t="detect">2 · Detect</button>
+  <button data-t="live">3 · Live monitor</button>
+  <button data-t="compare">4 · Compare feature sets</button>
+  <button data-t="stability">5 · Results</button>
+  <button data-t="about">6 · How it works</button>
+</nav>
+<main>
+
+<section class="tab on" id="t-demo">
+  <div class="card">
+    <div class="dset">
+      <div><label for="dclf">Classifier</label><select id="dclf"><option value="rf">Random Forest</option><option value="xgb">XGBoost</option></select></div>
+      <div><label for="dmeth">Selection method to test</label><select id="dmeth"></select></div>
+      <div><label for="dk">Number of features (k)</label><select id="dk"></select></div>
+    </div>
+    <div class="dsteps" id="dsteps"></div>
+  </div>
+  <div class="card dstage" id="dstage" style="margin-top:16px"></div>
+  <div class="dnav"><button class="back" id="dback">◀ Back</button><button class="next" id="dnext">Start ▶</button><span class="hint">Keys: → or Space = next, ← = back</span></div>
+</section>
+
+<section class="tab" id="t-detect">
+  <div class="grid two">
+    <div class="card">
+      <h2><span class="step">1</span>Choose the traffic</h2>
+      <label for="ds">Network flows to analyse</label>
+      <select id="ds"></select>
+      <div class="note" id="dsnote"></div>
+      <div id="upbox" class="hide">
+        <label for="file">Upload a CICIDS2017 CSV file (the original column names, with or without the Label column)</label>
+        <input type="file" id="file" accept=".csv,text/csv">
+        <div class="note">At most 50,000 flows are read, so that the page stays fast. Flows with missing or infinite values are removed, as in the thesis cleaning rules.</div>
+      </div>
+    </div>
+    <div class="card">
+      <h2><span class="step">2</span>Choose the features the detector may use</h2>
+      <label for="clf">Classifier</label>
+      <select id="clf"><option value="rf">Random Forest (50 trees)</option><option value="xgb">XGBoost (100 trees)</option></select>
+      <label for="meth">Feature-selection method</label>
+      <select id="meth"></select>
+      <label for="kk">Number of features (k)</label>
+      <select id="kk"></select>
+      <div class="note" id="fsnote"></div>
+      <div class="chips" id="featchips"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h2><span class="step">3</span>Run the detector</h2>
+    <p class="note" style="margin-top:0">Random Forest (50 trees, balanced class weights) or XGBoost (100 trees, depth 6, learning rate 0.3; the thesis settings) classifies every flow as BENIGN or ATTACK. Random Forest tree depth is limited to keep the page small.</p>
+    <button class="act" id="run">Run detection</button>
+    <div id="status"></div>
+  </div>
+  <div id="result" class="hide">
+    <div class="card" style="margin-top:16px">
+      <h2>Result</h2>
+      <div class="metrics" id="metrics"></div>
+      <p class="note" id="reading"></p>
+    </div>
+    <div class="grid two" style="margin-top:16px">
+      <div class="card"><h2>Confusion matrix</h2><div id="cm"></div></div>
+      <div class="card"><h2>Flows</h2>
+        <label for="show">Show</label>
+        <select id="show"><option value="flag">Flows flagged as ATTACK</option><option value="miss">Attacks the detector missed</option><option value="fp">Benign flows wrongly flagged</option><option value="all">All flows (first 40)</option></select>
+        <div id="flows" style="margin-top:10px;max-height:300px;overflow:auto"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tab" id="t-live">
+  <div class="card">
+    <h2>Live monitor <span class="live hide" id="livebadge">LIVE</span> <span style="font-weight:400;color:var(--muted);font-size:14px">– replays the chosen traffic flow by flow</span></h2>
+    <p class="note" style="margin-top:0" id="linfo">Choose the traffic and the feature set on the Detect tab, then press Start.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:end">
+      <button class="act" id="lplay" style="width:130px;margin:0">▶ Start</button>
+      <button class="act alt" id="lrestart" style="width:130px;margin:0">↺ Restart</button>
+      <div style="min-width:200px"><label for="lspeed" style="margin-top:0">Speed</label>
+        <select id="lspeed"><option value="20">20 flows / second</option><option value="60" selected>60 flows / second</option><option value="200">200 flows / second</option><option value="600">600 flows / second</option></select></div>
+    </div>
+    <div class="metrics" style="margin-top:14px">
+      <div class="m"><b id="lseen">0</b><span>flows seen</span></div>
+      <div class="m bad"><b id="lalert">0</b><span>alerts raised</span></div>
+      <div class="m good"><b id="lcaught">0</b><span>attacks caught</span></div>
+      <div class="m" id="lmissbox"><b id="lmiss">0</b><span>attacks missed (known only in this demo)</span></div>
+      <div class="m"><b id="lfa">0</b><span>false alarms</span></div>
+    </div>
+    <div style="margin-top:14px"><canvas id="ltl" width="1100" height="90" style="width:100%;height:90px;border:1px solid var(--line);border-radius:10px;background:#fff"></canvas>
+      <div class="legend" style="margin-top:6px"><span><i style="background:#C92A2A"></i>attack caught</span><span><i style="background:#F08C00"></i>attack missed</span><span><i style="background:#2447D6"></i>false alarm</span><span style="color:var(--muted)">each bar = one slice of the traffic, in time order</span></div></div>
+    <div id="lstat" class="note"></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h2>Live feed</h2><div id="lfeed"></div></div>
+</section>
+
+<section class="tab" id="t-compare">
+  <div class="card">
+    <h2>Does the choice of feature set matter?</h2>
+    <p class="note" style="margin-top:0">This runs the feature sets on the traffic chosen on the Detect tab and puts the results side by side: the four selected subsets, a random subset of the same size (one of the thesis draws), and all 66 features, for the classifier chosen there. This is the comparison at the centre of the thesis.</p>
+    <label for="cks">Subset size</label>
+    <select id="cks"></select>
+    <button class="act" id="runall" style="max-width:260px;margin-top:12px">Compare feature sets</button>
+    <div id="cstatus" class="note"></div>
+    <div id="ctable" style="margin-top:12px"></div>
+    <p class="note" id="creading"></p>
+  </div>
+</section>
+
+<section class="tab" id="t-stability">
+  <div class="card">
+    <h2>Experiment 1: how stable is the selection? (Wednesday development set)</h2>
+    <p class="note" style="margin-top:0">Each method chose its top-k features in 20 repeated training samples. The Kuncheva index measures how much the chosen features agree between samples: 1 means identical, 0 means no more agreement than chance.</p>
+    <div class="legend" id="legend"></div>
+    <div id="chart" style="margin-top:8px"></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h2>Experiment 1: results for every subset size</h2>
+    <div class="dset">
+      <div><label for="tcl">Classifier</label><select id="tcl"><option value="rf">Random Forest</option><option value="xgb">XGBoost</option></select></div>
+      <div><label for="tds">Test condition</label><select id="tds"></select></div>
+      <div><label for="tmet">Measure</label><select id="tmet"><option value="3">Recall (attacks found, %)</option><option value="4">False-positive rate (%)</option><option value="5">Balanced accuracy (%)</option></select></div>
+    </div>
+    <div id="ttable" style="margin-top:12px;overflow-x:auto"></div>
+    <p class="note">Mean of 5 seeds. The random row is the mean of 10 random subsets of that size. A dash means the thesis did not run that comparison: random subsets were evaluated on the Wednesday test set (balanced accuracy only) and on Friday DDoS. These numbers come from the full experiments in the thesis, not from the small samples on the other tabs.</p>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h2>Experiment 2: one attack family hidden from training</h2>
+    <p class="note" style="margin-top:0">In each round one attack family is left out of training and appears only in the test. The detector must catch an attack type it has never seen. Stability of the selection across the rounds:</p>
+    <div class="legend" id="legend2"></div>
+    <div id="chart2" style="margin-top:8px"></div>
+    <div class="dset" style="margin-top:16px">
+      <div><label for="hcl">Classifier</label><select id="hcl"><option value="rf">Random Forest</option><option value="xgb">XGBoost</option></select></div>
+      <div><label for="hfam">Hidden attack family</label><select id="hfam"></select></div>
+      <div><label for="hmet">Measure</label><select id="hmet"><option value="4">Recall on the hidden family (%)</option><option value="5">False-positive rate (%)</option><option value="6">Balanced accuracy (%)</option></select></div>
+    </div>
+    <div id="htable" style="margin-top:12px;overflow-x:auto"></div>
+    <p class="note">Mean over the saved runs. Selected subsets were not consistently better than random subsets of the same size when the day or the attack family changed, so no single method can be recommended from these results.</p>
+  </div>
+</section>
+
+<section class="tab" id="t-about">
+  <div class="card">
+    <h2>The question</h2>
+    <p>Feature selection shrinks a network-traffic table from 66 columns to the few that matter. Smaller tables train and run faster. The thesis asks two things: <b>does a method pick the same features every time</b> (stability), and <b>do those features still detect attacks when the day or the attack type changes</b>?</p>
+    <h2>How the experiment works</h2>
+    <table class="ptable">
+      <tr><th>Step</th><th>What is done</th><th>In numbers</th></tr>
+      <tr><td class="h">1 Clean</td><td>Remove rows with missing or infinite values, duplicates and conflicting labels; drop Destination Port and constant columns. Label: BENIGN = 0, any attack = 1.</td><td>8 files, 2,519,404 rows, 66 features</td></tr>
+      <tr><td class="h">2 Develop</td><td>All choices are made on Wednesday traffic only. An 80/20 split keeps a test set that selection never sees.</td><td>610,398 flows: 488,318 for development, 122,080 for test</td></tr>
+      <tr><td class="h">3 Rank features</td><td>Four methods rank the 66 features in 20 repeated training samples: mutual information, permutation importance, Gini importance and recursive feature elimination (RFE) with a Random Forest.</td><td>4 methods × 20 samples</td></tr>
+      <tr><td class="h">4 Choose a subset</td><td>The subset for a size k is the k features chosen most often across the 20 samples (the consensus subset). Stability is measured with the Kuncheva index.</td><td>k = 5, 10, 15, 20, 30, 40, 50</td></tr>
+      <tr><td class="h">5 Train</td><td>A Random Forest and an XGBoost classifier are trained on the Wednesday development rows with only those features.</td><td>2 classifiers</td></tr>
+      <tr><td class="h">6 Test under changed conditions</td><td>Experiment 1 tests on the Wednesday test set, then on Friday DDoS, Friday PortScan and Friday Morning (bot), each separately. Experiment 2 leaves one attack family out of training and tests on it.</td><td>5 hidden families</td></tr>
+      <tr><td class="h">7 Compare with chance</td><td>Every selected subset is compared with random subsets of the same size and with all 66 features.</td><td>10 random subsets per size</td></tr>
+    </table>
+    <h2>What this app does</h2>
+    <ul>
+      <li><b>Demo:</b> follows the results of the thesis in five steps: stability of the selection, the same day, another day, an attack family hidden from training, and the verdict. The same-day and another-day steps run the real detectors live in this page; the stability, hidden-family and verdict steps show the saved thesis results, and the screen says which is which.</li>
+      <li><b>Detect, Live monitor, Compare:</b> your choice of traffic, classifier, method and k. You can also upload a CICIDS2017 CSV file.</li>
+      <li><b>Results:</b> the saved thesis results for both experiments, with every subset size.</li>
+      <li>The detectors in the app are trained once on the Wednesday development rows, with the Random Forest depth limited to keep the page small. The thesis numbers are averages over several seeds, so a single model can differ from them.</li>
+      <li>Experiment 2 is shown as saved results only; its models are not included in the app.</li>
+    </ul>
+    <h2>Limits</h2>
+    <ul>
+      <li>One dataset (CICIDS2017), binary detection (BENIGN or ATTACK), classifiers with fixed settings.</li>
+      <li>Uploaded files must use the CICIDS2017 column names. Other datasets have different features and cannot be loaded.</li>
+      <li>The samples contain at most 2,500 flows each; the full results are in the thesis.</li>
+      <li>Everything runs in this page, offline. No data leaves the computer. It is a research demonstration, not a deployable intrusion detection system.</li>
+    </ul>
+  </div>
+</section>
+<footer>Research prototype for the thesis. 100% offline.</footer>
+</main>
+
+<script src="models.js"></script>
+<script src="models_xgb.js"></script>
+<script src="samples.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const b64=s=>{const bin=atob(s),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u.buffer;};
+const FEATS=window.FEATURES, MODELS=window.MODELS, SAMPLES=window.SAMPLES, THESIS=window.THESIS;
+
+/* ---------- decode models ---------- */
+for(const MM of [MODELS,MODELS_XGB]) for(const k in MM){const m=MM[k];m.F=new Int16Array(b64(m.f));m.T=new Float64Array(b64(m.t));m.L=new Int32Array(b64(m.l));m.R=new Int32Array(b64(m.r));m.P=new Float32Array(b64(m.p));}
+function predictProba(m,X,n){ // X: Float32Array n x 66 (column order = FEATS)
+  const out=new Float32Array(n),idx=m.featIdx,F=m.F,T=m.T,L=m.L,R=m.R,P=m.P,roots=m.roots,nt=roots.length,nf=FEATS.length;
+  if(m.base!==undefined){ // XGBoost: sum of leaf margins, then sigmoid; split rule is x < threshold
+    for(let i=0;i<n;i++){let s=m.base;const b=i*nf;
+      for(let t=0;t<nt;t++){let node=roots[t];
+        while(F[node]>=0){node=(X[b+idx[F[node]]]<T[node])?L[node]:R[node];}
+        s+=P[node];}
+      out[i]=1/(1+Math.exp(-s));}
+    return out;}
+  for(let i=0;i<n;i++){let s=0;const base=i*nf;
+    for(let t=0;t<nt;t++){let node=roots[t];
+      while(F[node]>=0){node=(X[base+idx[F[node]]]<=T[node])?L[node]:R[node];}
+      s+=P[node];}
+    out[i]=s/nt;}
+  return out;}
+function metrics(y,p){ // y Uint8Array or null; p probs
+  const n=p.length;let tp=0,fp=0,tn=0,fn=0,flag=0;
+  for(let i=0;i<n;i++){const a=p[i]>0.5?1:0;flag+=a;if(!y)continue;
+    if(a&&y[i])tp++;else if(a&&!y[i])fp++;else if(!a&&!y[i])tn++;else fn++;}
+  const r={n,flag};
+  if(y){r.tp=tp;r.fp=fp;r.tn=tn;r.fn=fn;r.rec=(tp+fn)?tp/(tp+fn):null;r.fpr=(fp+tn)?fp/(fp+tn):null;r.prec=(tp+fp)?tp/(tp+fp):null;
+    r.ba=(r.rec!==null&&r.fpr!==null)?(r.rec+(1-r.fpr))/2:null;r.f1=(r.prec!==null&&r.rec!==null&&(r.prec+r.rec)>0)?2*r.prec*r.rec/(r.prec+r.rec):null;}
+  return r;}
+const pc=(v,d=1)=>v===null||v===undefined?'–':(100*v).toFixed(d)+'%';
+
+/* ---------- data ---------- */
+let DATA=null; // {X,y,n,label,note}
+function loadSample(key){const s=SAMPLES[key];return{X:new Float32Array(b64(s.x)),y:new Uint8Array(b64(s.y)),n:s.n,label:s.label,note:s.note+' Attacks in this sample: '+s.attacks.toLocaleString()+' of '+s.n.toLocaleString()+'.'};}
+const dsSel=$('ds');
+for(const k in SAMPLES){const o=document.createElement('option');o.value=k;o.textContent=SAMPLES[k].label;dsSel.appendChild(o);}
+{const o=document.createElement('option');o.value='upload';o.textContent='Upload my own CICIDS2017 CSV file…';dsSel.appendChild(o);}
+function setDs(){const v=dsSel.value;$('upbox').classList.toggle('hide',v!=='upload');
+  if(v==='upload'){$('dsnote').textContent=DATA&&DATA.uploaded?DATA.note:'Choose a file below.';}
+  else{DATA=loadSample(v);$('dsnote').textContent=DATA.note;}
+  $('result').classList.add('hide');}
+dsSel.onchange=setDs;
+
+/* CSV upload (streamed, capped) */
+$('file').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;$('dsnote').textContent='Reading '+f.name+'…';
+  try{DATA=await readCsv(f);DATA.uploaded=true;$('dsnote').textContent=DATA.note;}
+  catch(err){DATA=null;$('dsnote').textContent='Could not use this file: '+err.message;}
+  $('result').classList.add('hide');};
+async function readCsv(file){
+  const CAP=50000,reader=file.stream().getReader(),dec=new TextDecoder();
+  let buf='',header=null,col=null,labCol=-1,rows=[],labels=[],seen=0,dropped=0,done=false;
+  const nf=FEATS.length;
+  const norm=s=>s.replace(/^﻿/,'').trim();
+  function line(l){
+    if(!l)return;const c=l.split(',');
+    if(!header){header=c.map(norm);const pos={};header.forEach((h,i)=>{pos[h]=i;});
+      col=FEATS.map(f=>pos[f]);const miss=FEATS.filter((f,i)=>col[i]===undefined);
+      if(miss.length)throw new Error('missing CICIDS2017 columns, for example "'+miss[0]+'" ('+miss.length+' missing)');
+      labCol=pos['Label']===undefined?-1:pos['Label'];return;}
+    seen++;const v=new Float32Array(nf);let ok=true;
+    for(let i=0;i<nf;i++){const x=parseFloat(c[col[i]]);if(!isFinite(x)){ok=false;break;}v[i]=x;}
+    if(!ok){dropped++;return;}
+    rows.push(v);if(labCol>=0)labels.push(norm(c[labCol]||'').toUpperCase()==='BENIGN'?0:1);}
+  while(!done&&rows.length<CAP){const {value,done:d}=await reader.read();if(d){done=true;if(buf)line(buf);break;}
+    buf+=dec.decode(value,{stream:true});const parts=buf.split(/\r?\n/);buf=parts.pop();
+    for(const p of parts){line(p);if(rows.length>=CAP)break;}}
+  try{reader.cancel();}catch(_){}
+  if(!rows.length)throw new Error('no usable rows found');
+  const n=rows.length,X=new Float32Array(n*nf);rows.forEach((r,i)=>X.set(r,i*nf));
+  const y=labCol>=0?Uint8Array.from(labels):null;
+  const atk=y?y.reduce((a,b)=>a+b,0):null;
+  return{X,y,n,label:file.name,note:file.name+': '+n.toLocaleString()+' flows read'+(dropped?' ('+dropped.toLocaleString()+' removed for missing or infinite values)':'')+(y?'; attacks in the file: '+atk.toLocaleString()+'.':'; no Label column, so only the detector output is shown.')};}
+
+/* ---------- feature-set selectors ---------- */
+const METHODS=[['mutual_information','Mutual information'],['permutation_importance','Permutation importance'],['gini_importance','Gini importance'],['rfe_random_forest','RFE (Random Forest)'],['random','Random subset (same size, for comparison)'],['all','All 66 features (no selection)']];
+const mSel=$('meth'),kSel=$('kk');
+METHODS.forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;mSel.appendChild(o);});
+function clfName(){return $('clf').value==='xgb'?'XGBoost':'Random Forest';}
+function curModels(){return $('clf').value==='xgb'?MODELS_XGB:MODELS;}
+function curKey(){const m=mSel.value;return m==='all'?'all_66':m+'_'+kSel.value;}
+function setK(){const m=mSel.value;kSel.innerHTML='';const ks=m==='all'?[66]:[5,10,15,20,30,40,50];ks.forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=k;kSel.appendChild(o);});kSel.disabled=m==='all';showFeat();}
+function showFeat(){const m=curModels()[curKey()];$('featchips').innerHTML=m.k>=66?'<span class="chip">all 66 features</span>':m.features.map(f=>'<span class="chip">'+f+'</span>').join('');
+  $('fsnote').textContent=m.method==='all'?'No selection: the detector sees every feature.':(m.method==='random'?'A random choice of '+m.k+' features (one of the 10 random draws of the thesis baseline), fixed in advance.':'The consensus subset: the '+m.k+' features this method chose most often across 20 repeated training samples.');}
+mSel.onchange=setK;kSel.onchange=showFeat;$('clf').onchange=()=>{showFeat();if(typeof LAST!=='undefined'&&LAST&&DATA&&$('run').onclick)$('run').onclick();};setK();
+
+/* ---------- detect ---------- */
+let LAST=null;
+$('run').onclick=()=>{
+  if(!DATA){$('status').textContent='Choose traffic first.';return;}
+  const key=curKey(),m=curModels()[key];$('status').textContent='Running…';
+  setTimeout(()=>{const t0=performance.now();const p=predictProba(m,DATA.X,DATA.n);const dt=performance.now()-t0;
+    const r=metrics(DATA.y,p);LAST={p,r,key,m};render(r,dt,m);$('status').textContent='Done in '+Math.max(1,Math.round(dt))+' ms for '+DATA.n.toLocaleString()+' flows.';},30);};
+function card(v,l,cls){return '<div class="m '+(cls||'')+'"><b>'+v+'</b><span>'+l+'</span></div>';}
+function gauge(v,label,good){if(v===null)return card('–',label);const pct=Math.round(v*100),C=2*Math.PI*40,col=v>=good?'#2B8A3E':(v<0.7?'#C92A2A':'#F08C00');
+  return '<div class="m gauge"><div class="ring"><svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="40" fill="none" stroke="#E8E2D2" stroke-width="9"/><circle cx="48" cy="48" r="40" fill="none" stroke="'+col+'" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+(C*v).toFixed(1)+' '+C.toFixed(1)+'" style="filter:drop-shadow(0 0 6px '+col+')"/></svg><div style="color:'+col+'">'+pct+'%</div></div><span>'+label+'</span></div>';}
+function render(r,dt,m){
+  $('result').classList.remove('hide');
+  let h=card(r.n.toLocaleString(),'flows analysed')+card(r.flag.toLocaleString(),'flagged as ATTACK');
+  if(DATA.y){h=gauge(r.rec,'recall<br>(attacks found)',0.9)+gauge(r.ba,'balanced<br>accuracy',0.9)+h+card(pc(r.fpr,2),'false-positive rate')+card(pc(r.prec),'precision')+card(pc(r.f1),'F1-score');}
+  $('metrics').innerHTML=h;
+  if(DATA.y){
+    $('reading').textContent='Detector: '+clfName()+', '+m.label+'. Recall is the share of real attacks that were found. The false-positive rate is the share of benign flows wrongly flagged. Read them together: a rule that flags every flow also has a high recall.';
+    $('cm').innerHTML='<div class="cm"><div class="h"></div><div class="h">Predicted BENIGN</div><div class="h">Predicted ATTACK</div>'
+      +'<div class="h">Actually BENIGN</div><div class="ok"><b>'+r.tn.toLocaleString()+'</b><br>true negatives</div><div class="no"><b>'+r.fp.toLocaleString()+'</b><br>false positives</div>'
+      +'<div class="h">Actually ATTACK</div><div class="no"><b>'+r.fn.toLocaleString()+'</b><br>false negatives (missed)</div><div class="ok"><b>'+r.tp.toLocaleString()+'</b><br>true positives</div></div>';
+  }else{$('reading').textContent='No Label column, so recall and the other measures cannot be computed.';$('cm').innerHTML='<p class="note">Needs a Label column.</p>';}
+  flows();}
+$('show').onchange=()=>LAST&&flows();
+function flows(){
+  if(!LAST)return;const {p}=LAST,y=DATA.y,nf=FEATS.length,m=LAST.m;const mode=$('show').value;let idx=[];
+  for(let i=0;i<DATA.n&&idx.length<40;i++){const a=p[i]>0.5?1:0;
+    if(mode==='all'||(mode==='flag'&&a)||(y&&mode==='miss'&&!a&&y[i])||(y&&mode==='fp'&&a&&!y[i]))idx.push(i);}
+  const cols=m.k>=66?m.featIdx.slice(0,3):m.featIdx.slice(0,3);
+  let h='<table><tr><th>#</th><th>Verdict</th><th>Attack score</th>'+(y?'<th>True label</th>':'')+cols.map(c=>'<th>'+FEATS[c]+'</th>').join('')+'</tr>';
+  if(!idx.length)h+='<tr><td colspan="9" style="text-align:left">No flows in this group.</td></tr>';
+  idx.forEach(i=>{const a=p[i]>0.5;h+='<tr><td>'+(i+1)+'</td><td class="'+(a?'atk':'ben')+'">'+(a?'ATTACK':'BENIGN')+'</td><td><div class="bar"><i style="width:'+Math.round(p[i]*100)+'%"></i></div>'+(p[i]*100).toFixed(0)+'%</td>'+(y?'<td>'+(y[i]?'ATTACK':'BENIGN')+'</td>':'')+cols.map(c=>'<td>'+(+DATA.X[i*nf+c]).toPrecision(4)+'</td>').join('')+'</tr>';});
+  $('flows').innerHTML=h+'</table>';}
+
+/* ---------- compare ---------- */
+$('runall').onclick=()=>{
+  if(!DATA){$('cstatus').textContent='Choose traffic on the Detect tab first.';return;}
+  if(!DATA.y){$('cstatus').textContent='This comparison needs a Label column.';return;}
+  $('cstatus').textContent='Running the feature sets on '+DATA.n.toLocaleString()+' flows…';
+  setTimeout(()=>{const rows=[];const KSEL=$('cks').value;for(const k in curModels()){const m=curModels()[k];if(KSEL!=='all'&&m.k!==66&&String(m.k)!==KSEL)continue;const p=predictProba(m,DATA.X,DATA.n);rows.push([m,metrics(DATA.y,p)]);}
+    const order={mutual_information:0,permutation_importance:1,gini_importance:2,rfe_random_forest:3,random:4,all:5};
+    rows.sort((a,b)=>(a[0].k-b[0].k)||(order[a[0].method]-order[b[0].method]));
+    let h='<table><tr><th>Feature set</th><th>Features</th><th>Recall</th><th>False-positive rate</th><th>Balanced accuracy</th><th>Flagged</th></tr>';
+    rows.forEach(([m,r])=>{h+='<tr'+(m.method==='random'?' class="sel"':'')+'><td>'+m.label+'</td><td>'+m.k+'</td><td>'+pc(r.rec)+'</td><td>'+pc(r.fpr,2)+'</td><td>'+pc(r.ba)+'</td><td>'+r.flag.toLocaleString()+'</td></tr>';});
+    $('ctable').innerHTML=h+'</table>';
+    const rc=rows.filter(x=>x[1].rec!==null).map(x=>x[1].rec),lo=Math.min(...rc),hi=Math.max(...rc);
+    $('creading').textContent=clfName()+'. Highlighted rows are random subsets. On this traffic the recall of the '+rows.length+' feature sets ranges from '+pc(lo)+' to '+pc(hi)+'. In the thesis, selected subsets were not consistently better than random subsets of the same size when the day or the attack family changed.';
+    $('cstatus').textContent='Data: '+DATA.label;},30);};
+
+/* ---------- results tab ---------- */
+const KS=[5,10,15,20,30,40,50];
+function drawChart(S,el,lgEl,label){
+  const names=Object.keys(S);
+  const col={'Mutual Information':'#2447D6','Permutation importance':'#E8590C','Gini importance':'#0B7285','RFE (Random Forest)':'#862E9C'};
+  const W=900,H=330,L=54,R=20,T=14,B=44;const x=k=>L+(KS.indexOf(k))*(W-L-R)/(KS.length-1),y=v=>T+(1-Math.max(0,Math.min(1,v)))*(H-T-B);
+  let svg='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="'+label+'">';
+  [0,0.25,0.5,0.75,1].forEach(v=>{svg+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#E3DDD0"/><text x="'+(L-8)+'" y="'+(y(v)+4)+'" font-size="12" text-anchor="end" fill="#5B6478">'+v+'</text>';});
+  KS.forEach(k=>{svg+='<text x="'+x(k)+'" y="'+(H-22)+'" font-size="12" text-anchor="middle" fill="#5B6478">'+k+'</text>';});
+  svg+='<text x="'+((L+W-R)/2)+'" y="'+(H-4)+'" font-size="13" text-anchor="middle" fill="#5B6478">Subset size k</text>';
+  svg+='<text transform="rotate(-90 14 '+((T+H-B)/2)+')" x="14" y="'+((T+H-B)/2)+'" font-size="13" text-anchor="middle" fill="#5B6478">Kuncheva index</text>';
+  let lg='';
+  names.forEach(n=>{const c=col[n]||'#888';const pts=KS.filter(k=>S[n][k]!==undefined);
+    svg+='<polyline fill="none" stroke="'+c+'" stroke-width="2.5" points="'+pts.map(k=>x(k)+','+y(S[n][k])).join(' ')+'"/>';
+    pts.forEach(k=>{svg+='<circle cx="'+x(k)+'" cy="'+y(S[n][k])+'" r="4" fill="'+c+'"><title>'+n+', k='+k+': '+S[n][k]+'</title></circle>';});
+    lg+='<span><i style="background:'+c+'"></i>'+n+'</span>';});
+  $(el).innerHTML=svg+'</svg>';$(lgEl).innerHTML=lg;}
+drawChart(THESIS.stability,'chart','legend','Kuncheva index by subset size, Wednesday');
+drawChart(THESIS.stability2,'chart2','legend2','Kuncheva index by subset size, hidden-family rounds');
+const ROWORD=['Mutual Information','Permutation importance','Gini importance','RFE (Random Forest)','Random subsets (mean of 10)','Full-feature baseline (66)'];
+function pivot(rows,labIdx,kIdx,vIdx,dec){
+  const cols=KS.concat([66]);let h='<table class="ptable"><tr><th style="text-align:left">Feature set</th>'+cols.map(k=>'<th>k = '+k+'</th>').join('')+'</tr>';
+  ROWORD.forEach(lab=>{const rr=rows.filter(r=>r[labIdx]===lab);if(!rr.length)return;
+    h+='<tr'+(lab.startsWith('Random')?' class="sel"':'')+'><td class="h" style="text-align:left">'+lab+'</td>'+cols.map(k=>{const r=rr.find(x=>x[kIdx]===k);const ok=r&&typeof r[vIdx]==='number'&&isFinite(r[vIdx]);return '<td'+(ok?'':' class="c0"')+'>'+(ok?r[vIdx].toFixed(dec):'–')+'</td>';}).join('')+'</tr>';});
+  return h+'</table>';}
+const COND={wednesday_outer_test:'Wednesday test set (same day)',friday_ddos:'Friday DDoS (another day)',friday_portscan:'Friday PortScan (unseen family)',friday_morning:'Friday Morning, bot (unseen family)'};
+{const sel=$('tds');for(const k in COND){const o=document.createElement('option');o.value=k;o.textContent=COND[k];sel.appendChild(o);}
+ const draw=()=>{const v=+$('tmet').value;const rows=THESIS.eval.filter(r=>r[0]===sel.value&&r[6]===$('tcl').value);
+   $('ttable').innerHTML=pivot(rows,1,2,v,v===4?3:2);};
+ sel.onchange=$('tcl').onchange=$('tmet').onchange=draw;draw();}
+const FAM={bot:'Bot',flooding:'Flooding (DoS / DDoS)',patator:'Patator (brute force)',portscan:'PortScan',web_attack:'Web attack'};
+{const sel=$('hfam');for(const k in FAM){const o=document.createElement('option');o.value=k;o.textContent=FAM[k];sel.appendChild(o);}
+ const draw=()=>{const v=+$('hmet').value;const rows=THESIS.hidden.filter(r=>r[0]===sel.value&&r[1]===$('hcl').value);
+   $('htable').innerHTML=pivot(rows,2,3,v,v===5?3:2);};
+ sel.onchange=$('hcl').onchange=$('hmet').onchange=draw;draw();}
+
+/* ---------- live monitor ---------- */
+(function(){
+  let timer=null,i=0,P=null,c=null,bins=null,model=null,acc=0,rows=[];
+  const cv=$('ltl'),ctx=cv.getContext('2d'),NB=100;
+  function fmt(n){return n.toLocaleString();}
+  function stats(){$('lseen').textContent=fmt(c.seen);$('lalert').textContent=fmt(c.alert);$('lcaught').textContent=DATA.y?fmt(c.caught):'–';$('lmiss').textContent=DATA.y?fmt(c.missed):'–';$('lfa').textContent=DATA.y?fmt(c.fa):'–';
+    $('lmissbox').style.borderColor=(DATA.y&&c.missed>0)?'#F08C00':'';}
+  function tl(){const W=cv.width,H=cv.height;ctx.clearRect(0,0,W,H);const bw=W/NB,per=DATA.n/NB;let mx=Math.max(1,per);
+    for(let b=0;b<NB;b++){const x=b*bw+1,w=bw-2;let y=H-2;const seg=(v,col)=>{if(!v)return;const h=Math.max(2,(v/mx)*(H-6));ctx.fillStyle=col;ctx.fillRect(x,y-h,w,h);y-=h;};
+      seg(bins[b].c,'#C92A2A');seg(bins[b].m,'#F08C00');seg(bins[b].f,'#2447D6');}
+    ctx.fillStyle='#E3DDD0';ctx.fillRect(0,H-1,W,1);
+    if(i<DATA.n){ctx.fillStyle='#12203F';const x=Math.floor(i/per)*bw;ctx.fillRect(x,0,2,6);}}
+  function feed(){let h='<table><tr><th>Flow</th><th>Time</th><th>Verdict</th><th>Attack score</th>'+(DATA.y?'<th>Ground truth</th><th>Outcome</th>':'')+'</tr>';
+    rows.forEach(r=>{h+='<tr><td>#'+(r.i+1)+'</td><td>'+r.t+'</td><td class="'+(r.a?'atk':'ben')+'">'+(r.a?'ATTACK':'BENIGN')+'</td><td>'+(r.p*100).toFixed(0)+'%</td>'+(DATA.y?'<td>'+(r.y?'ATTACK':'BENIGN')+'</td><td><span class="pill '+r.k+'">'+r.s+'</span></td>':'')+'</tr>';});
+    $('lfeed').innerHTML=h+'</table>';}
+  function clock(n){const s=n*0.25;const m=Math.floor(s/60);return String(m).padStart(2,'0')+':'+(s%60).toFixed(2).padStart(5,'0');}
+  function setup(){
+    if(!DATA){$('lstat').textContent='Choose traffic on the Detect tab first.';return false;}
+    stop();const m=curModels()[curKey()];model=m;P=predictProba(m,DATA.X,DATA.n);i=0;acc=0;rows=[];
+    c={seen:0,alert:0,caught:0,missed:0,fa:0};bins=Array.from({length:NB},()=>({c:0,m:0,f:0}));
+    $('linfo').textContent='Traffic: '+DATA.label+'  ·  Detector: '+clfName()+', '+m.label;$('lstat').textContent='';stats();tl();feed();return true;}
+  function step(n){
+    for(let q=0;q<n&&i<DATA.n;q++,i++){const p=P[i],a=p>0.5,y=DATA.y?DATA.y[i]:null;c.seen++;if(a)c.alert++;const b=Math.min(NB-1,Math.floor(i*NB/DATA.n));
+      let k='n',s='normal';
+      if(y!==null){if(a&&y){c.caught++;bins[b].c++;k='c';s='caught';}else if(!a&&y){c.missed++;bins[b].m++;k='m';s='MISSED';}else if(a&&!y){c.fa++;bins[b].f++;k='f';s='false alarm';}}
+      else if(a){k='c';s='alert';}
+      rows.unshift({i,t:clock(i),a,p,y,k,s});if(rows.length>12)rows.pop();}
+    stats();tl();feed();
+    if(i>=DATA.n){stop();$('lplay').textContent='▶ Start';
+      $('lstat').innerHTML=DATA.y?('<b>Finished.</b> '+fmt(c.alert)+' alerts. Attacks caught: '+fmt(c.caught)+' of '+fmt(c.caught+c.missed)+' ('+pc(c.caught/(c.caught+c.missed||1))+'). Missed: '+fmt(c.missed)+'. False alarms: '+fmt(c.fa)+'.'):('<b>Finished.</b> '+fmt(c.alert)+' alerts in '+fmt(c.seen)+' flows.');}}
+  function stop(){if(timer){clearInterval(timer);timer=null;}$('livebadge').classList.add('hide');}
+  function run(){if(timer)return;timer=setInterval(()=>{acc+=(+$('lspeed').value)/10;const n=Math.floor(acc);acc-=n;step(n);},100);}
+  $('lplay').onclick=()=>{
+    if(timer){stop();$('lplay').textContent='▶ Resume';$('livebadge').classList.add('hide');return;}
+    if(!P||i>=DATA.n||!c){if(!setup())return;}
+    else if(model!==curModels()[curKey()]&&i===0){if(!setup())return;}
+    $('lplay').textContent='❚❚ Pause';$('livebadge').classList.remove('hide');run();};
+  $('lrestart').onclick=()=>{if(setup()){$('lplay').textContent='▶ Start';}};
+  document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='live')b.addEventListener('click',()=>{if(!timer&&(!c||i===0||!DATA||model!==curModels()[curKey()])){if(DATA)setup();}});});
+  window.__live={step:(n)=>step(n),setup,getc:()=>c};
+})();
+
+
+/* ---------- compare size list ---------- */
+{const sel=$('cks');[['all','All sizes'],...KS.map(k=>[String(k),'k = '+k])].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;sel.appendChild(o);});sel.value='20';}
+
+/* ---------- Demo: follows the results slides ---------- */
+(function(){
+  const dM=$('dmeth'),dK=$('dk');
+  METHODS.filter(m=>m[0]!=='random'&&m[0]!=='all').forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;dM.appendChild(o);});
+  KS.forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=k;dK.appendChild(o);});dK.value='5';
+  const STEPS=[{n:'1 · Stability'},{n:'2 · Same day',s:'wed'},{n:'3 · Another day',s:'ddos'},{n:'4 · Hidden attack family'},{n:'5 · Verdict'}];
+  const TL={'mutual_information':'Mutual Information','permutation_importance':'Permutation importance','gini_importance':'Gini importance','rfe_random_forest':'RFE (Random Forest)'};
+  let st=0,cache={},fam='patator';
+  const clf=()=>$('dclf').value, M=()=>clf()==='xgb'?MODELS_XGB:MODELS;
+  const keys=()=>({s:dM.value+'_'+dK.value,r:'random_'+dK.value,a:'all_66'});
+  function run(key,smp){const id=clf()+'|'+key+'|'+smp;if(cache[id])return cache[id];const d=loadSample(smp),p=predictProba(M()[key],d.X,d.n);return cache[id]=metrics(d.y,p);}
+  const mname=()=>dM.options[dM.selectedIndex].text;
+  const tag=(t,saved)=>'<span class="tag '+(saved?'saved':'live')+'">'+t+'</span>';
+  function bar(cls,lab,sub,frac,num,det){
+    return '<div class="brow"><div class="blab">'+lab+'<small>'+sub+'</small></div><div><div class="btrack"><div class="bfill '+cls+'" data-w="'+(Math.max(0,Math.min(1,frac))*100)+'" style="width:0"></div></div><div class="bsub">'+det+'</div></div><div class="bnum '+cls+'">'+num+'</div></div>';}
+  function liveBar(cls,lab,sub,r){return bar(cls,lab,sub,r.rec||0,pc(r.rec,0),r.tp.toLocaleString()+' of '+(r.tp+r.fn).toLocaleString()+' attacks found · false alarms on benign traffic: '+pc(r.fpr,2));}
+  function steps(){$('dsteps').innerHTML=STEPS.map((x,i)=>'<div class="dstep '+(i===st?'on':(i<st?'done':''))+'">'+x.n+'</div>').join('');
+    $('dback').disabled=st===0;$('dback').style.opacity=st===0?.35:1;$('dnext').textContent=st===STEPS.length-1?'↻ Restart':'Next ▶';}
+  function msg(a,b,c){const d=(a-b)*100;
+    let t=d>2?'The chosen features found '+d.toFixed(0)+' points more attacks than a random subset of the same size.':(d<-2?'A random subset of the same size found '+(-d).toFixed(0)+' points more attacks than the chosen features.':'The chosen features and a random subset of the same size found about the same share of attacks.');
+    return t+(c<a-0.02?' All 66 features found fewer.':(c>a+0.02?' All 66 features found more.':' All 66 features were about the same.'));}
+  const hid=(f,l,k)=>THESIS.hidden.find(r=>r[0]===f&&r[1]===clf()&&r[2]===l&&r[3]===k);
+  const ABL={rf:{10:[88.8,5.0],20:[84.5,2.1]},xgb:{10:[88.7,4.1],20:[85.1,2.7]}}; // outputs/lofo/analysis/web_attack_ablation_summary.csv
+  const HASF={mutual_information:[],permutation_importance:[10,15,20,30,40,50],gini_importance:[40,50],rfe_random_forest:[40,50]}; // web_attack round, consensus_subsets.json
+  const RND={rf:[52.0,4.6],xgb:[77.4,3.2]}; // outputs/lofo/analysis/web_attack_random_subsets_fwd_iat_min_summary.csv
+  function ablLine(f,m,K){if(f!=='web_attack')return '';const has=(HASF[m]||[]).includes(K),r=RND[clf()],v=ABL[clf()]&&ABL[clf()][K];
+    let t='Fwd IAT Min is '+(has?'in':'not in')+' the chosen subset. Random subsets that contain it find '+r[0].toFixed(0)+'% on average, those without it '+r[1].toFixed(1)+'%.';
+    if(m==='permutation_importance'&&v)t+=' Without it in this subset, recall falls from '+v[0].toFixed(1)+'% to '+v[1].toFixed(1)+'% (exploratory check).';
+    return '<p class="note" style="font-size:17px;margin-top:12px">'+t+'</p>';}
+  function draw(){
+    steps();const x=STEPS[st],k=keys(),K=+dK.value,lab=TL[dM.value];let h='';
+    if(st===0){const S=THESIS.stability;const vals=Object.keys(S).map(n=>[n,S[n][K]]);
+      const best=vals.slice().sort((a,b)=>b[1]-a[1])[0],worst=vals.slice().sort((a,b)=>a[1]-b[1])[0];
+      h='<h2>Does the method choose the same features every time?</h2><div class="dsub">'+tag('SAVED THESIS RESULT',true)+' Kuncheva index of the top '+K+' features across 20 training samples. 1 = identical, 0 = chance.</div>'
+        +vals.map(([n,v])=>bar(n===lab?'s':'a',n,n===lab?'selected method':' ',v,v.toFixed(2),'')).join('')
+        +'<div class="dmsg">'+best[0]+' picks nearly the same features every time ('+best[1].toFixed(2)+'). '+worst[0]+' does not ('+worst[1].toFixed(2)+'). Next: is a stable choice also a good one?</div>';}
+    else if(st===1||st===2){const a=run(k.s,x.s),b=run(k.r,x.s),c=run(k.a,x.s);
+      const t=st===1?'Same day as training':'Another day';const sub=st===1?'Wednesday test flows. The detector has seen this kind of traffic.':'Friday DDoS flows. Same network, a different day.';
+      h='<h2>'+t+'</h2><div class="dsub">'+tag('LIVE RUN',false)+' '+sub+'</div>'+liveBar('s',lab+', '+K+' features','chosen subset',a)+liveBar('r','Random '+K+' features','same size, no selection',b)+liveBar('a','All 66 features','no selection',c)+'<div class="dmsg">'+msg(a.rec,b.rec,c.rec)+'</div>';}
+    else if(st===3){const FAMS=Object.keys(FAM);
+      const a=hid(fam,lab,K),b=hid(fam,'Random subsets (mean of 10)',K),c=hid(fam,'Full-feature baseline (66)',66);
+      const f=r=>r?r[4]/100:0, det=r=>r?'average recall on the hidden family · false alarms: '+r[5].toFixed(2)+'%':'';
+      h='<h2>An attack family hidden from training</h2><div class="dsub">'+tag('SAVED THESIS RESULT',true)+' One family is left out of training and appears only in the test. Choose a family:</div><div class="fchips">'+FAMS.map(q=>'<button class="fchip'+(q===fam?' on':'')+'" data-f="'+q+'">'+FAM[q].replace(/ \(.*\)/,'')+'</button>').join('')+'</div>'
+        +bar('s',lab+', '+K+' features','chosen subset',f(a),pc(f(a),0).replace('%','%'),det(a))+bar('r','Random '+K+' features','mean of 10 random subsets',f(b),pc(f(b),0),det(b))+bar('a','All 66 features','no selection',f(c),pc(f(c),0),det(c))
+        +'<div class="dmsg">'+msg(f(a),f(b),f(c))+'</div>'+ablLine(fam,dM.value,K);}
+    else{const E=THESIS.eval.filter(r=>r[6]===clf());
+      const g=(set,l,kk)=>{const r=E.find(r=>r[0]===set&&r[1]===l&&r[2]===kk);return r?r[3]:null;};
+      let t='<table class="ptable"><tr><th style="text-align:left">Recall in the thesis (mean of 5 seeds)</th><th>'+lab+', k = '+K+'</th><th>Random, mean of 10</th><th>All 66</th></tr>';
+      Object.keys(COND).forEach(c=>{const f=v=>(typeof v==='number'&&isFinite(v))?v.toFixed(1)+'%':'–';t+='<tr><td class="h" style="text-align:left">'+COND[c]+'</td><td>'+f(g(c,lab,K))+'</td><td>'+f(g(c,'Random subsets (mean of 10)',K))+'</td><td>'+f(g(c,'Full-feature baseline (66)',66))+'</td></tr>';});
+      h='<h2>Verdict from the full experiments</h2><div class="dsub">'+tag('SAVED THESIS RESULT',true)+' The bars on the earlier steps are one model on a small sample. These tables average five seeds on the full test sets.</div>'+t+'</table><p class="note">A dash means the thesis did not run that comparison (random subsets were evaluated on the Wednesday test set and on Friday DDoS, and in the hidden-family experiment).</p><div class="dmsg">Not consistently better than random subsets once the day or the attack family changed. No single method can be recommended.</div>';}
+    $('dstage').innerHTML=h;
+    document.querySelectorAll('#dstage .fchip').forEach(e=>e.onclick=()=>{fam=e.dataset.f;draw();});
+    requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('#dstage .bfill').forEach(e=>{e.style.width=e.dataset.w+'%';})));}
+  function go(d){st=Math.max(0,Math.min(STEPS.length-1,st+d));draw();}
+  $('dnext').onclick=()=>{if(st===STEPS.length-1){st=0;draw();}else go(1);};
+  $('dback').onclick=()=>go(-1);
+  [dM,dK,$('dclf')].forEach(e=>e.onchange=draw);
+  document.addEventListener('keydown',e=>{if(!$('t-demo').classList.contains('on'))return;if(/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName))return;
+    if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();$('dnext').onclick();}else if(e.key==='ArrowLeft'){e.preventDefault();go(-1);}});
+  window.__demo={go,draw,get st(){return st;}};
+  draw();
+})();
+
+/* ---------- big screen / full screen ---------- */
+{const css=document.createElement('style');css.textContent='body.big{zoom:1.25}';document.head.appendChild(css);
+ $('bigbtn').onclick=()=>{const on=document.body.classList.toggle('big');$('bigbtn').classList.toggle('on',on);};
+ $('fsbtn').onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen();}catch(_){}};}
+
+/* ---------- tabs ---------- */
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+b.dataset.t));});
+setDs();
+</script>
+</body>
+</html>

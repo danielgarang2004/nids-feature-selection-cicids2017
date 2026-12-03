@@ -1,0 +1,701 @@
+hidden_family,measure,k,A,B,result,gap_Random Forest_pts,gap_XGBoost_pts
+flooding,recall,5,Mutual Information,Permutation importance,Permutation importance better,-0.605,-1.041
+flooding,recall,5,Mutual Information,Gini importance,Gini importance better,-19.283,-18.992
+flooding,recall,5,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-18.98,-18.701
+flooding,recall,5,Mutual Information,Full-feature baseline,Full-feature baseline better,-20.153,-6.193
+flooding,recall,5,Permutation importance,Gini importance,Gini importance better,-18.678,-17.951
+flooding,recall,5,Permutation importance,RFE (Random Forest),RFE (Random Forest) better,-18.375,-17.661
+flooding,recall,5,Permutation importance,Full-feature baseline,Full-feature baseline better,-19.548,-5.153
+flooding,recall,5,Gini importance,RFE (Random Forest),Gini importance better,0.303,0.291
+flooding,recall,5,Gini importance,Full-feature baseline,only one classifier passes,-0.87,12.799
+flooding,recall,5,RFE (Random Forest),Full-feature baseline,only one classifier passes,-1.173,12.508
+flooding,recall,10,Mutual Information,Permutation importance,Mutual Information better,22.134,35.416
+flooding,recall,10,Mutual Information,Gini importance,only one classifier passes,16.445,14.869
+flooding,recall,10,Mutual Information,RFE (Random Forest),only one classifier passes,6.024,18.75
+flooding,recall,10,Mutual Information,Full-feature baseline,Mutual Information better,3.373,31.422
+flooding,recall,10,Permutation importance,Gini importance,only one classifier passes,-5.689,-20.547
+flooding,recall,10,Permutation importance,RFE (Random Forest),RFE (Random Forest) better,-16.11,-16.667
+flooding,recall,10,Permutation importance,Full-feature baseline,Full-feature baseline better,-18.761,-3.995
+flooding,recall,10,Gini importance,RFE (Random Forest),only one classifier passes,-10.421,3.88
+flooding,recall,10,Gini importance,Full-feature baseline,classifiers disagree,-13.072,16.552
+flooding,recall,10,RFE (Random Forest),Full-feature baseline,only one classifier passes,-2.651,12.672
+flooding,recall,15,Mutual Information,Permutation importance,only one classifier passes,12.98,7.903
+flooding,recall,15,Mutual Information,Gini importance,only one classifier passes,1.632,-9.18
+flooding,recall,15,Mutual Information,RFE (Random Forest),only one classifier passes,-0.489,-10.606
+flooding,recall,15,Mutual Information,Full-feature baseline,no clear difference,-1.033,2.667
+flooding,recall,15,Permutation importance,Gini importance,Gini importance better,-11.349,-17.083
+flooding,recall,15,Permutation importance,RFE (Random Forest),RFE (Random Forest) better,-13.469,-18.509
+flooding,recall,15,Permutation importance,Full-feature baseline,Full-feature baseline better,-14.013,-5.236
+flooding,recall,15,Gini importance,RFE (Random Forest),no clear difference,-2.12,-1.426
+flooding,recall,15,Gini importance,Full-feature baseline,classifiers disagree,-2.664,11.846
+flooding,recall,15,RFE (Random Forest),Full-feature baseline,only one classifier passes,-0.544,13.273
+flooding,recall,20,Mutual Information,Permutation importance,Mutual Information better,8.718,8.112
+flooding,recall,20,Mutual Information,Gini importance,only one classifier passes,4.264,5.21
+flooding,recall,20,Mutual Information,RFE (Random Forest),only one classifier passes,4.255,2.25
+flooding,recall,20,Mutual Information,Full-feature baseline,only one classifier passes,3.761,4.923
+flooding,recall,20,Permutation importance,Gini importance,no clear difference,-4.454,-2.903
+flooding,recall,20,Permutation importance,RFE (Random Forest),no clear difference,-4.464,-5.863
+flooding,recall,20,Permutation importance,Full-feature baseline,only one classifier passes,-4.958,-3.19
+flooding,recall,20,Gini importance,RFE (Random Forest),no clear difference,-0.009,-2.96
+flooding,recall,20,Gini importance,Full-feature baseline,no clear difference,-0.504,-0.287
+flooding,recall,20,RFE (Random Forest),Full-feature baseline,no clear difference,-0.494,2.673
+flooding,recall,30,Mutual Information,Permutation importance,no clear difference,0.917,-1.435
+flooding,recall,30,Mutual Information,Gini importance,only one classifier passes,-2.019,-8.298
+flooding,recall,30,Mutual Information,RFE (Random Forest),no clear difference,0.295,-1.076
+flooding,recall,30,Mutual Information,Full-feature baseline,only one classifier passes,-0.589,-4.323
+flooding,recall,30,Permutation importance,Gini importance,only one classifier passes,-2.936,-6.863
+flooding,recall,30,Permutation importance,RFE (Random Forest),no clear difference,-0.622,0.359
+flooding,recall,30,Permutation importance,Full-feature baseline,no clear difference,-1.506,-2.888
+flooding,recall,30,Gini importance,RFE (Random Forest),Gini importance better,2.315,7.222
+flooding,recall,30,Gini importance,Full-feature baseline,no clear difference,1.431,3.975
+flooding,recall,30,RFE (Random Forest),Full-feature baseline,no clear difference,-0.884,-3.247
+flooding,recall,40,Mutual Information,Permutation importance,only one classifier passes,-1.615,0.14
+flooding,recall,40,Mutual Information,Gini importance,only one classifier passes,-0.446,-10.506
+flooding,recall,40,Mutual Information,RFE (Random Forest),no clear difference,-0.865,-4.482
+flooding,recall,40,Mutual Information,Full-feature baseline,only one classifier passes,-2.213,-2.914
+flooding,recall,40,Permutation importance,Gini importance,classifiers disagree,1.169,-10.647
+flooding,recall,40,Permutation importance,RFE (Random Forest),no clear difference,0.75,-4.623
+flooding,recall,40,Permutation importance,Full-feature baseline,no clear difference,-0.598,-3.054
+flooding,recall,40,Gini importance,RFE (Random Forest),no clear difference,-0.419,6.024
+flooding,recall,40,Gini importance,Full-feature baseline,only one classifier passes,-1.767,7.592
+flooding,recall,40,RFE (Random Forest),Full-feature baseline,no clear difference,-1.348,1.568
+flooding,recall,50,Mutual Information,Permutation importance,no clear difference,-1.19,-0.06
+flooding,recall,50,Mutual Information,Gini importance,no clear difference,-0.706,-3.056
+flooding,recall,50,Mutual Information,RFE (Random Forest),no clear difference,-0.559,-1.487
+flooding,recall,50,Mutual Information,Full-feature baseline,no clear difference,-1.609,-2.061
+flooding,recall,50,Permutation importance,Gini importance,no clear difference,0.484,-2.996
+flooding,recall,50,Permutation importance,RFE (Random Forest),no clear difference,0.631,-1.427
+flooding,recall,50,Permutation importance,Full-feature baseline,no clear difference,-0.419,-2.001
+flooding,recall,50,Gini importance,RFE (Random Forest),no clear difference,0.147,1.569
+flooding,recall,50,Gini importance,Full-feature baseline,no clear difference,-0.903,0.995
+flooding,recall,50,RFE (Random Forest),Full-feature baseline,no clear difference,-1.05,-0.574
+flooding,balanced_accuracy,5,Mutual Information,Permutation importance,Permutation importance better,-0.495,-0.695
+flooding,balanced_accuracy,5,Mutual Information,Gini importance,Gini importance better,-9.255,-9.085
+flooding,balanced_accuracy,5,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-9.116,-8.968
+flooding,balanced_accuracy,5,Mutual Information,Full-feature baseline,Full-feature baseline better,-10.322,-3.354
+flooding,balanced_accuracy,5,Permutation importance,Gini importance,Gini importance better,-8.759,-8.39
+flooding,balanced_accuracy,5,Permutation importance,RFE (Random Forest),RFE (Random Forest) better,-8.62,-8.272
+flooding,balanced_accuracy,5,Permutation importance,Full-feature baseline,Full-feature baseline better,-9.827,-2.658
+flooding,balanced_accuracy,5,Gini importance,RFE (Random Forest),Gini importance better,0.139,0.117
+flooding,balanced_accuracy,5,Gini importance,Full-feature baseline,classifiers disagree,-1.067,5.731
+flooding,balanced_accuracy,5,RFE (Random Forest),Full-feature baseline,classifiers disagree,-1.207,5.614
+flooding,balanced_accuracy,10,Mutual Information,Permutation importance,Mutual Information better,10.76,17.412
+flooding,balanced_accuracy,10,Mutual Information,Gini importance,only one classifier passes,8.342,7.52
+flooding,balanced_accuracy,10,Mutual Information,RFE (Random Forest),only one classifier passes,3.132,9.459
+flooding,balanced_accuracy,10,Mutual Information,Full-feature baseline,Mutual Information better,1.368,15.388
+flooding,balanced_accuracy,10,Permutation importance,Gini importance,only one classifier passes,-2.417,-9.892
+flooding,balanced_accuracy,10,Permutation importance,RFE (Random Forest),RFE (Random Forest) better,-7.627,-7.953
+flooding,balanced_accuracy,10,Permutation importance,Full-feature baseline,Full-feature baseline better,-9.392,-2.024
+flooding,balanced_accuracy,10,Gini importance,RFE (Random Forest),only one classifier passes,-5.21,1.939
+flooding,balanced_accuracy,10,Gini importance,Full-feature baseline,classifiers disagree,-6.974,7.868
+flooding,balanced_accuracy,10,RFE (Random Forest),Full-feature baseline,only one classifier passes,-1.764,5.929
+flooding,balanced_accuracy,15,Mutual Information,Permutation importance,only one classifier passes,6.353,3.8
+flooding,balanced_accuracy,15,Mutual Information,Gini importance,only one classifier passes,0.896,-4.39
+flooding,balanced_accuracy,15,Mutual Information,RFE (Random Forest),only one classifier passes,-0.081,-5.042
+flooding,balanced_accuracy,15,Mutual Information,Full-feature baseline,no clear difference,-0.664,1.153
+flooding,balanced_accuracy,15,Permutation importance,Gini importance,Gini importance better,-5.458,-8.189
+flooding,balanced_accuracy,15,Permutation importance,RFE (Random Forest),RFE (Random Forest) better,-6.434,-8.842
+flooding,balanced_accuracy,15,Permutation importance,Full-feature baseline,Full-feature baseline better,-7.018,-2.646
+flooding,balanced_accuracy,15,Gini importance,RFE (Random Forest),no clear difference,-0.977,-0.652
+flooding,balanced_accuracy,15,Gini importance,Full-feature baseline,classifiers disagree,-1.56,5.543
+flooding,balanced_accuracy,15,RFE (Random Forest),Full-feature baseline,only one classifier passes,-0.583,6.196
+flooding,balanced_accuracy,20,Mutual Information,Permutation importance,Mutual Information better,4.269,3.947
+flooding,balanced_accuracy,20,Mutual Information,Gini importance,only one classifier passes,2.117,2.586
+flooding,balanced_accuracy,20,Mutual Information,RFE (Random Forest),only one classifier passes,2.018,0.992
+flooding,balanced_accuracy,20,Mutual Information,Full-feature baseline,only one classifier passes,1.779,2.323
+flooding,balanced_accuracy,20,Permutation importance,Gini importance,no clear difference,-2.152,-1.362
+flooding,balanced_accuracy,20,Permutation importance,RFE (Random Forest),no clear difference,-2.251,-2.955
+flooding,balanced_accuracy,20,Permutation importance,Full-feature baseline,only one classifier passes,-2.49,-1.624
+flooding,balanced_accuracy,20,Gini importance,RFE (Random Forest),no clear difference,-0.099,-1.594
+flooding,balanced_accuracy,20,Gini importance,Full-feature baseline,no clear difference,-0.338,-0.262
+flooding,balanced_accuracy,20,RFE (Random Forest),Full-feature baseline,no clear difference,-0.239,1.331
+flooding,balanced_accuracy,30,Mutual Information,Permutation importance,only one classifier passes,0.406,-0.808
+flooding,balanced_accuracy,30,Mutual Information,Gini importance,only one classifier passes,-1.056,-4.237
+flooding,balanced_accuracy,30,Mutual Information,RFE (Random Forest),no clear difference,0.101,-0.624
+flooding,balanced_accuracy,30,Mutual Information,Full-feature baseline,only one classifier passes,-0.335,-2.252
+flooding,balanced_accuracy,30,Permutation importance,Gini importance,only one classifier passes,-1.461,-3.428
+flooding,balanced_accuracy,30,Permutation importance,RFE (Random Forest),no clear difference,-0.305,0.184
+flooding,balanced_accuracy,30,Permutation importance,Full-feature baseline,no clear difference,-0.741,-1.444
+flooding,balanced_accuracy,30,Gini importance,RFE (Random Forest),Gini importance better,1.157,3.612
+flooding,balanced_accuracy,30,Gini importance,Full-feature baseline,no clear difference,0.721,1.985
+flooding,balanced_accuracy,30,RFE (Random Forest),Full-feature baseline,no clear difference,-0.436,-1.627
+flooding,balanced_accuracy,40,Mutual Information,Permutation importance,only one classifier passes,-0.821,0.068
+flooding,balanced_accuracy,40,Mutual Information,Gini importance,only one classifier passes,-0.227,-5.255
+flooding,balanced_accuracy,40,Mutual Information,RFE (Random Forest),no clear difference,-0.434,-2.243
+flooding,balanced_accuracy,40,Mutual Information,Full-feature baseline,only one classifier passes,-1.107,-1.459
+flooding,balanced_accuracy,40,Permutation importance,Gini importance,classifiers disagree,0.594,-5.323
+flooding,balanced_accuracy,40,Permutation importance,RFE (Random Forest),no clear difference,0.387,-2.311
+flooding,balanced_accuracy,40,Permutation importance,Full-feature baseline,no clear difference,-0.286,-1.527
+flooding,balanced_accuracy,40,Gini importance,RFE (Random Forest),no clear difference,-0.207,3.012
+flooding,balanced_accuracy,40,Gini importance,Full-feature baseline,only one classifier passes,-0.88,3.796
+flooding,balanced_accuracy,40,RFE (Random Forest),Full-feature baseline,no clear difference,-0.673,0.784
+flooding,balanced_accuracy,50,Mutual Information,Permutation importance,no clear difference,-0.61,-0.029
+flooding,balanced_accuracy,50,Mutual Information,Gini importance,no clear difference,-0.354,-1.527
+flooding,balanced_accuracy,50,Mutual Information,RFE (Random Forest),no clear difference,-0.281,-0.743
+flooding,balanced_accuracy,50,Mutual Information,Full-feature baseline,no clear difference,-0.807,-1.03
+flooding,balanced_accuracy,50,Permutation importance,Gini importance,no clear difference,0.256,-1.498
+flooding,balanced_accuracy,50,Permutation importance,RFE (Random Forest),no clear difference,0.329,-0.714
+flooding,balanced_accuracy,50,Permutation importance,Full-feature baseline,no clear difference,-0.198,-1.001
+flooding,balanced_accuracy,50,Gini importance,RFE (Random Forest),no clear difference,0.073,0.784
+flooding,balanced_accuracy,50,Gini importance,Full-feature baseline,no clear difference,-0.454,0.497
+flooding,balanced_accuracy,50,RFE (Random Forest),Full-feature baseline,no clear difference,-0.526,-0.288
+portscan,recall,5,Mutual Information,Permutation importance,Permutation importance better,-0.512,-0.757
+portscan,recall,5,Mutual Information,Gini importance,only one classifier passes,-0.008,-0.039
+portscan,recall,5,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.958,-0.924
+portscan,recall,5,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.184,-0.731
+portscan,recall,5,Permutation importance,Gini importance,Permutation importance better,0.504,0.719
+portscan,recall,5,Permutation importance,RFE (Random Forest),only one classifier passes,-0.446,-0.167
+portscan,recall,5,Permutation importance,Full-feature baseline,only one classifier passes,0.328,0.026
+portscan,recall,5,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-0.95,-0.886
+portscan,recall,5,Gini importance,Full-feature baseline,Full-feature baseline better,-0.176,-0.692
+portscan,recall,5,RFE (Random Forest),Full-feature baseline,only one classifier passes,0.774,0.193
+portscan,recall,10,Mutual Information,Permutation importance,Permutation importance better,-0.301,-0.624
+portscan,recall,10,Mutual Information,Gini importance,Gini importance better,-0.34,-0.521
+portscan,recall,10,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.249,-0.666
+portscan,recall,10,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.184,-0.73
+portscan,recall,10,Permutation importance,Gini importance,no clear difference,-0.039,0.102
+portscan,recall,10,Permutation importance,RFE (Random Forest),no clear difference,0.052,-0.042
+portscan,recall,10,Permutation importance,Full-feature baseline,no clear difference,0.117,-0.106
+portscan,recall,10,Gini importance,RFE (Random Forest),classifiers disagree,0.091,-0.144
+portscan,recall,10,Gini importance,Full-feature baseline,classifiers disagree,0.156,-0.208
+portscan,recall,10,RFE (Random Forest),Full-feature baseline,no clear difference,0.065,-0.064
+portscan,recall,15,Mutual Information,Permutation importance,classifiers disagree,0.225,-0.228
+portscan,recall,15,Mutual Information,Gini importance,only one classifier passes,0.318,0.046
+portscan,recall,15,Mutual Information,RFE (Random Forest),classifiers disagree,0.296,-0.223
+portscan,recall,15,Mutual Information,Full-feature baseline,only one classifier passes,0.389,-0.089
+portscan,recall,15,Permutation importance,Gini importance,only one classifier passes,0.093,0.274
+portscan,recall,15,Permutation importance,RFE (Random Forest),no clear difference,0.071,0.005
+portscan,recall,15,Permutation importance,Full-feature baseline,only one classifier passes,0.165,0.139
+portscan,recall,15,Gini importance,RFE (Random Forest),only one classifier passes,-0.022,-0.269
+portscan,recall,15,Gini importance,Full-feature baseline,no clear difference,0.072,-0.135
+portscan,recall,15,RFE (Random Forest),Full-feature baseline,no clear difference,0.094,0.134
+portscan,recall,20,Mutual Information,Permutation importance,Permutation importance better,-0.123,-0.261
+portscan,recall,20,Mutual Information,Gini importance,classifiers disagree,0.263,-0.24
+portscan,recall,20,Mutual Information,RFE (Random Forest),classifiers disagree,0.299,-0.243
+portscan,recall,20,Mutual Information,Full-feature baseline,only one classifier passes,0.263,-0.122
+portscan,recall,20,Permutation importance,Gini importance,only one classifier passes,0.386,0.021
+portscan,recall,20,Permutation importance,RFE (Random Forest),only one classifier passes,0.423,0.018
+portscan,recall,20,Permutation importance,Full-feature baseline,only one classifier passes,0.386,0.139
+portscan,recall,20,Gini importance,RFE (Random Forest),no clear difference,0.036,-0.003
+portscan,recall,20,Gini importance,Full-feature baseline,no clear difference,-0.0,0.118
+portscan,recall,20,RFE (Random Forest),Full-feature baseline,no clear difference,-0.037,0.121
+portscan,recall,30,Mutual Information,Permutation importance,only one classifier passes,-0.175,-0.121
+portscan,recall,30,Mutual Information,Gini importance,no clear difference,-0.006,-0.133
+portscan,recall,30,Mutual Information,RFE (Random Forest),no clear difference,-0.05,-0.101
+portscan,recall,30,Mutual Information,Full-feature baseline,only one classifier passes,-0.102,-0.008
+portscan,recall,30,Permutation importance,Gini importance,only one classifier passes,0.169,-0.012
+portscan,recall,30,Permutation importance,RFE (Random Forest),only one classifier passes,0.124,0.02
+portscan,recall,30,Permutation importance,Full-feature baseline,no clear difference,0.073,0.113
+portscan,recall,30,Gini importance,RFE (Random Forest),no clear difference,-0.044,0.032
+portscan,recall,30,Gini importance,Full-feature baseline,no clear difference,-0.096,0.125
+portscan,recall,30,RFE (Random Forest),Full-feature baseline,no clear difference,-0.051,0.093
+portscan,recall,40,Mutual Information,Permutation importance,only one classifier passes,-0.152,-0.236
+portscan,recall,40,Mutual Information,Gini importance,no clear difference,0.021,-0.168
+portscan,recall,40,Mutual Information,RFE (Random Forest),no clear difference,0.014,-0.05
+portscan,recall,40,Mutual Information,Full-feature baseline,no clear difference,-0.058,-0.149
+portscan,recall,40,Permutation importance,Gini importance,no clear difference,0.173,0.067
+portscan,recall,40,Permutation importance,RFE (Random Forest),no clear difference,0.166,0.186
+portscan,recall,40,Permutation importance,Full-feature baseline,no clear difference,0.094,0.087
+portscan,recall,40,Gini importance,RFE (Random Forest),no clear difference,-0.007,0.119
+portscan,recall,40,Gini importance,Full-feature baseline,no clear difference,-0.079,0.02
+portscan,recall,40,RFE (Random Forest),Full-feature baseline,no clear difference,-0.072,-0.099
+portscan,recall,50,Mutual Information,Permutation importance,no clear difference,-0.063,-0.128
+portscan,recall,50,Mutual Information,Gini importance,no clear difference,0.04,0.098
+portscan,recall,50,Mutual Information,RFE (Random Forest),no clear difference,-0.004,0.039
+portscan,recall,50,Mutual Information,Full-feature baseline,no clear difference,-0.036,-0.018
+portscan,recall,50,Permutation importance,Gini importance,only one classifier passes,0.102,0.227
+portscan,recall,50,Permutation importance,RFE (Random Forest),no clear difference,0.058,0.167
+portscan,recall,50,Permutation importance,Full-feature baseline,no clear difference,0.026,0.11
+portscan,recall,50,Gini importance,RFE (Random Forest),no clear difference,-0.044,-0.06
+portscan,recall,50,Gini importance,Full-feature baseline,no clear difference,-0.076,-0.117
+portscan,recall,50,RFE (Random Forest),Full-feature baseline,no clear difference,-0.032,-0.057
+portscan,balanced_accuracy,5,Mutual Information,Permutation importance,Permutation importance better,-0.398,-0.485
+portscan,balanced_accuracy,5,Mutual Information,Gini importance,Mutual Information better,1.845,1.825
+portscan,balanced_accuracy,5,Mutual Information,RFE (Random Forest),only one classifier passes,-0.068,0.088
+portscan,balanced_accuracy,5,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.283,-0.597
+portscan,balanced_accuracy,5,Permutation importance,Gini importance,Permutation importance better,2.243,2.309
+portscan,balanced_accuracy,5,Permutation importance,RFE (Random Forest),Permutation importance better,0.33,0.572
+portscan,balanced_accuracy,5,Permutation importance,Full-feature baseline,classifiers disagree,0.115,-0.112
+portscan,balanced_accuracy,5,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-1.913,-1.737
+portscan,balanced_accuracy,5,Gini importance,Full-feature baseline,Full-feature baseline better,-2.128,-2.421
+portscan,balanced_accuracy,5,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.215,-0.684
+portscan,balanced_accuracy,10,Mutual Information,Permutation importance,Permutation importance better,-0.326,-0.47
+portscan,balanced_accuracy,10,Mutual Information,Gini importance,Mutual Information better,0.247,0.292
+portscan,balanced_accuracy,10,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.133,-0.224
+portscan,balanced_accuracy,10,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.254,-0.542
+portscan,balanced_accuracy,10,Permutation importance,Gini importance,Permutation importance better,0.572,0.762
+portscan,balanced_accuracy,10,Permutation importance,RFE (Random Forest),Permutation importance better,0.193,0.246
+portscan,balanced_accuracy,10,Permutation importance,Full-feature baseline,no clear difference,0.072,-0.072
+portscan,balanced_accuracy,10,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-0.379,-0.516
+portscan,balanced_accuracy,10,Gini importance,Full-feature baseline,Full-feature baseline better,-0.501,-0.835
+portscan,balanced_accuracy,10,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.121,-0.318
+portscan,balanced_accuracy,15,Mutual Information,Permutation importance,only one classifier passes,0.013,-0.362
+portscan,balanced_accuracy,15,Mutual Information,Gini importance,only one classifier passes,0.154,0.009
+portscan,balanced_accuracy,15,Mutual Information,RFE (Random Forest),classifiers disagree,0.223,-0.193
+portscan,balanced_accuracy,15,Mutual Information,Full-feature baseline,classifiers disagree,0.111,-0.297
+portscan,balanced_accuracy,15,Permutation importance,Gini importance,Permutation importance better,0.141,0.371
+portscan,balanced_accuracy,15,Permutation importance,RFE (Random Forest),Permutation importance better,0.21,0.169
+portscan,balanced_accuracy,15,Permutation importance,Full-feature baseline,only one classifier passes,0.098,0.065
+portscan,balanced_accuracy,15,Gini importance,RFE (Random Forest),only one classifier passes,0.069,-0.202
+portscan,balanced_accuracy,15,Gini importance,Full-feature baseline,only one classifier passes,-0.043,-0.306
+portscan,balanced_accuracy,15,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.112,-0.104
+portscan,balanced_accuracy,20,Mutual Information,Permutation importance,Permutation importance better,-0.11,-0.237
+portscan,balanced_accuracy,20,Mutual Information,Gini importance,classifiers disagree,0.133,-0.117
+portscan,balanced_accuracy,20,Mutual Information,RFE (Random Forest),classifiers disagree,0.112,-0.217
+portscan,balanced_accuracy,20,Mutual Information,Full-feature baseline,classifiers disagree,0.097,-0.171
+portscan,balanced_accuracy,20,Permutation importance,Gini importance,Permutation importance better,0.243,0.121
+portscan,balanced_accuracy,20,Permutation importance,RFE (Random Forest),only one classifier passes,0.222,0.02
+portscan,balanced_accuracy,20,Permutation importance,Full-feature baseline,only one classifier passes,0.207,0.066
+portscan,balanced_accuracy,20,Gini importance,RFE (Random Forest),only one classifier passes,-0.021,-0.101
+portscan,balanced_accuracy,20,Gini importance,Full-feature baseline,no clear difference,-0.036,-0.055
+portscan,balanced_accuracy,20,RFE (Random Forest),Full-feature baseline,no clear difference,-0.015,0.046
+portscan,balanced_accuracy,30,Mutual Information,Permutation importance,Permutation importance better,-0.106,-0.128
+portscan,balanced_accuracy,30,Mutual Information,Gini importance,Gini importance better,-0.022,-0.134
+portscan,balanced_accuracy,30,Mutual Information,RFE (Random Forest),only one classifier passes,-0.036,-0.112
+portscan,balanced_accuracy,30,Mutual Information,Full-feature baseline,only one classifier passes,-0.059,-0.075
+portscan,balanced_accuracy,30,Permutation importance,Gini importance,only one classifier passes,0.084,-0.005
+portscan,balanced_accuracy,30,Permutation importance,RFE (Random Forest),only one classifier passes,0.07,0.016
+portscan,balanced_accuracy,30,Permutation importance,Full-feature baseline,no clear difference,0.047,0.053
+portscan,balanced_accuracy,30,Gini importance,RFE (Random Forest),no clear difference,-0.015,0.021
+portscan,balanced_accuracy,30,Gini importance,Full-feature baseline,no clear difference,-0.037,0.058
+portscan,balanced_accuracy,30,RFE (Random Forest),Full-feature baseline,no clear difference,-0.023,0.037
+portscan,balanced_accuracy,40,Mutual Information,Permutation importance,Permutation importance better,-0.106,-0.186
+portscan,balanced_accuracy,40,Mutual Information,Gini importance,only one classifier passes,-0.005,-0.148
+portscan,balanced_accuracy,40,Mutual Information,RFE (Random Forest),no clear difference,-0.008,-0.09
+portscan,balanced_accuracy,40,Mutual Information,Full-feature baseline,only one classifier passes,-0.045,-0.142
+portscan,balanced_accuracy,40,Permutation importance,Gini importance,only one classifier passes,0.102,0.039
+portscan,balanced_accuracy,40,Permutation importance,RFE (Random Forest),only one classifier passes,0.098,0.096
+portscan,balanced_accuracy,40,Permutation importance,Full-feature baseline,no clear difference,0.061,0.044
+portscan,balanced_accuracy,40,Gini importance,RFE (Random Forest),no clear difference,-0.004,0.057
+portscan,balanced_accuracy,40,Gini importance,Full-feature baseline,no clear difference,-0.041,0.006
+portscan,balanced_accuracy,40,RFE (Random Forest),Full-feature baseline,no clear difference,-0.037,-0.052
+portscan,balanced_accuracy,50,Mutual Information,Permutation importance,only one classifier passes,-0.059,-0.131
+portscan,balanced_accuracy,50,Mutual Information,Gini importance,no clear difference,0.006,-0.013
+portscan,balanced_accuracy,50,Mutual Information,RFE (Random Forest),no clear difference,-0.016,-0.041
+portscan,balanced_accuracy,50,Mutual Information,Full-feature baseline,no clear difference,-0.036,-0.076
+portscan,balanced_accuracy,50,Permutation importance,Gini importance,only one classifier passes,0.065,0.118
+portscan,balanced_accuracy,50,Permutation importance,RFE (Random Forest),no clear difference,0.043,0.09
+portscan,balanced_accuracy,50,Permutation importance,Full-feature baseline,no clear difference,0.023,0.055
+portscan,balanced_accuracy,50,Gini importance,RFE (Random Forest),no clear difference,-0.022,-0.028
+portscan,balanced_accuracy,50,Gini importance,Full-feature baseline,no clear difference,-0.042,-0.063
+portscan,balanced_accuracy,50,RFE (Random Forest),Full-feature baseline,no clear difference,-0.021,-0.035
+bot,recall,5,Mutual Information,Permutation importance,no clear difference,0.0,0.0
+bot,recall,5,Mutual Information,Gini importance,no clear difference,0.0,0.0
+bot,recall,5,Mutual Information,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,5,Mutual Information,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,5,Permutation importance,Gini importance,no clear difference,0.0,0.0
+bot,recall,5,Permutation importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,5,Permutation importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,5,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,5,Gini importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,5,RFE (Random Forest),Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,10,Mutual Information,Permutation importance,no clear difference,0.0,0.0
+bot,recall,10,Mutual Information,Gini importance,no clear difference,0.0,0.0
+bot,recall,10,Mutual Information,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,10,Mutual Information,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,10,Permutation importance,Gini importance,no clear difference,0.0,0.0
+bot,recall,10,Permutation importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,10,Permutation importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,10,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,10,Gini importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,10,RFE (Random Forest),Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,15,Mutual Information,Permutation importance,no clear difference,0.0,0.0
+bot,recall,15,Mutual Information,Gini importance,no clear difference,0.0,0.0
+bot,recall,15,Mutual Information,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,15,Mutual Information,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,15,Permutation importance,Gini importance,no clear difference,0.0,0.0
+bot,recall,15,Permutation importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,15,Permutation importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,15,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,15,Gini importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,15,RFE (Random Forest),Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,20,Mutual Information,Permutation importance,no clear difference,0.0,0.0
+bot,recall,20,Mutual Information,Gini importance,no clear difference,0.0,0.0
+bot,recall,20,Mutual Information,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,20,Mutual Information,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,20,Permutation importance,Gini importance,no clear difference,0.0,0.0
+bot,recall,20,Permutation importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,20,Permutation importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,20,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,20,Gini importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,20,RFE (Random Forest),Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,30,Mutual Information,Permutation importance,no clear difference,0.0,0.0
+bot,recall,30,Mutual Information,Gini importance,no clear difference,0.0,0.0
+bot,recall,30,Mutual Information,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,30,Mutual Information,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,30,Permutation importance,Gini importance,no clear difference,0.0,0.0
+bot,recall,30,Permutation importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,30,Permutation importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,30,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,30,Gini importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,30,RFE (Random Forest),Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,40,Mutual Information,Permutation importance,no clear difference,0.0,0.0
+bot,recall,40,Mutual Information,Gini importance,no clear difference,0.0,0.0
+bot,recall,40,Mutual Information,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,40,Mutual Information,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,40,Permutation importance,Gini importance,no clear difference,0.0,0.0
+bot,recall,40,Permutation importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,40,Permutation importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,40,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,40,Gini importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,40,RFE (Random Forest),Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,50,Mutual Information,Permutation importance,no clear difference,0.0,0.0
+bot,recall,50,Mutual Information,Gini importance,no clear difference,0.0,0.0
+bot,recall,50,Mutual Information,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,50,Mutual Information,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,50,Permutation importance,Gini importance,no clear difference,0.0,0.0
+bot,recall,50,Permutation importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,50,Permutation importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,50,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+bot,recall,50,Gini importance,Full-feature baseline,no clear difference,0.0,0.0
+bot,recall,50,RFE (Random Forest),Full-feature baseline,no clear difference,0.0,0.0
+bot,balanced_accuracy,5,Mutual Information,Permutation importance,Permutation importance better,-0.111,-0.115
+bot,balanced_accuracy,5,Mutual Information,Gini importance,Mutual Information better,1.906,1.973
+bot,balanced_accuracy,5,Mutual Information,RFE (Random Forest),Mutual Information better,0.228,0.302
+bot,balanced_accuracy,5,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.189,-0.221
+bot,balanced_accuracy,5,Permutation importance,Gini importance,Permutation importance better,2.017,2.089
+bot,balanced_accuracy,5,Permutation importance,RFE (Random Forest),Permutation importance better,0.339,0.417
+bot,balanced_accuracy,5,Permutation importance,Full-feature baseline,Full-feature baseline better,-0.079,-0.106
+bot,balanced_accuracy,5,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-1.678,-1.671
+bot,balanced_accuracy,5,Gini importance,Full-feature baseline,Full-feature baseline better,-2.095,-2.195
+bot,balanced_accuracy,5,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.417,-0.523
+bot,balanced_accuracy,10,Mutual Information,Permutation importance,Permutation importance better,-0.18,-0.173
+bot,balanced_accuracy,10,Mutual Information,Gini importance,classifiers disagree,-0.017,0.026
+bot,balanced_accuracy,10,Mutual Information,RFE (Random Forest),classifiers disagree,-0.017,0.023
+bot,balanced_accuracy,10,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.207,-0.224
+bot,balanced_accuracy,10,Permutation importance,Gini importance,Permutation importance better,0.163,0.199
+bot,balanced_accuracy,10,Permutation importance,RFE (Random Forest),Permutation importance better,0.163,0.197
+bot,balanced_accuracy,10,Permutation importance,Full-feature baseline,Full-feature baseline better,-0.026,-0.051
+bot,balanced_accuracy,10,Gini importance,RFE (Random Forest),only one classifier passes,-0.0,-0.002
+bot,balanced_accuracy,10,Gini importance,Full-feature baseline,Full-feature baseline better,-0.19,-0.25
+bot,balanced_accuracy,10,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.189,-0.248
+bot,balanced_accuracy,15,Mutual Information,Permutation importance,Permutation importance better,-0.186,-0.218
+bot,balanced_accuracy,15,Mutual Information,Gini importance,no clear difference,-0.001,-0.0
+bot,balanced_accuracy,15,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.038,-0.048
+bot,balanced_accuracy,15,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.189,-0.247
+bot,balanced_accuracy,15,Permutation importance,Gini importance,Permutation importance better,0.185,0.218
+bot,balanced_accuracy,15,Permutation importance,RFE (Random Forest),Permutation importance better,0.148,0.17
+bot,balanced_accuracy,15,Permutation importance,Full-feature baseline,Full-feature baseline better,-0.004,-0.029
+bot,balanced_accuracy,15,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-0.038,-0.048
+bot,balanced_accuracy,15,Gini importance,Full-feature baseline,Full-feature baseline better,-0.189,-0.247
+bot,balanced_accuracy,15,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.151,-0.199
+bot,balanced_accuracy,20,Mutual Information,Permutation importance,Permutation importance better,-0.095,-0.119
+bot,balanced_accuracy,20,Mutual Information,Gini importance,Mutual Information better,0.055,0.054
+bot,balanced_accuracy,20,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.085,-0.112
+bot,balanced_accuracy,20,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.097,-0.147
+bot,balanced_accuracy,20,Permutation importance,Gini importance,Permutation importance better,0.149,0.173
+bot,balanced_accuracy,20,Permutation importance,RFE (Random Forest),Permutation importance better,0.01,0.008
+bot,balanced_accuracy,20,Permutation importance,Full-feature baseline,only one classifier passes,-0.002,-0.027
+bot,balanced_accuracy,20,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-0.139,-0.165
+bot,balanced_accuracy,20,Gini importance,Full-feature baseline,Full-feature baseline better,-0.151,-0.2
+bot,balanced_accuracy,20,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.012,-0.035
+bot,balanced_accuracy,30,Mutual Information,Permutation importance,Permutation importance better,-0.038,-0.077
+bot,balanced_accuracy,30,Mutual Information,Gini importance,Gini importance better,-0.013,-0.058
+bot,balanced_accuracy,30,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.027,-0.074
+bot,balanced_accuracy,30,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.021,-0.085
+bot,balanced_accuracy,30,Permutation importance,Gini importance,Permutation importance better,0.025,0.019
+bot,balanced_accuracy,30,Permutation importance,RFE (Random Forest),Permutation importance better,0.011,0.003
+bot,balanced_accuracy,30,Permutation importance,Full-feature baseline,classifiers disagree,0.018,-0.007
+bot,balanced_accuracy,30,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-0.014,-0.016
+bot,balanced_accuracy,30,Gini importance,Full-feature baseline,Full-feature baseline better,-0.008,-0.027
+bot,balanced_accuracy,30,RFE (Random Forest),Full-feature baseline,classifiers disagree,0.007,-0.011
+bot,balanced_accuracy,40,Mutual Information,Permutation importance,Permutation importance better,-0.033,-0.063
+bot,balanced_accuracy,40,Mutual Information,Gini importance,Gini importance better,-0.026,-0.07
+bot,balanced_accuracy,40,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.024,-0.071
+bot,balanced_accuracy,40,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.016,-0.07
+bot,balanced_accuracy,40,Permutation importance,Gini importance,classifiers disagree,0.007,-0.007
+bot,balanced_accuracy,40,Permutation importance,RFE (Random Forest),classifiers disagree,0.01,-0.007
+bot,balanced_accuracy,40,Permutation importance,Full-feature baseline,classifiers disagree,0.017,-0.007
+bot,balanced_accuracy,40,Gini importance,RFE (Random Forest),no clear difference,0.002,-0.001
+bot,balanced_accuracy,40,Gini importance,Full-feature baseline,only one classifier passes,0.009,-0.001
+bot,balanced_accuracy,40,RFE (Random Forest),Full-feature baseline,only one classifier passes,0.007,0.0
+bot,balanced_accuracy,50,Mutual Information,Permutation importance,Permutation importance better,-0.029,-0.018
+bot,balanced_accuracy,50,Mutual Information,Gini importance,Gini importance better,-0.015,-0.02
+bot,balanced_accuracy,50,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.015,-0.02
+bot,balanced_accuracy,50,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.012,-0.021
+bot,balanced_accuracy,50,Permutation importance,Gini importance,classifiers disagree,0.014,-0.002
+bot,balanced_accuracy,50,Permutation importance,RFE (Random Forest),classifiers disagree,0.014,-0.003
+bot,balanced_accuracy,50,Permutation importance,Full-feature baseline,classifiers disagree,0.017,-0.003
+bot,balanced_accuracy,50,Gini importance,RFE (Random Forest),no clear difference,0.0,-0.001
+bot,balanced_accuracy,50,Gini importance,Full-feature baseline,only one classifier passes,0.003,-0.001
+bot,balanced_accuracy,50,RFE (Random Forest),Full-feature baseline,only one classifier passes,0.003,-0.0
+patator,recall,5,Mutual Information,Permutation importance,Mutual Information better,18.38,19.344
+patator,recall,5,Mutual Information,Gini importance,Mutual Information better,20.186,20.173
+patator,recall,5,Mutual Information,RFE (Random Forest),Mutual Information better,20.177,20.234
+patator,recall,5,Mutual Information,Full-feature baseline,Mutual Information better,20.098,20.037
+patator,recall,5,Permutation importance,Gini importance,only one classifier passes,1.805,0.828
+patator,recall,5,Permutation importance,RFE (Random Forest),only one classifier passes,1.797,0.89
+patator,recall,5,Permutation importance,Full-feature baseline,only one classifier passes,1.718,0.693
+patator,recall,5,Gini importance,RFE (Random Forest),no clear difference,-0.009,0.061
+patator,recall,5,Gini importance,Full-feature baseline,only one classifier passes,-0.087,-0.136
+patator,recall,5,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.079,-0.197
+patator,recall,10,Mutual Information,Permutation importance,only one classifier passes,-0.074,-0.17
+patator,recall,10,Mutual Information,Gini importance,no clear difference,0.011,0.011
+patator,recall,10,Mutual Information,RFE (Random Forest),no clear difference,0.011,0.011
+patator,recall,10,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.077,-0.192
+patator,recall,10,Permutation importance,Gini importance,Permutation importance better,0.085,0.181
+patator,recall,10,Permutation importance,RFE (Random Forest),Permutation importance better,0.085,0.181
+patator,recall,10,Permutation importance,Full-feature baseline,no clear difference,-0.002,-0.022
+patator,recall,10,Gini importance,RFE (Random Forest),no clear difference,0.0,0.0
+patator,recall,10,Gini importance,Full-feature baseline,Full-feature baseline better,-0.087,-0.203
+patator,recall,10,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.087,-0.203
+patator,recall,15,Mutual Information,Permutation importance,classifiers disagree,0.249,-0.146
+patator,recall,15,Mutual Information,Gini importance,only one classifier passes,0.262,0.009
+patator,recall,15,Mutual Information,RFE (Random Forest),only one classifier passes,0.262,0.0
+patator,recall,15,Mutual Information,Full-feature baseline,only one classifier passes,0.175,-0.19
+patator,recall,15,Permutation importance,Gini importance,only one classifier passes,0.013,0.155
+patator,recall,15,Permutation importance,RFE (Random Forest),only one classifier passes,0.013,0.146
+patator,recall,15,Permutation importance,Full-feature baseline,only one classifier passes,-0.074,-0.044
+patator,recall,15,Gini importance,RFE (Random Forest),no clear difference,0.0,-0.009
+patator,recall,15,Gini importance,Full-feature baseline,Full-feature baseline better,-0.087,-0.199
+patator,recall,15,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.087,-0.19
+patator,recall,20,Mutual Information,Permutation importance,only one classifier passes,-0.033,-0.083
+patator,recall,20,Mutual Information,Gini importance,only one classifier passes,-4.177,0.096
+patator,recall,20,Mutual Information,RFE (Random Forest),Mutual Information better,0.015,0.085
+patator,recall,20,Mutual Information,Full-feature baseline,only one classifier passes,-0.072,-0.101
+patator,recall,20,Permutation importance,Gini importance,only one classifier passes,-4.144,0.179
+patator,recall,20,Permutation importance,RFE (Random Forest),only one classifier passes,0.048,0.168
+patator,recall,20,Permutation importance,Full-feature baseline,no clear difference,-0.039,-0.017
+patator,recall,20,Gini importance,RFE (Random Forest),no clear difference,4.192,-0.011
+patator,recall,20,Gini importance,Full-feature baseline,only one classifier passes,4.105,-0.197
+patator,recall,20,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.087,-0.186
+patator,recall,30,Mutual Information,Permutation importance,only one classifier passes,0.085,-0.024
+patator,recall,30,Mutual Information,Gini importance,Mutual Information better,0.068,0.192
+patator,recall,30,Mutual Information,RFE (Random Forest),only one classifier passes,0.052,0.002
+patator,recall,30,Mutual Information,Full-feature baseline,only one classifier passes,0.002,-0.028
+patator,recall,30,Permutation importance,Gini importance,classifiers disagree,-0.017,0.216
+patator,recall,30,Permutation importance,RFE (Random Forest),no clear difference,-0.033,0.026
+patator,recall,30,Permutation importance,Full-feature baseline,only one classifier passes,-0.083,-0.004
+patator,recall,30,Gini importance,RFE (Random Forest),only one classifier passes,-0.015,-0.19
+patator,recall,30,Gini importance,Full-feature baseline,only one classifier passes,-0.066,-0.221
+patator,recall,30,RFE (Random Forest),Full-feature baseline,only one classifier passes,-0.05,-0.031
+patator,recall,40,Mutual Information,Permutation importance,only one classifier passes,0.05,-0.015
+patator,recall,40,Mutual Information,Gini importance,only one classifier passes,-0.061,-0.017
+patator,recall,40,Mutual Information,RFE (Random Forest),no clear difference,-0.035,-0.02
+patator,recall,40,Mutual Information,Full-feature baseline,only one classifier passes,-0.028,-0.039
+patator,recall,40,Permutation importance,Gini importance,only one classifier passes,-0.111,-0.002
+patator,recall,40,Permutation importance,RFE (Random Forest),no clear difference,-0.085,-0.004
+patator,recall,40,Permutation importance,Full-feature baseline,Full-feature baseline better,-0.079,-0.024
+patator,recall,40,Gini importance,RFE (Random Forest),no clear difference,0.026,-0.002
+patator,recall,40,Gini importance,Full-feature baseline,no clear difference,0.033,-0.022
+patator,recall,40,RFE (Random Forest),Full-feature baseline,no clear difference,0.007,-0.02
+patator,recall,50,Mutual Information,Permutation importance,classifiers disagree,0.074,-0.066
+patator,recall,50,Mutual Information,Gini importance,only one classifier passes,-0.057,-0.063
+patator,recall,50,Mutual Information,RFE (Random Forest),only one classifier passes,-0.031,-0.077
+patator,recall,50,Mutual Information,Full-feature baseline,only one classifier passes,-0.007,-0.087
+patator,recall,50,Permutation importance,Gini importance,only one classifier passes,-0.131,0.002
+patator,recall,50,Permutation importance,RFE (Random Forest),only one classifier passes,-0.105,-0.011
+patator,recall,50,Permutation importance,Full-feature baseline,only one classifier passes,-0.081,-0.022
+patator,recall,50,Gini importance,RFE (Random Forest),no clear difference,0.026,-0.013
+patator,recall,50,Gini importance,Full-feature baseline,no clear difference,0.05,-0.024
+patator,recall,50,RFE (Random Forest),Full-feature baseline,no clear difference,0.024,-0.011
+patator,balanced_accuracy,5,Mutual Information,Permutation importance,Mutual Information better,9.072,9.631
+patator,balanced_accuracy,5,Mutual Information,Gini importance,Mutual Information better,10.116,10.115
+patator,balanced_accuracy,5,Mutual Information,RFE (Random Forest),Mutual Information better,10.108,10.211
+patator,balanced_accuracy,5,Mutual Information,Full-feature baseline,Mutual Information better,9.863,9.807
+patator,balanced_accuracy,5,Permutation importance,Gini importance,only one classifier passes,1.044,0.485
+patator,balanced_accuracy,5,Permutation importance,RFE (Random Forest),only one classifier passes,1.037,0.58
+patator,balanced_accuracy,5,Permutation importance,Full-feature baseline,only one classifier passes,0.791,0.176
+patator,balanced_accuracy,5,Gini importance,RFE (Random Forest),only one classifier passes,-0.008,0.096
+patator,balanced_accuracy,5,Gini importance,Full-feature baseline,Full-feature baseline better,-0.254,-0.308
+patator,balanced_accuracy,5,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.246,-0.404
+patator,balanced_accuracy,10,Mutual Information,Permutation importance,Permutation importance better,-0.227,-0.245
+patator,balanced_accuracy,10,Mutual Information,Gini importance,Mutual Information better,0.014,0.099
+patator,balanced_accuracy,10,Mutual Information,RFE (Random Forest),Mutual Information better,0.017,0.1
+patator,balanced_accuracy,10,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.222,-0.296
+patator,balanced_accuracy,10,Permutation importance,Gini importance,Permutation importance better,0.242,0.344
+patator,balanced_accuracy,10,Permutation importance,RFE (Random Forest),Permutation importance better,0.244,0.346
+patator,balanced_accuracy,10,Permutation importance,Full-feature baseline,only one classifier passes,0.005,-0.051
+patator,balanced_accuracy,10,Gini importance,RFE (Random Forest),only one classifier passes,0.002,0.002
+patator,balanced_accuracy,10,Gini importance,Full-feature baseline,Full-feature baseline better,-0.236,-0.394
+patator,balanced_accuracy,10,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.239,-0.396
+patator,balanced_accuracy,15,Mutual Information,Permutation importance,only one classifier passes,-0.072,-0.321
+patator,balanced_accuracy,15,Mutual Information,Gini importance,only one classifier passes,0.132,0.007
+patator,balanced_accuracy,15,Mutual Information,RFE (Random Forest),classifiers disagree,0.097,-0.049
+patator,balanced_accuracy,15,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.102,-0.381
+patator,balanced_accuracy,15,Permutation importance,Gini importance,Permutation importance better,0.204,0.328
+patator,balanced_accuracy,15,Permutation importance,RFE (Random Forest),Permutation importance better,0.169,0.272
+patator,balanced_accuracy,15,Permutation importance,Full-feature baseline,only one classifier passes,-0.03,-0.059
+patator,balanced_accuracy,15,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-0.035,-0.056
+patator,balanced_accuracy,15,Gini importance,Full-feature baseline,Full-feature baseline better,-0.234,-0.387
+patator,balanced_accuracy,15,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.199,-0.331
+patator,balanced_accuracy,20,Mutual Information,Permutation importance,Permutation importance better,-0.103,-0.167
+patator,balanced_accuracy,20,Mutual Information,Gini importance,only one classifier passes,-1.967,0.208
+patator,balanced_accuracy,20,Mutual Information,RFE (Random Forest),Mutual Information better,0.096,0.152
+patator,balanced_accuracy,20,Mutual Information,Full-feature baseline,Full-feature baseline better,-0.106,-0.179
+patator,balanced_accuracy,20,Permutation importance,Gini importance,only one classifier passes,-1.865,0.375
+patator,balanced_accuracy,20,Permutation importance,RFE (Random Forest),Permutation importance better,0.198,0.32
+patator,balanced_accuracy,20,Permutation importance,Full-feature baseline,no clear difference,-0.003,-0.012
+patator,balanced_accuracy,20,Gini importance,RFE (Random Forest),only one classifier passes,2.063,-0.055
+patator,balanced_accuracy,20,Gini importance,Full-feature baseline,only one classifier passes,1.862,-0.387
+patator,balanced_accuracy,20,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-0.201,-0.331
+patator,balanced_accuracy,30,Mutual Information,Permutation importance,only one classifier passes,-0.001,-0.096
+patator,balanced_accuracy,30,Mutual Information,Gini importance,Mutual Information better,0.07,0.219
+patator,balanced_accuracy,30,Mutual Information,RFE (Random Forest),only one classifier passes,-0.012,-0.075
+patator,balanced_accuracy,30,Mutual Information,Full-feature baseline,only one classifier passes,-0.025,-0.101
+patator,balanced_accuracy,30,Permutation importance,Gini importance,Permutation importance better,0.072,0.315
+patator,balanced_accuracy,30,Permutation importance,RFE (Random Forest),no clear difference,-0.011,0.021
+patator,balanced_accuracy,30,Permutation importance,Full-feature baseline,no clear difference,-0.023,-0.005
+patator,balanced_accuracy,30,Gini importance,RFE (Random Forest),RFE (Random Forest) better,-0.083,-0.294
+patator,balanced_accuracy,30,Gini importance,Full-feature baseline,Full-feature baseline better,-0.095,-0.32
+patator,balanced_accuracy,30,RFE (Random Forest),Full-feature baseline,only one classifier passes,-0.012,-0.026
+patator,balanced_accuracy,40,Mutual Information,Permutation importance,only one classifier passes,-0.008,-0.085
+patator,balanced_accuracy,40,Mutual Information,Gini importance,Gini importance better,-0.06,-0.088
+patator,balanced_accuracy,40,Mutual Information,RFE (Random Forest),only one classifier passes,-0.046,-0.089
+patator,balanced_accuracy,40,Mutual Information,Full-feature baseline,only one classifier passes,-0.035,-0.1
+patator,balanced_accuracy,40,Permutation importance,Gini importance,only one classifier passes,-0.052,-0.002
+patator,balanced_accuracy,40,Permutation importance,RFE (Random Forest),no clear difference,-0.038,-0.004
+patator,balanced_accuracy,40,Permutation importance,Full-feature baseline,only one classifier passes,-0.027,-0.015
+patator,balanced_accuracy,40,Gini importance,RFE (Random Forest),no clear difference,0.014,-0.001
+patator,balanced_accuracy,40,Gini importance,Full-feature baseline,no clear difference,0.025,-0.012
+patator,balanced_accuracy,40,RFE (Random Forest),Full-feature baseline,no clear difference,0.011,-0.011
+patator,balanced_accuracy,50,Mutual Information,Permutation importance,classifiers disagree,0.011,-0.052
+patator,balanced_accuracy,50,Mutual Information,Gini importance,Gini importance better,-0.043,-0.049
+patator,balanced_accuracy,50,Mutual Information,RFE (Random Forest),only one classifier passes,-0.031,-0.057
+patator,balanced_accuracy,50,Mutual Information,Full-feature baseline,only one classifier passes,-0.016,-0.063
+patator,balanced_accuracy,50,Permutation importance,Gini importance,only one classifier passes,-0.055,0.003
+patator,balanced_accuracy,50,Permutation importance,RFE (Random Forest),no clear difference,-0.043,-0.005
+patator,balanced_accuracy,50,Permutation importance,Full-feature baseline,no clear difference,-0.027,-0.011
+patator,balanced_accuracy,50,Gini importance,RFE (Random Forest),no clear difference,0.012,-0.008
+patator,balanced_accuracy,50,Gini importance,Full-feature baseline,only one classifier passes,0.027,-0.014
+patator,balanced_accuracy,50,RFE (Random Forest),Full-feature baseline,no clear difference,0.015,-0.006
+web_attack,recall,5,Mutual Information,Permutation importance,Permutation importance better,-3.276,-4.013
+web_attack,recall,5,Mutual Information,Gini importance,Gini importance better,-1.689,-3.602
+web_attack,recall,5,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-1.839,-2.137
+web_attack,recall,5,Mutual Information,Full-feature baseline,Full-feature baseline better,-32.767,-62.828
+web_attack,recall,5,Permutation importance,Gini importance,Permutation importance better,1.587,0.411
+web_attack,recall,5,Permutation importance,RFE (Random Forest),Permutation importance better,1.437,1.876
+web_attack,recall,5,Permutation importance,Full-feature baseline,Full-feature baseline better,-29.491,-58.815
+web_attack,recall,5,Gini importance,RFE (Random Forest),classifiers disagree,-0.149,1.465
+web_attack,recall,5,Gini importance,Full-feature baseline,Full-feature baseline better,-31.078,-59.225
+web_attack,recall,5,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-30.929,-60.691
+web_attack,recall,10,Mutual Information,Permutation importance,Permutation importance better,-87.177,-87.037
+web_attack,recall,10,Mutual Information,Gini importance,Mutual Information better,1.428,1.251
+web_attack,recall,10,Mutual Information,RFE (Random Forest),classifiers disagree,1.437,-0.271
+web_attack,recall,10,Mutual Information,Full-feature baseline,Full-feature baseline better,-31.134,-61.12
+web_attack,recall,10,Permutation importance,Gini importance,Permutation importance better,88.605,88.287
+web_attack,recall,10,Permutation importance,RFE (Random Forest),Permutation importance better,88.614,86.766
+web_attack,recall,10,Permutation importance,Full-feature baseline,Permutation importance better,56.043,25.917
+web_attack,recall,10,Gini importance,RFE (Random Forest),only one classifier passes,0.009,-1.521
+web_attack,recall,10,Gini importance,Full-feature baseline,Full-feature baseline better,-32.562,-62.371
+web_attack,recall,10,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-32.571,-60.849
+web_attack,recall,15,Mutual Information,Permutation importance,Permutation importance better,-84.862,-86.188
+web_attack,recall,15,Mutual Information,Gini importance,Gini importance better,-0.168,-0.103
+web_attack,recall,15,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.121,-0.121
+web_attack,recall,15,Mutual Information,Full-feature baseline,Full-feature baseline better,-32.73,-62.632
+web_attack,recall,15,Permutation importance,Gini importance,Permutation importance better,84.694,86.085
+web_attack,recall,15,Permutation importance,RFE (Random Forest),Permutation importance better,84.741,86.066
+web_attack,recall,15,Permutation importance,Full-feature baseline,Permutation importance better,52.133,23.556
+web_attack,recall,15,Gini importance,RFE (Random Forest),only one classifier passes,0.047,-0.019
+web_attack,recall,15,Gini importance,Full-feature baseline,Full-feature baseline better,-32.562,-62.529
+web_attack,recall,15,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-32.608,-62.51
+web_attack,recall,20,Mutual Information,Permutation importance,Permutation importance better,-82.977,-84.284
+web_attack,recall,20,Mutual Information,Gini importance,Mutual Information better,1.325,0.439
+web_attack,recall,20,Mutual Information,RFE (Random Forest),Mutual Information better,1.353,0.448
+web_attack,recall,20,Mutual Information,Full-feature baseline,Full-feature baseline better,-31.283,-61.997
+web_attack,recall,20,Permutation importance,Gini importance,Permutation importance better,84.302,84.722
+web_attack,recall,20,Permutation importance,RFE (Random Forest),Permutation importance better,84.33,84.732
+web_attack,recall,20,Permutation importance,Full-feature baseline,only one classifier passes,51.694,22.287
+web_attack,recall,20,Gini importance,RFE (Random Forest),no clear difference,0.028,0.009
+web_attack,recall,20,Gini importance,Full-feature baseline,Full-feature baseline better,-32.608,-62.436
+web_attack,recall,20,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-32.636,-62.445
+web_attack,recall,30,Mutual Information,Permutation importance,Permutation importance better,-82.566,-81.643
+web_attack,recall,30,Mutual Information,Gini importance,Mutual Information better,0.952,2.809
+web_attack,recall,30,Mutual Information,RFE (Random Forest),Mutual Information better,1.036,2.51
+web_attack,recall,30,Mutual Information,Full-feature baseline,Full-feature baseline better,-30.891,-59.533
+web_attack,recall,30,Permutation importance,Gini importance,Permutation importance better,83.518,84.452
+web_attack,recall,30,Permutation importance,RFE (Random Forest),Permutation importance better,83.602,84.153
+web_attack,recall,30,Permutation importance,Full-feature baseline,only one classifier passes,51.675,22.109
+web_attack,recall,30,Gini importance,RFE (Random Forest),only one classifier passes,0.084,-0.299
+web_attack,recall,30,Gini importance,Full-feature baseline,Full-feature baseline better,-31.843,-62.343
+web_attack,recall,30,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-31.927,-62.044
+web_attack,recall,40,Mutual Information,Permutation importance,Permutation importance better,-71.843,-81.605
+web_attack,recall,40,Mutual Information,Gini importance,Gini importance better,-31.33,-81.54
+web_attack,recall,40,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-31.395,-81.549
+web_attack,recall,40,Mutual Information,Full-feature baseline,Full-feature baseline better,-30.807,-59.813
+web_attack,recall,40,Permutation importance,Gini importance,only one classifier passes,40.513,0.065
+web_attack,recall,40,Permutation importance,RFE (Random Forest),only one classifier passes,40.448,0.056
+web_attack,recall,40,Permutation importance,Full-feature baseline,only one classifier passes,41.036,21.792
+web_attack,recall,40,Gini importance,RFE (Random Forest),no clear difference,-0.065,-0.009
+web_attack,recall,40,Gini importance,Full-feature baseline,no clear difference,0.523,21.727
+web_attack,recall,40,RFE (Random Forest),Full-feature baseline,no clear difference,0.588,21.736
+web_attack,recall,50,Mutual Information,Permutation importance,Permutation importance better,-51.629,-75.016
+web_attack,recall,50,Mutual Information,Gini importance,Gini importance better,-23.546,-69.566
+web_attack,recall,50,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-27.373,-52.618
+web_attack,recall,50,Mutual Information,Full-feature baseline,Full-feature baseline better,-30.658,-52.823
+web_attack,recall,50,Permutation importance,Gini importance,only one classifier passes,28.082,5.45
+web_attack,recall,50,Permutation importance,RFE (Random Forest),only one classifier passes,24.256,22.399
+web_attack,recall,50,Permutation importance,Full-feature baseline,no clear difference,20.971,22.193
+web_attack,recall,50,Gini importance,RFE (Random Forest),only one classifier passes,-3.826,16.948
+web_attack,recall,50,Gini importance,Full-feature baseline,no clear difference,-7.112,16.743
+web_attack,recall,50,RFE (Random Forest),Full-feature baseline,no clear difference,-3.285,-0.205
+web_attack,balanced_accuracy,5,Mutual Information,Permutation importance,Permutation importance better,-1.681,-2.029
+web_attack,balanced_accuracy,5,Mutual Information,Gini importance,Gini importance better,-0.949,-1.9
+web_attack,balanced_accuracy,5,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.823,-0.9
+web_attack,balanced_accuracy,5,Mutual Information,Full-feature baseline,Full-feature baseline better,-16.584,-31.642
+web_attack,balanced_accuracy,5,Permutation importance,Gini importance,Permutation importance better,0.732,0.13
+web_attack,balanced_accuracy,5,Permutation importance,RFE (Random Forest),Permutation importance better,0.858,1.129
+web_attack,balanced_accuracy,5,Permutation importance,Full-feature baseline,Full-feature baseline better,-14.903,-29.613
+web_attack,balanced_accuracy,5,Gini importance,RFE (Random Forest),Gini importance better,0.127,0.999
+web_attack,balanced_accuracy,5,Gini importance,Full-feature baseline,Full-feature baseline better,-15.635,-29.743
+web_attack,balanced_accuracy,5,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-15.762,-30.742
+web_attack,balanced_accuracy,10,Mutual Information,Permutation importance,Permutation importance better,-43.641,-43.55
+web_attack,balanced_accuracy,10,Mutual Information,Gini importance,Mutual Information better,0.714,0.679
+web_attack,balanced_accuracy,10,Mutual Information,RFE (Random Forest),classifiers disagree,0.719,-0.081
+web_attack,balanced_accuracy,10,Mutual Information,Full-feature baseline,Full-feature baseline better,-15.636,-30.642
+web_attack,balanced_accuracy,10,Permutation importance,Gini importance,Permutation importance better,44.354,44.229
+web_attack,balanced_accuracy,10,Permutation importance,RFE (Random Forest),Permutation importance better,44.36,43.468
+web_attack,balanced_accuracy,10,Permutation importance,Full-feature baseline,Permutation importance better,28.005,12.908
+web_attack,balanced_accuracy,10,Gini importance,RFE (Random Forest),only one classifier passes,0.005,-0.76
+web_attack,balanced_accuracy,10,Gini importance,Full-feature baseline,Full-feature baseline better,-16.349,-31.321
+web_attack,balanced_accuracy,10,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-16.355,-30.561
+web_attack,balanced_accuracy,15,Mutual Information,Permutation importance,Permutation importance better,-42.495,-43.2
+web_attack,balanced_accuracy,15,Mutual Information,Gini importance,Gini importance better,-0.084,-0.05
+web_attack,balanced_accuracy,15,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-0.06,-0.088
+web_attack,balanced_accuracy,15,Mutual Information,Full-feature baseline,Full-feature baseline better,-16.431,-31.448
+web_attack,balanced_accuracy,15,Permutation importance,Gini importance,Permutation importance better,42.412,43.15
+web_attack,balanced_accuracy,15,Permutation importance,RFE (Random Forest),Permutation importance better,42.435,43.112
+web_attack,balanced_accuracy,15,Permutation importance,Full-feature baseline,Permutation importance better,26.064,11.752
+web_attack,balanced_accuracy,15,Gini importance,RFE (Random Forest),classifiers disagree,0.023,-0.038
+web_attack,balanced_accuracy,15,Gini importance,Full-feature baseline,Full-feature baseline better,-16.348,-31.398
+web_attack,balanced_accuracy,15,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-16.371,-31.36
+web_attack,balanced_accuracy,20,Mutual Information,Permutation importance,Permutation importance better,-41.486,-42.144
+web_attack,balanced_accuracy,20,Mutual Information,Gini importance,Mutual Information better,0.728,0.298
+web_attack,balanced_accuracy,20,Mutual Information,RFE (Random Forest),Mutual Information better,0.728,0.285
+web_attack,balanced_accuracy,20,Mutual Information,Full-feature baseline,Full-feature baseline better,-15.644,-31.026
+web_attack,balanced_accuracy,20,Permutation importance,Gini importance,Permutation importance better,42.214,42.442
+web_attack,balanced_accuracy,20,Permutation importance,RFE (Random Forest),Permutation importance better,42.213,42.428
+web_attack,balanced_accuracy,20,Permutation importance,Full-feature baseline,only one classifier passes,25.842,11.118
+web_attack,balanced_accuracy,20,Gini importance,RFE (Random Forest),no clear difference,-0.001,-0.014
+web_attack,balanced_accuracy,20,Gini importance,Full-feature baseline,Full-feature baseline better,-16.372,-31.324
+web_attack,balanced_accuracy,20,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-16.371,-31.311
+web_attack,balanced_accuracy,30,Mutual Information,Permutation importance,Permutation importance better,-41.276,-40.806
+web_attack,balanced_accuracy,30,Mutual Information,Gini importance,Mutual Information better,0.465,1.407
+web_attack,balanced_accuracy,30,Mutual Information,RFE (Random Forest),Mutual Information better,0.509,1.258
+web_attack,balanced_accuracy,30,Mutual Information,Full-feature baseline,Full-feature baseline better,-15.442,-29.776
+web_attack,balanced_accuracy,30,Permutation importance,Gini importance,Permutation importance better,41.741,42.213
+web_attack,balanced_accuracy,30,Permutation importance,RFE (Random Forest),Permutation importance better,41.785,42.064
+web_attack,balanced_accuracy,30,Permutation importance,Full-feature baseline,only one classifier passes,25.834,11.03
+web_attack,balanced_accuracy,30,Gini importance,RFE (Random Forest),only one classifier passes,0.044,-0.149
+web_attack,balanced_accuracy,30,Gini importance,Full-feature baseline,Full-feature baseline better,-15.907,-31.183
+web_attack,balanced_accuracy,30,RFE (Random Forest),Full-feature baseline,Full-feature baseline better,-15.951,-31.034
+web_attack,balanced_accuracy,40,Mutual Information,Permutation importance,Permutation importance better,-35.933,-40.809
+web_attack,balanced_accuracy,40,Mutual Information,Gini importance,Gini importance better,-15.67,-40.777
+web_attack,balanced_accuracy,40,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-15.703,-40.781
+web_attack,balanced_accuracy,40,Mutual Information,Full-feature baseline,Full-feature baseline better,-15.403,-29.915
+web_attack,balanced_accuracy,40,Permutation importance,Gini importance,only one classifier passes,20.263,0.032
+web_attack,balanced_accuracy,40,Permutation importance,RFE (Random Forest),only one classifier passes,20.229,0.028
+web_attack,balanced_accuracy,40,Permutation importance,Full-feature baseline,only one classifier passes,20.53,10.894
+web_attack,balanced_accuracy,40,Gini importance,RFE (Random Forest),no clear difference,-0.033,-0.004
+web_attack,balanced_accuracy,40,Gini importance,Full-feature baseline,no clear difference,0.267,10.863
+web_attack,balanced_accuracy,40,RFE (Random Forest),Full-feature baseline,no clear difference,0.3,10.866
+web_attack,balanced_accuracy,50,Mutual Information,Permutation importance,Permutation importance better,-25.822,-37.513
+web_attack,balanced_accuracy,50,Mutual Information,Gini importance,Gini importance better,-11.776,-34.787
+web_attack,balanced_accuracy,50,Mutual Information,RFE (Random Forest),RFE (Random Forest) better,-13.688,-26.313
+web_attack,balanced_accuracy,50,Mutual Information,Full-feature baseline,Full-feature baseline better,-15.328,-26.416
+web_attack,balanced_accuracy,50,Permutation importance,Gini importance,only one classifier passes,14.047,2.726
+web_attack,balanced_accuracy,50,Permutation importance,RFE (Random Forest),only one classifier passes,12.134,11.199
+web_attack,balanced_accuracy,50,Permutation importance,Full-feature baseline,no clear difference,10.494,11.096
+web_attack,balanced_accuracy,50,Gini importance,RFE (Random Forest),only one classifier passes,-1.912,8.473
+web_attack,balanced_accuracy,50,Gini importance,Full-feature baseline,no clear difference,-3.553,8.37
+web_attack,balanced_accuracy,50,RFE (Random Forest),Full-feature baseline,no clear difference,-1.64,-0.103

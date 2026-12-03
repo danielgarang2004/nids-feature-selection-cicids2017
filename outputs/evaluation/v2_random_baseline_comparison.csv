@@ -1,0 +1,43 @@
+classifier,dataset,metric,k,draws,random_min,random_mean,random_max,Mutual Information mean,Mutual Information percentile,Permutation importance mean,Permutation importance percentile,Gini importance mean,Gini importance percentile,RFE (Random Forest) mean,RFE (Random Forest) percentile
+Random Forest,wednesday_outer_test,balanced_accuracy,5,10,92.838,97.695,99.441,98.276,50.0,99.899,100.0,95.285,10.0,95.282,10.0
+Random Forest,wednesday_outer_test,balanced_accuracy,10,10,98.993,99.455,99.615,99.866,100.0,99.898,100.0,96.058,0.0,99.234,20.0
+Random Forest,wednesday_outer_test,balanced_accuracy,15,10,99.253,99.62,99.941,99.944,100.0,99.958,100.0,99.593,40.0,99.613,50.0
+Random Forest,wednesday_outer_test,balanced_accuracy,20,10,99.591,99.741,99.951,99.9,70.0,99.96,100.0,99.908,70.0,99.929,70.0
+Random Forest,wednesday_outer_test,balanced_accuracy,30,10,99.63,99.744,99.95,99.867,70.0,99.96,100.0,99.875,70.0,99.884,70.0
+Random Forest,wednesday_outer_test,balanced_accuracy,40,10,99.627,99.798,99.91,99.876,40.0,99.946,100.0,99.866,40.0,99.871,40.0
+Random Forest,wednesday_outer_test,balanced_accuracy,50,10,99.655,99.853,99.929,99.872,30.0,99.951,100.0,99.877,30.0,99.872,30.0
+Random Forest,friday_ddos,recall,5,10,0.035,31.043,69.632,69.645,100.0,0.007,0.0,63.076,80.0,63.156,80.0
+Random Forest,friday_ddos,recall,10,10,0.034,35.251,66.14,63.599,80.0,41.449,40.0,63.354,70.0,63.189,70.0
+Random Forest,friday_ddos,recall,15,10,0.025,27.157,63.277,63.565,100.0,53.831,90.0,63.551,100.0,63.441,100.0
+Random Forest,friday_ddos,recall,20,10,0.017,25.809,63.195,63.5,100.0,37.801,70.0,63.515,100.0,63.42,100.0
+Random Forest,friday_ddos,recall,30,10,34.615,51.586,63.513,63.409,80.0,42.733,20.0,63.511,90.0,63.496,90.0
+Random Forest,friday_ddos,recall,40,10,6.783,36.887,63.36,40.826,50.0,31.846,40.0,48.263,60.0,40.701,50.0
+Random Forest,friday_ddos,recall,50,10,14.77,40.097,63.467,39.25,50.0,54.065,90.0,44.518,50.0,46.673,60.0
+Random Forest,friday_ddos,roc_auc,5,10,60.785,78.224,98.162,85.881,80.0,59.041,0.0,97.795,90.0,97.805,90.0
+Random Forest,friday_ddos,roc_auc,10,10,77.711,85.268,92.336,91.404,80.0,78.752,10.0,88.763,80.0,81.97,30.0
+Random Forest,friday_ddos,roc_auc,15,10,79.849,84.539,89.165,82.026,20.0,79.268,0.0,82.992,20.0,81.205,10.0
+Random Forest,friday_ddos,roc_auc,20,10,72.805,82.694,93.26,83.269,50.0,80.105,20.0,86.005,90.0,83.989,80.0
+Random Forest,friday_ddos,roc_auc,30,10,82.666,87.51,91.824,82.612,0.0,80.818,0.0,85.76,30.0,84.124,10.0
+Random Forest,friday_ddos,roc_auc,40,10,82.167,87.766,93.34,86.306,30.0,83.565,10.0,86.988,40.0,88.1,60.0
+Random Forest,friday_ddos,roc_auc,50,10,84.551,87.324,89.916,84.623,10.0,84.841,10.0,88.367,80.0,84.71,10.0
+XGBoost,wednesday_outer_test,balanced_accuracy,5,10,93.294,97.607,99.335,97.957,50.0,99.862,100.0,95.214,10.0,95.177,10.0
+XGBoost,wednesday_outer_test,balanced_accuracy,10,10,98.983,99.486,99.669,99.892,100.0,99.874,100.0,96.055,0.0,99.305,20.0
+XGBoost,wednesday_outer_test,balanced_accuracy,15,10,99.386,99.667,99.949,99.961,100.0,99.965,100.0,99.606,30.0,99.641,40.0
+XGBoost,wednesday_outer_test,balanced_accuracy,20,10,99.632,99.772,99.969,99.965,90.0,99.967,90.0,99.955,70.0,99.965,90.0
+XGBoost,wednesday_outer_test,balanced_accuracy,30,10,99.676,99.785,99.961,99.962,100.0,99.964,100.0,99.966,100.0,99.965,100.0
+XGBoost,wednesday_outer_test,balanced_accuracy,40,10,99.676,99.857,99.97,99.967,90.0,99.966,80.0,99.967,90.0,99.967,90.0
+XGBoost,wednesday_outer_test,balanced_accuracy,50,10,99.712,99.919,99.97,99.966,50.0,99.922,20.0,99.969,80.0,99.97,80.0
+XGBoost,friday_ddos,recall,5,10,0.078,46.164,83.946,73.901,90.0,0.007,0.0,63.049,50.0,63.564,90.0
+XGBoost,friday_ddos,recall,10,10,0.017,44.991,65.72,63.21,60.0,30.993,30.0,63.567,70.0,63.435,70.0
+XGBoost,friday_ddos,recall,15,10,1.958,48.519,63.548,63.185,60.0,0.71,0.0,63.611,100.0,53.342,40.0
+XGBoost,friday_ddos,recall,20,10,0.021,38.731,63.474,16.319,30.0,0.023,20.0,63.447,80.0,14.491,30.0
+XGBoost,friday_ddos,recall,30,10,0.002,49.762,63.694,0.03,10.0,1.84,20.0,14.88,20.0,16.96,20.0
+XGBoost,friday_ddos,recall,40,10,0.022,44.84,63.314,0.022,0.0,0.022,0.0,0.072,10.0,0.053,10.0
+XGBoost,friday_ddos,recall,50,10,0.022,21.403,63.349,0.022,0.0,0.022,10.0,0.024,10.0,0.023,10.0
+XGBoost,friday_ddos,roc_auc,5,10,61.006,87.549,98.657,98.489,80.0,52.222,0.0,97.815,80.0,97.837,80.0
+XGBoost,friday_ddos,roc_auc,10,10,88.108,94.891,98.573,93.853,30.0,89.645,20.0,97.971,90.0,96.565,60.0
+XGBoost,friday_ddos,roc_auc,15,10,86.454,94.549,98.18,89.756,20.0,93.341,30.0,98.141,90.0,98.362,100.0
+XGBoost,friday_ddos,roc_auc,20,10,77.812,91.078,97.875,91.746,40.0,92.837,50.0,94.393,60.0,92.359,50.0
+XGBoost,friday_ddos,roc_auc,30,10,90.963,95.971,99.426,86.415,0.0,92.085,10.0,90.825,0.0,91.502,10.0
+XGBoost,friday_ddos,roc_auc,40,10,88.602,95.558,98.167,90.286,10.0,89.088,10.0,93.406,20.0,89.45,10.0
+XGBoost,friday_ddos,roc_auc,50,10,84.579,92.398,96.907,89.713,30.0,88.417,10.0,91.621,40.0,86.423,10.0

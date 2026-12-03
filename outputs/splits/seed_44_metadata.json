@@ -1,0 +1,7 @@
+{
+  "seed": 44,
+  "development_rows": 488318,
+  "inner_fit_rows": 390654,
+  "inner_validation_sample_rows": 20000,
+  "outer_test_rows": 122080
+}

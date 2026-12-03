@@ -1,0 +1,15 @@
+,,balanced_accuracy,balanced_accuracy,recall,recall,false_positive_rate,false_positive_rate
+,,mean,std,mean,std,mean,std
+dataset,condition,,,,,,
+friday_ddos,full_feature_baseline_plus_port,0.7711,0.1007,0.5425,0.2013,0.0003,0.0001
+friday_ddos,mutual_information_consensus_plus_port,0.8175,0.0003,0.6353,0.0005,0.0003,0.0
+friday_ddos,permutation_importance_consensus_plus_port,0.8162,0.0001,0.6325,0.0003,0.0001,0.0
+friday_morning,full_feature_baseline_plus_port,0.4998,0.0,0.0,0.0,0.0004,0.0
+friday_morning,mutual_information_consensus_plus_port,0.4998,0.0,0.0,0.0,0.0004,0.0
+friday_morning,permutation_importance_consensus_plus_port,0.4999,0.0,0.0,0.0,0.0002,0.0
+friday_portscan,full_feature_baseline_plus_port,0.5007,0.0001,0.0017,0.0003,0.0004,0.0
+friday_portscan,mutual_information_consensus_plus_port,0.5006,0.0,0.0016,0.0,0.0003,0.0
+friday_portscan,permutation_importance_consensus_plus_port,0.5007,0.0,0.0016,0.0,0.0002,0.0
+wednesday_outer_test,full_feature_baseline_plus_port,0.9994,0.0001,0.9991,0.0001,0.0004,0.0
+wednesday_outer_test,mutual_information_consensus_plus_port,0.9996,0.0,0.9994,0.0001,0.0003,0.0
+wednesday_outer_test,permutation_importance_consensus_plus_port,0.9998,0.0,0.9997,0.0,0.0001,0.0

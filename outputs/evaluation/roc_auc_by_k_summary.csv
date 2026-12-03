@@ -1,0 +1,61 @@
+dataset,method,k,seeds,auc_mean,auc_sd,auc_min,auc_max
+friday_ddos,Full-feature baseline (66),66,5,88.497,1.993,86.274,90.72
+friday_ddos,Mutual Information,5,5,85.881,0.46,85.543,86.673
+friday_ddos,Mutual Information,10,5,91.404,0.715,90.441,92.195
+friday_ddos,Mutual Information,15,5,82.026,1.327,80.954,83.61
+friday_ddos,Mutual Information,20,5,83.269,2.636,78.992,85.55
+friday_ddos,Mutual Information,30,5,82.612,3.945,79.929,89.507
+friday_ddos,Mutual Information,40,5,86.306,1.588,83.594,87.742
+friday_ddos,Mutual Information,50,5,84.623,2.542,82.466,88.859
+friday_ddos,Permutation importance,5,5,59.041,7.519,50.212,70.416
+friday_ddos,Permutation importance,10,5,78.752,0.423,78.143,79.166
+friday_ddos,Permutation importance,15,5,79.268,0.571,78.541,79.909
+friday_ddos,Permutation importance,20,5,80.105,0.728,79.391,81.108
+friday_ddos,Permutation importance,30,5,80.818,0.602,79.922,81.482
+friday_ddos,Permutation importance,40,5,83.565,3.31,80.382,88.471
+friday_ddos,Permutation importance,50,5,84.841,4.432,79.157,90.558
+friday_morning,Full-feature baseline (66),66,5,49.413,0.305,49.196,49.934
+friday_morning,Mutual Information,5,5,55.844,0.007,55.836,55.851
+friday_morning,Mutual Information,10,5,49.434,0.034,49.395,49.47
+friday_morning,Mutual Information,15,5,49.494,0.368,49.285,50.146
+friday_morning,Mutual Information,20,5,51.117,4.064,49.27,58.386
+friday_morning,Mutual Information,30,5,49.325,0.283,49.163,49.823
+friday_morning,Mutual Information,40,5,49.34,0.2,49.168,49.606
+friday_morning,Mutual Information,50,5,49.538,0.375,49.21,50.027
+friday_morning,Permutation importance,5,5,49.745,0.75,49.338,51.083
+friday_morning,Permutation importance,10,5,49.52,0.366,49.183,49.967
+friday_morning,Permutation importance,15,5,49.818,0.438,49.547,50.597
+friday_morning,Permutation importance,20,5,49.742,0.274,49.571,50.222
+friday_morning,Permutation importance,30,5,49.94,0.545,49.479,50.747
+friday_morning,Permutation importance,40,5,49.691,0.138,49.52,49.821
+friday_morning,Permutation importance,50,5,52.528,6.244,49.574,63.694
+friday_portscan,Full-feature baseline (66),66,5,76.75,2.547,74.643,80.75
+friday_portscan,Mutual Information,5,5,81.768,0.073,81.65,81.819
+friday_portscan,Mutual Information,10,5,54.923,11.045,49.915,74.681
+friday_portscan,Mutual Information,15,5,59.773,13.36,49.894,74.503
+friday_portscan,Mutual Information,20,5,51.936,2.021,49.941,54.343
+friday_portscan,Mutual Information,30,5,60.244,11.289,50.954,78.798
+friday_portscan,Mutual Information,40,5,66.304,13.006,50.476,78.67
+friday_portscan,Mutual Information,50,5,71.207,11.352,52.209,81.502
+friday_portscan,Permutation importance,5,5,59.209,13.539,49.267,74.121
+friday_portscan,Permutation importance,10,5,69.021,11.022,49.304,74.098
+friday_portscan,Permutation importance,15,5,64.715,13.382,49.816,74.751
+friday_portscan,Permutation importance,20,5,55.027,10.809,49.669,74.348
+friday_portscan,Permutation importance,30,5,74.863,0.469,74.445,75.463
+friday_portscan,Permutation importance,40,5,67.156,15.168,50.285,78.704
+friday_portscan,Permutation importance,50,5,68.31,21.655,50.551,99.389
+wednesday_outer_test,Full-feature baseline (66),66,5,99.99,0.002,99.988,99.993
+wednesday_outer_test,Mutual Information,5,5,99.674,0.006,99.667,99.681
+wednesday_outer_test,Mutual Information,10,5,99.983,0.001,99.982,99.984
+wednesday_outer_test,Mutual Information,15,5,99.994,0.002,99.992,99.996
+wednesday_outer_test,Mutual Information,20,5,99.987,0.001,99.986,99.988
+wednesday_outer_test,Mutual Information,30,5,99.989,0.001,99.986,99.99
+wednesday_outer_test,Mutual Information,40,5,99.99,0.001,99.988,99.991
+wednesday_outer_test,Mutual Information,50,5,99.989,0.002,99.987,99.991
+wednesday_outer_test,Permutation importance,5,5,99.993,0.001,99.992,99.995
+wednesday_outer_test,Permutation importance,10,5,99.994,0.0,99.994,99.994
+wednesday_outer_test,Permutation importance,15,5,99.993,0.001,99.993,99.994
+wednesday_outer_test,Permutation importance,20,5,99.995,0.001,99.994,99.996
+wednesday_outer_test,Permutation importance,30,5,99.994,0.002,99.991,99.995
+wednesday_outer_test,Permutation importance,40,5,99.986,0.002,99.983,99.988
+wednesday_outer_test,Permutation importance,50,5,99.992,0.002,99.99,99.994

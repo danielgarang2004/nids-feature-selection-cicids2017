@@ -1,0 +1,11 @@
+k,condition,between_seeds_kuncheva,n_features_in_pool
+10,A baseline (20k validation rows),0.5861904761904763,66
+10,D larger validation sample,0.6935714285714285,66
+10,E one feature per correlation cluster,0.5466666666666666,34
+10,"B same model, new permutation draws (vs A, same seed)",0.8821428571428571,66
+10,"C refit RF, same data (vs A, same seed)",0.5992857142857142,66
+20,A baseline (20k validation rows),0.40536231884057966,66
+20,D larger validation sample,0.6046376811594202,66
+20,E one feature per correlation cluster,0.2741269841269841,34
+20,"B same model, new permutation draws (vs A, same seed)",0.8278260869565217,66
+20,"C refit RF, same data (vs A, same seed)",0.4404347826086957,66

@@ -1,0 +1,1 @@
+{"Random Forest": {"n_estimators": 200, "max_depth": 20, "min_samples_leaf": 1}, "XGBoost": {"max_depth": 3, "learning_rate": 0.3, "n_estimators": 300}}

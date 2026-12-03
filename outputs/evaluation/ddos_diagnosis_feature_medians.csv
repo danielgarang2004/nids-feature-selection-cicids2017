@@ -1,0 +1,10 @@
+,missed_median,caught_median,wednesday_benign_median
+Flow Duration,6047817.0,1030694.0,33455.0
+Total Fwd Packets,5.0,3.0,2.0
+Total Backward Packets,0.0,5.0,2.0
+Flow Packets/s,0.7420831805,7.900934138,84.40599283
+Packet Length Mean,6.0,1163.3,63.2
+Bwd Packet Length Mean,0.0,2321.4,86.5
+Fwd IAT Mean,1734702.5,5500.0,4.0
+Init_Win_bytes_forward,256.0,8192.0,63.0
+Init_Win_bytes_backward,-1.0,229.0,-1.0

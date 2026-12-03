@@ -1,0 +1,67 @@
+feature,selection_count,average_rank,selection_frequency
+Init_Win_bytes_forward,20,1.25,1.0
+Init_Win_bytes_backward,20,1.85,1.0
+URG Flag Count,20,4.8,1.0
+Fwd Header Length,19,8.45,0.95
+Packet Length Mean,18,7.95,0.9
+Average Packet Size,17,12.8,0.85
+Avg Bwd Segment Size,17,14.5,0.85
+Bwd Packet Length Mean,17,14.85,0.85
+Bwd Packet Length Std,15,15.1,0.75
+Min Packet Length,13,18.6,0.65
+Fwd Packet Length Max,13,22.4,0.65
+Packet Length Std,12,22.15,0.6
+Packet Length Variance,12,23.1,0.6
+Total Length of Bwd Packets,12,23.55,0.6
+Subflow Fwd Bytes,10,27.8,0.5
+FIN Flag Count,9,23.85,0.45
+Max Packet Length,9,24.95,0.45
+Subflow Bwd Bytes,9,25.55,0.45
+Flow IAT Mean,9,32.9,0.45
+Avg Fwd Segment Size,8,27.55,0.4
+Fwd Packet Length Mean,8,29.3,0.4
+Total Length of Fwd Packets,8,32.35,0.4
+Bwd Packet Length Max,7,25.45,0.35
+PSH Flag Count,7,27.3,0.35
+Fwd Packet Length Std,7,28.9,0.35
+Bwd Packets/s,6,28.2,0.3
+ACK Flag Count,6,36.4,0.3
+Flow Bytes/s,4,32.9,0.2
+min_seg_size_forward,4,33.1,0.2
+Down/Up Ratio,4,34.7,0.2
+Bwd Header Length,4,37.05,0.2
+Flow Packets/s,4,44.35,0.2
+Active Max,3,32.7,0.15
+Active Mean,3,33.6,0.15
+Bwd Packet Length Min,3,34.5,0.15
+Idle Mean,3,35.0,0.15
+Active Min,3,37.1,0.15
+Subflow Bwd Packets,3,39.4,0.15
+Flow IAT Max,3,44.85,0.15
+Fwd IAT Std,3,45.25,0.15
+Fwd IAT Mean,3,51.2,0.15
+Fwd Packets/s,3,51.65,0.15
+Bwd IAT Max,2,33.05,0.1
+Bwd IAT Min,2,38.2,0.1
+act_data_pkt_fwd,2,39.85,0.1
+Subflow Fwd Packets,2,48.9,0.1
+Fwd IAT Total,2,50.1,0.1
+Flow Duration,2,52.3,0.1
+Bwd IAT Total,1,35.4,0.05
+Active Std,1,35.95,0.05
+Bwd IAT Std,1,36.75,0.05
+ECE Flag Count,1,39.95,0.05
+Fwd PSH Flags,1,40.25,0.05
+Idle Std,1,41.35,0.05
+Total Backward Packets,1,42.1,0.05
+RST Flag Count,1,43.75,0.05
+SYN Flag Count,1,43.85,0.05
+Flow IAT Std,1,53.8,0.05
+Bwd IAT Mean,0,36.7,0.0
+Fwd Packet Length Min,0,37.15,0.0
+Idle Max,0,38.75,0.0
+Idle Min,0,41.7,0.0
+Total Fwd Packets,0,50.7,0.0
+Fwd IAT Min,0,58.85,0.0
+Fwd IAT Max,0,60.2,0.0
+Flow IAT Min,0,62.2,0.0

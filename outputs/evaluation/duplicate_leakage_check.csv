@@ -1,0 +1,25 @@
+dataset,condition,subset,rows,share_of_file,balanced_accuracy,recall
+wednesday_outer_test,mutual_information_consensus,all rows,122080,1.0,0.9989463820628492,0.9985287285116927
+wednesday_outer_test,mutual_information_consensus,rows not in Wednesday dev,115867,0.9491071428571428,0.9989272491829129,0.9985287285116927
+friday_morning,mutual_information_consensus,all rows,184044,1.0,0.4997089447324488,0.0
+friday_morning,mutual_information_consensus,rows not in Wednesday dev,168174,0.9137706200691139,0.49970224489304876,0.0
+friday_ddos,mutual_information_consensus,all rows,223082,1.0,0.8173024649666594,0.6354148764978831
+friday_ddos,mutual_information_consensus,rows not in Wednesday dev,217361,0.9743547215821985,0.8172989186567896,0.6354148764978831
+friday_portscan,mutual_information_consensus,all rows,213777,1.0,0.5004419090106487,0.0015987827199153196
+friday_portscan,mutual_information_consensus,rows not in Wednesday dev,201552,0.9428142410081534,0.5004505395231923,0.0016097517651760735
+wednesday_outer_test,permutation_importance_consensus,all rows,122080,1.0,0.9995927971567742,0.9995095761705642
+wednesday_outer_test,permutation_importance_consensus,rows not in Wednesday dev,115867,0.9491071428571428,0.9995862305488153,0.9995095761705642
+friday_morning,permutation_importance_consensus,all rows,184044,1.0,0.49984348914858096,0.0
+friday_morning,permutation_importance_consensus,rows not in Wednesday dev,168174,0.9137706200691139,0.49984961863285293,0.0
+friday_ddos,permutation_importance_consensus,all rows,223082,1.0,0.8158444752345031,0.6319308825597201
+friday_ddos,permutation_importance_consensus,rows not in Wednesday dev,217361,0.9743547215821985,0.8158591142627246,0.6319308825597201
+friday_portscan,permutation_importance_consensus,all rows,213777,1.0,0.500645023981847,0.0015987827199153196
+friday_portscan,permutation_importance_consensus,rows not in Wednesday dev,201552,0.9428142410081534,0.5006748030417971,0.0016097517651760735
+wednesday_outer_test,full_feature_baseline,all rows,122080,1.0,0.9986660787262291,0.9980641164627536
+wednesday_outer_test,full_feature_baseline,rows not in Wednesday dev,115867,0.9491071428571428,0.9986430793010689,0.9980641164627536
+friday_morning,full_feature_baseline,all rows,184044,1.0,0.4996952157103945,0.0
+friday_morning,full_feature_baseline,rows not in Wednesday dev,168174,0.9137706200691139,0.49968720675633405,0.0
+friday_ddos,full_feature_baseline,all rows,223082,1.0,0.8130418318456774,0.6267673848172856
+friday_ddos,full_feature_baseline,rows not in Wednesday dev,217361,0.9743547215821985,0.8130423267220501,0.6267673848172856
+friday_portscan,full_feature_baseline,all rows,213777,1.0,0.500397223716985,0.0015987827199153196
+friday_portscan,full_feature_baseline,rows not in Wednesday dev,201552,0.9428142410081534,0.5004012015490992,0.0016097517651760735

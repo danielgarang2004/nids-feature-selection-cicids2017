@@ -1,0 +1,33 @@
+feature,times_in_a_consensus_subset_k10,max_possible
+Average Packet Size,16,20
+Init_Win_bytes_backward,15,20
+Packet Length Std,14,20
+Packet Length Variance,13,20
+Init_Win_bytes_forward,13,20
+Packet Length Mean,9,20
+Fwd Packet Length Max,9,20
+Bwd Packet Length Std,7,20
+Subflow Fwd Bytes,7,20
+Max Packet Length,7,20
+Fwd Packet Length Min,6,20
+Bwd Packet Length Min,6,20
+Bwd Packet Length Mean,6,20
+Avg Bwd Segment Size,6,20
+Fwd Header Length,6,20
+PSH Flag Count,6,20
+Flow IAT Std,5,20
+min_seg_size_forward,5,20
+URG Flag Count,5,20
+Fwd IAT Min,5,20
+Total Length of Fwd Packets,5,20
+Total Length of Bwd Packets,5,20
+Subflow Bwd Bytes,5,20
+Bwd Header Length,4,20
+Fwd IAT Mean,3,20
+Min Packet Length,3,20
+Fwd Packet Length Mean,2,20
+Avg Fwd Segment Size,2,20
+Bwd Packet Length Max,2,20
+Subflow Fwd Packets,1,20
+Flow Bytes/s,1,20
+Fwd IAT Max,1,20
