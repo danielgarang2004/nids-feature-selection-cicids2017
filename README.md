@@ -1,78 +1,80 @@
-# Feature Selection for Machine-Learning-Based Network Intrusion Detection
+# Investigating Feature Selection for Machine Learning-Based Network Intrusion Detection: Stability and Detection under Changed Conditions on CICIDS2017
 
-**Stability and detection under changed conditions on CICIDS2017**
+Code, saved results and an offline demo for the undergraduate thesis of **Daniel Garang Nyok Garang** (Bachelor of Smart Computing, Department of Smart Computing, Kyungdong University Global, 2026). Supervisor: Dr. Villa Munoz Romulo Nayrod.
 
-Final-year research project, Bachelor of Smart Computing, Department of Smart Computing, Kyungdong University Global (2026).
-Author: Daniel Garang Nyok Garang.
+## What the study asks
 
-**Contents:** [What it studies](#what-the-project-studies) · [Findings](#main-findings) · [Layout](#repository-layout) · [Quick start](#quick-start) · [Demo](#offline-demo-prototype) · [Reproducibility](#reproducibility-notes) · [Limits](#limits) · [Cite](#how-to-cite)
+Feature selection is used to make network intrusion detectors cheaper, but a selected subset is usually judged on a test set from the same data collection. Two things are rarely checked: whether the same features would be chosen again from a different training sample, and whether the reduced detector still works when the collection day or the attack family changes. This study measures both on CICIDS2017.
 
-This repository holds the code, saved results and figure scripts of the thesis, plus an offline demonstration app.
+| | Research question |
+|---|---|
+| **RQ1 (stability)** | How stable are the features chosen by each feature-selection method when the training sample changes? |
+| **RQ2 (detection)** | Do consensus feature subsets detect attacks better than random subsets of the same size, and does the answer hold when conditions change? |
 
-## What the project studies
+RQ2 is answered in three parts: **(a)** on the Wednesday test set, where conditions are the same as in training; **(b)** on three Friday files, where the collection day changes; and **(c)** on a hidden attack family, where the family changes and the data collection does not. Every subset is also compared with the full 66-feature set. A *consensus subset* is the set of features chosen most often across 20 repeated selection runs for a given method and size.
 
-Four feature-selection methods (mutual information, permutation importance, Gini importance, and recursive feature elimination with a Random Forest) are compared on CICIDS2017 using two classifiers (Random Forest and XGBoost):
+## Objectives
 
-1. **Stability.** Does a method choose the same features when the training sample changes? Measured with the Kuncheva index over 20 repeated training samples, for subset sizes k = 5, 10, 15, 20, 30, 40, 50.
-2. **Detection under changed conditions.** Are the selected subsets better than random subsets of the same size when the day (Wednesday to Friday) or the attack family (leave-one-attack-family-out) changes?
+1. Measure the stability of the features chosen by four methods across 20 repeated training samples and seven subset sizes (5 to 50 features), using selection frequency, Jaccard similarity and Kuncheva's index.
+2. Compare one consensus subset per method and size with 10 random subsets of the same size and with the full feature set, for a Random Forest and an XGBoost classifier, on the Wednesday test set and on three Friday files, using recall, false-positive rate and balanced accuracy.
+3. Repeat the comparison with each of five attack families (flooding, portscan, bot, patator, web attack) hidden in turn from selection and training, and report the recall on the hidden family together with the false-positive rate.
+4. Describe, as clearly labelled exploratory analyses, whether methods that differ in stability also differ in performance, which features account for the largest hidden-family effect, how much the selection varies between training samples, and what the one-way flows of Friday DDoS are.
 
-### Main findings
-- Stability differs strongly between methods. At k = 20 the mean Kuncheva index is 0.99 for mutual information, 0.86 for RFE, 0.72 for Gini importance and 0.39 for permutation importance.
-- Selected subsets were not consistently better than random subsets of the same size when the day or the attack family changed, so no single method can be recommended from these results.
-- Friday DDoS recall stays near 63.5% for many subsets; about 36% of those flows have no backward packets (a hypothesis from the flow statistics; packet captures were not examined).
+## Design in brief
 
-Full details, limits and tables are in the thesis.
+- **Data:** CICIDS2017 (MachineLearningCSV files), cleaned to 66 features. Binary task: benign or attack. Destination Port is excluded.
+- **Selection methods:** mutual information, permutation importance, Gini importance, recursive feature elimination with a Random Forest (RFE-RF).
+- **Classifiers:** Random Forest and XGBoost (untuned, thesis settings); five model seeds.
+- **Experiment 1 (changed day):** features selected from Wednesday traffic in 20 repeated training samples (seeds 42–61); consensus subsets for k = 5, 10, 15, 20, 30, 40, 50 are tested on the Wednesday test set and on each Friday file separately (never pooled).
+- **Experiment 2 (hidden family):** leave-one-attack-family-out. Each of five families is excluded from selection and training and used only for testing, with seen-family control tests.
+- **Baselines:** the full 66-feature set and 10 random subsets of every size.
+- **Variation reported:** over model seeds and fixed splits only. No significance tests across independent datasets are claimed.
+
+## Main findings
+
+These are the thesis results in short form; the thesis gives the numbers, tables and limits.
+
+- **RQ1:** **Mutual information was the most stable method and permutation importance the least.** Mutual information gave almost the same subset in every training sample, RFE and Gini importance were moderately stable, and the stability of permutation importance fell as the subset grew. At 20 features in experiment 1 the mean Jaccard similarity was 0.99 for mutual information, 0.82 for RFE, 0.67 for Gini importance and 0.42 for permutation importance. The same order appeared in both experiments, so it is more likely a property of the methods than of one sample. Stability did not predict detection: across the 28 method-by-size cells of experiment 1, the Spearman correlation of stability with balanced accuracy was −0.28 on the Wednesday test set and +0.30 on Friday DDoS, with no consistent link.
+- **RQ2(a), same conditions:** From 20 features, all four methods, the full set and most random subsets scored alike on the Wednesday test set. Selection added little.
+- **RQ2(b), changed day:** On Friday DDoS traffic, recall was limited to about two thirds of attack flows, because one-way flows (36%) were rarely detected. In an exploratory split without them, three methods reached about 99%, like the best random subsets, but tuning changed this.
+- **RQ2(c), hidden family:** Recall was near zero for portscan, bot and patator and low for flooding. The one large gain, for web attack, depended on a single feature (Fwd IAT Min); this is exploratory.
+- **Overall:** Consensus subsets were not consistently better than random subsets when the day or the attack family changed, and no single method can be recommended. Selected subsets should be reported with random-subset and full-set baselines, with the false-positive rate beside every recall, and tested on another day and on a hidden family.
+
+## Offline demo
+
+`prototype/index.html` is a browser app that runs entirely offline (no server, no internet). Open the file in a modern browser. It contains 72 trained detectors (Random Forest and XGBoost, four methods, seven subset sizes, plus full-set and random-subset models) and the saved thesis results. The **Demo** tab walks through five steps: stability, same day, another day, a hidden attack family and the verdict. Steps marked *live run* are computed in the browser; steps marked *saved thesis result* show the stored thesis numbers. The other tabs let you run the detectors on sample traffic or on an uploaded CICIDS2017 CSV, replay traffic in a live monitor, compare feature sets, and browse all results. It is a research demonstration, not a deployable intrusion detection system. See `prototype/README.txt` and the screenshots in `prototype/screenshots/`.
 
 ## Repository layout
 
 | Folder | Contents |
 |---|---|
-| `scripts/` | Numbered experiment scripts (run order in `docs/PIPELINE_AND_RUN_ORDER.md`), shared `config.py` and `lofo_common.py` |
-| `notebooks/` | Notebooks that call the scripts in order, with saved outputs |
-| `outputs/` | Saved results (CSV and JSON): rankings, splits, stability, evaluation, leave-one-family-out, consensus tables |
-| `Thesis_Final/source/` | The seven thesis figures (`figs/`) and the `make_fig_*.py` scripts that redraw them from `outputs/` |
-| `prototype/` | Offline browser demo of the pipeline (open `prototype/index.html`) |
-| `data/` | Where to put CICIDS2017 (see `data/README.md`) |
-| `FIGURES.md` | Which script and result file produces each figure and table |
+| `scripts/` | The numbered Python scripts of the study (data cleaning, selection, stability, evaluation, hidden-family experiment, figures and tables) |
+| `notebooks/` | Notebooks that run the scripts by phase |
+| `outputs/` | Saved results: rankings, stability, evaluation, hidden-family tables, consensus subsets, figures |
+| `prototype/` | The offline demo |
+| `Thesis_Final/source/` | Figure scripts and figure files used in the thesis |
+| `data/` | Where to place the dataset (see `data/README.md`); the data are not included |
+| `docs/` | `PIPELINE_AND_RUN_ORDER.md`: the full run order and what each script does |
+| `FIGURES.md` | Index of thesis figures and tables and the scripts that make them |
 
-## Quick start
+## Reproducing the results
 
-```bash
-pip install -r requirements.txt
-# redraw a thesis figure from the saved results (no model is re-run)
-cd Thesis_Final/source
-python make_fig_stability.py ../../figs_check
-```
+1. Clone the repository and create a Python environment: `pip install -r requirements.txt`. Versions in the file are those used for the thesis.
+2. Download CICIDS2017 (see below) and place the files as described in `data/README.md`.
+3. Follow `docs/PIPELINE_AND_RUN_ORDER.md`. In short: `01_clean_data.py` → `02`, `21` (rankings) → `22` (stability and consensus subsets) → `23`, `24` (evaluation) → `28`–`31` (hidden-family experiment) → figure and table scripts.
 
-To rerun the experiments, download CICIDS2017 (`data/README.md`) and follow `docs/PIPELINE_AND_RUN_ORDER.md`. Some scripts fit hundreds of models and take hours.
+The raw data (about 1.1 GB) and the cleaned data (about 450 MB) are not stored here. Long runs save after every model and can be restarted. All paths are relative to the project root.
 
-## Offline demo (prototype)
+## Data
 
-`prototype/index.html` runs in any browser with no installation or internet. It contains 72 trained detectors (Random Forest and XGBoost; the four selection methods at k = 5, 10, 15, 20, 30, 40, 50; random subsets of each size; and all 66 features).
+CICIDS2017 was created by the Canadian Institute for Cybersecurity, University of New Brunswick: <https://www.unb.ca/cic/datasets/ids-2017.html>. This repository contains no copy of the dataset. Please follow the dataset's own terms of use.
 
-- **Demo:** a five-step walk through the thesis results: stability of the selection, the same day, another day, an attack family hidden from training, and the verdict. Same day and another day run the real detectors live; the other steps show the saved thesis results.
-- **Detect, Live monitor, Compare:** choose traffic, classifier, method and k, or upload your own CICIDS2017 CSV.
-- **Results:** the saved stability and detection results of both experiments for every subset size.
-
-Browser predictions were checked against Python for all 72 detectors (288 of 288 matches). It is a research demonstration, not a deployable intrusion detection system.
-
-![Another day](prototype/screenshots/3_demo_another_day.png)
-![Verdict](prototype/screenshots/5_demo_verdict.png)
-
-## Reproducibility notes
-- Seeds: inner splits 42 to 61, outer split and final models 2026 to 2030.
-- Versions used for the thesis are in `requirements.txt`. The seven figures were drawn with matplotlib 3.11.2; other versions differ by a few pixels in layout, not in data.
-- The thesis tables were typed from the saved result files in `outputs/`.
-
-## Limits
-- One dataset (CICIDS2017), binary detection (BENIGN or ATTACK), and untuned classifiers in the main experiments, so the results show what happens under these conditions, not for every network.
-- Development used Wednesday traffic only; other days and attack families test whether choices carry over.
-- CICIDS2017 has known labelling and flow-construction problems in the literature; this work does not correct the dataset and measures the effect of duplicate records instead.
-- The prototype is a demonstration, not a deployable system.
+Sharafaldin, I., Lashkari, A. H., and Ghorbani, A. A. (2018). Toward generating a new intrusion detection dataset and intrusion traffic characterization. *Proceedings of ICISSP*, 108–116.
 
 ## How to cite
-If you use the code or the saved results, please cite the thesis (see `CITATION.cff`):
-> Garang, D. G. N. (2026). *Investigating Feature Selection for Machine Learning-Based Network Intrusion Detection: Stability and Detection under Changed Conditions on CICIDS2017.* Undergraduate thesis, Kyungdong University Global.
 
-## Data and licence
-The dataset is **not included** (about 1.1 GB). Download CICIDS2017 (MachineLearningCSV.zip) from the Canadian Institute for Cybersecurity: [https://www.unb.ca/cic/datasets/ids-2017.html](https://www.unb.ca/cic/datasets/ids-2017.html), and see `data/README.md` for where to put the files. Cite the dataset paper given there. The code in this repository is released under the MIT licence (`LICENSE`).
+Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or cite the thesis: Garang Nyok Garang, D. (2026). *Investigating Feature Selection for Machine Learning-Based Network Intrusion Detection: Stability and Detection under Changed Conditions on CICIDS2017*. Bachelor of Smart Computing thesis, Kyungdong University Global.
+
+## Licence
+
+The code is released under the MIT licence (see `LICENSE`). The dataset is not part of this licence.
